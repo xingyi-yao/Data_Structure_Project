@@ -34,7 +34,8 @@
     "steps": 6,
     "parent_hash_verified": true,
     "same_vocabulary": true,
-    "story_validation_recorded": true
+    "story_validation_recorded": true,
+    "story_replay_examples_per_batch": 1
   },
   "task_evaluator": {
     "validation_examples_scored": 4,

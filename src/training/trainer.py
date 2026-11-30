@@ -75,6 +75,16 @@ def file_hash(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def mixed_document_loss(logits, targets):
+    """混合训练时每个样本等权，避免长故事token淹没短任务答案。"""
+    losses = torch.nn.functional.cross_entropy(logits.reshape(-1, logits.size(-1)),
+                targets.reshape(-1), ignore_index=-100, reduction='none').reshape_as(targets)
+    counts = (targets != -100).sum(dim=1)
+    if (counts == 0).any():
+        raise ValueError('混合batch中存在没有监督目标的文档')
+    return (losses.sum(dim=1)/counts).mean()
+
+
 def plot_history(history, path):
     import matplotlib
     matplotlib.use('Agg')
@@ -190,7 +200,11 @@ def run_training(args, finetune=False):
             group['lr'] = lr
         x, y = training_data.get_batch(args.batch_size, device)
         optimizer.zero_grad(set_to_none=True)
-        _, loss = model(x, y)
+        if isinstance(training_data, ReplayDataset):
+            logits, _ = model(x)
+            loss = mixed_document_loss(logits, y)
+        else:
+            _, loss = model(x, y)
         if not torch.isfinite(loss):
             raise RuntimeError(f'第 {step} 步 Loss 非有限')
         loss.backward()

@@ -28,7 +28,7 @@ python -m src.training.pretrain --config configs/pretrain_stories.json
 python -m src.training.finetune --config configs/finetune_stack_queue.json
 ```
 
-加载 `checkpoints/stories/pretrain_best.pt`，保留结构和完整词表，建立新的微调优化器，并记录父权重SHA256。任务样本仅在答案和末尾换行计算Loss。故事重放是可调的能力保留措施，配置默认每batch约25%；故事样本使用完整下一token损失。不能仅凭采用重放就声称故事能力已经保留。
+加载 `checkpoints/stories/pretrain_best.pt`，保留结构和完整词表，建立新的微调优化器，并记录父权重SHA256。任务样本仅在答案和末尾换行计算Loss。故事重放是可调的能力保留措施，配置默认每batch约25%；故事样本使用完整下一token损失。混合训练先对每个样本的有效token取平均，再对样本取平均，避免长故事淹没短答案的监督信号；验证仍按有效token加权。不能仅凭采用重放就声称故事能力已经保留。
 
 每次验证记录任务Loss及故事Loss。微调前故事验证CE作为基线，默认允许绝对增加0.2以内的候选参与best选择；在符合条件的候选中取任务验证Loss最低者。0.2是可调工程保护阈值，不是论文或作业规定；没有合格候选则只保留last并报错，不冒充best。最终仍须比较两份模型的未见故事续写和操作正确率。
 

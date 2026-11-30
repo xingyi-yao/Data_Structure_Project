@@ -46,7 +46,7 @@ def run(output):
                       '--device', 'cpu', '--max-steps', '6', '--warmup-steps', '1', '--batch-size', '2',
                       '--eval-interval', '2', '--eval-batches', '2', '--prompts', str(root/'prompts.json'), '--sample-tokens', '4']
             if fine:
-                values += ['--checkpoint', str(root/'full/checkpoints/pretrain_best.pt'), '--replay-data', str(stories/'train.jsonl'),
+                values += ['--batch-size', '4', '--checkpoint', str(root/'full/checkpoints/pretrain_best.pt'), '--replay-data', str(stories/'train.jsonl'),
                            '--story-val-data', str(stories/'val.jsonl'), '--story-loss-tolerance', '1.0']
             else:
                 values += ['--context-length', '192', '--n-embd', '16', '--n-layer', '1', '--n-head', '2', '--dropout', '0',
@@ -92,7 +92,7 @@ def run(output):
             services[name] = dict(loaded=True, generated_tokens=4, vocab_size=metadata['vocab_size'])
         evidence['ui_service'] = services
         evidence['finetune'] = dict(steps=6, parent_hash_verified=True, same_vocabulary=True,
-                                     story_validation_recorded='story_val' in fine_history[-1])
+                                     story_validation_recorded='story_val' in fine_history[-1], story_replay_examples_per_batch=1)
         scored = score_checkpoint(path, read_jsonl(tasks/'val.jsonl'), max_new_tokens=16)
         evidence['task_evaluator'] = dict(validation_examples_scored=len(scored['predictions']), final_test_used=False)
         evidence['stage_samples'] = dict(early=True, middle=True, end=True, settings_identical=True)

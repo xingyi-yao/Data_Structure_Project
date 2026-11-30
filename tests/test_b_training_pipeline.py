@@ -1,11 +1,24 @@
 import unittest
+import math
 import torch
 from src.tokenizer import CharTokenizer
 from src.training.dataset import DocumentDataset, ReplayDataset
 from src.training.evaluate_tasks import parse_answer
+from src.training.trainer import mixed_document_loss
 
 
 class TestDocumentTraining(unittest.TestCase):
+    def test_replay_objective_does_not_overweight_long_story(self):
+        logits = torch.zeros((2, 4, 2))
+        logits[0, :, 0] = 2.
+        logits.requires_grad_()
+        targets = torch.tensor([[0, 0, 0, 0], [0, -100, -100, -100]])
+        loss = mixed_document_loss(logits, targets)
+        expected = .5*(math.log1p(math.exp(-2.))+math.log(2.))
+        self.assertAlmostEqual(loss.item(), expected, places=6)
+        loss.backward()
+        self.assertTrue(torch.isfinite(logits.grad).all())
+
     def test_no_document_crossing_and_padding_masked(self):
         tokenizer = CharTokenizer('ab ')
         dataset = DocumentDataset([{'text': 'aaa'}, {'text': 'bbb'}], tokenizer, 8)
