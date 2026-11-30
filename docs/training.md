@@ -1,0 +1,69 @@
+# B 模块：当前训练与交付使用说明
+
+## 范围
+
+本轮完成旧成果归档、训练代码整合及数据准备。正式长训练、最终连贯性评分、50题最终准确率及性能实测尚未执行，不应在PPT填写数值。训练候选配置是试跑起点，不是效果或耗时保证。
+
+`src/model/`、`src/tokenizer/`、`src/inference/`、`src/optimization/`、`src/utils/`、`ui/`、公共 `config.py` 与 `scripts/` 均保持所选main提交的原内容。main原有 `train.py` 小文本入口保留；本轮正式入口为 `pretrain.py` 和 `finetune.py`。不要用旧脚本名称推断它会读取新配置。
+
+## 运行环境
+
+在自己的Python虚拟环境中安装项目依赖。建议使用已有CUDA环境进行正式训练；本次本地联调使用独立的工作区虚拟环境、CPU PyTorch 2.5.1。其余实装版本和核查结果见执行记录与验证JSON。
+
+## 预训练
+
+```powershell
+python -m src.training.pretrain --config configs/pretrain_stories.json
+```
+
+默认候选：字符级、512上下文、128维、4层、4头、batch16、5000步。先短时测速度和验证表现，再决定正式预算。JSON为扁平配置，命令行显式参数覆盖JSON，同名未知字段报错。配置内相对路径以仓库根目录为基准。
+
+数据为JSONL，训练／验证分别读取，不再次按字符切分。模型从零初始化，仅使用A的模型实现，不加载外部预训练模型。保留B旧流程的AdamW、warmup、cosine decay和梯度裁剪。验证损失按有效token数加权，评估不消耗训练随机流。
+
+保存预训练 `best/last`；在总步数10%、50%、100%时保存 `early/middle/end` 快照和相同验证Prompt的续写。最佳权重按验证Loss选择，不能把结束阶段权重自动称作最佳权重。曲线、history、run_config、日志和阶段样例保存在 `outputs/stories_pretrain/`。
+
+## 微调及故事能力保留
+
+```powershell
+python -m src.training.finetune --config configs/finetune_stack_queue.json
+```
+
+加载 `checkpoints/stories/pretrain_best.pt`，保留结构和完整词表，建立新的微调优化器，并记录父权重SHA256。任务样本仅在答案和末尾换行计算Loss。故事重放是可调的能力保留措施，配置默认每batch约25%；故事样本使用完整下一token损失。不能仅凭采用重放就声称故事能力已经保留。
+
+每次验证记录任务Loss及故事Loss。微调前故事验证CE作为基线，默认允许绝对增加0.2以内的候选参与best选择；在符合条件的候选中取任务验证Loss最低者。0.2是可调工程保护阈值，不是论文或作业规定；没有合格候选则只保留last并报错，不冒充best。最终仍须比较两份模型的未见故事续写和操作正确率。
+
+## 恢复训练
+
+```powershell
+python -m src.training.pretrain --config configs/pretrain_stories.json --resume checkpoints/stories/pretrain_last.pt
+python -m src.training.finetune --config configs/finetune_stack_queue.json --resume checkpoints/stack_queue/finetune_last.pt
+```
+
+同阶段恢复使用last，检查阶段、数据哈希及学习率调度等关键配置，并恢复优化器和PyTorch随机状态。`max_steps`是原定总步数；不允许更改它后声称是相同调度的精确恢复。阶段快照用于展示，不推荐作为恢复入口。
+
+## 微调前后任务评测
+
+开发期间默认使用val，不接触最终50题：
+
+```powershell
+python -m src.training.evaluate_tasks --pretrain checkpoints/stories/pretrain_best.pt --finetune checkpoints/stack_queue/finetune_best.pt
+```
+
+方案冻结后才运行最终test：
+
+```powershell
+python -m src.training.evaluate_tasks --pretrain checkpoints/stories/pretrain_best.pt --finetune checkpoints/stack_queue/finetune_best.pt --split test --output outputs/final/task_comparison.json
+```
+
+同题Greedy解码，最多32个新字符，读取开头第一个合法状态列表；非法格式计错。保留完整原输出，不人工修正。不使用模拟器替模型回答，模拟器只提供标签与判分标准。
+
+## 故事前后对比及交接C
+
+```powershell
+python -m src.training.compare_generation --checkpoint checkpoints/stories/pretrain_best.pt --prompts data/prepared/stories/acceptance_prompts.json --output-dir outputs/final/pretrain_stories
+python -m src.training.compare_generation --checkpoint checkpoints/stack_queue/finetune_best.pt --prompts data/prepared/stories/acceptance_prompts.json --output-dir outputs/final/finetune_stories
+```
+
+默认seed42、temperature0.8、top_k20、新增160字符，两份模型相同设置。开发时把prompts改为development版本。C按完整句子、角色/事件延续、明显重复三个可重叠维度评分，微调模型也必须参与故事验收。第5页展示初期与预训练最佳模型；中期完整保留在交付包。第6页展示50题前后对照并补故事能力保留结果。第9页同一微调权重演示两种任务，缓存对比时固定权重。
+
+检查点内含UI所需的 `model_state_dict/config/tokenizer/training_step/validation_loss`，另含优化器、历史、训练配置、数据签名、阶段、父权重、词表哈希、随机状态。直接交给C的ModelService加载，无需修改C代码。旧B权重仅作历史归档，不自动转换。

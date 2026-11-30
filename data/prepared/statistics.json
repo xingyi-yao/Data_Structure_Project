@@ -1,0 +1,116 @@
+{
+  "seed": 42,
+  "tokenizer": "fixed ASCII char; one character = one token",
+  "datasets": {
+    "stories": {
+      "cross_split_duplicates": {
+        "train/val": 0,
+        "train/test": 0,
+        "val/test": 0
+      },
+      "splits": {
+        "train": {
+          "documents": 18000,
+          "characters": 15621663,
+          "tokens": 15621663,
+          "min_characters": 301,
+          "max_characters": 2400,
+          "sha256": "d368584906afa60c8cc28f23ab7f8ebfd159a05c7fb3387ea622c4bb06634b56"
+        },
+        "val": {
+          "documents": 1000,
+          "characters": 864938,
+          "tokens": 864938,
+          "min_characters": 345,
+          "max_characters": 2400,
+          "sha256": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07"
+        },
+        "test": {
+          "documents": 1000,
+          "characters": 871095,
+          "tokens": 871095,
+          "min_characters": 345,
+          "max_characters": 2371,
+          "sha256": "278802c98bc4e99c71e9f85ccc3aaeeff273a882ca727cae7cd51a660dc06b2d"
+        }
+      }
+    },
+    "stack_queue": {
+      "cross_split_duplicates": {
+        "train/val": 0,
+        "train/test": 0,
+        "val/test": 0
+      },
+      "splits": {
+        "train": {
+          "documents": 5000,
+          "characters": 419705,
+          "tokens": 419705,
+          "min_characters": 42,
+          "max_characters": 143,
+          "sha256": "e9b197979f600f52776699b64bd84fcdb8b702956de6e8e82ef9dc1093afb5ad",
+          "by_kind": {
+            "stack": 2500,
+            "queue": 2500
+          },
+          "operation_lengths": {
+            "6": 672,
+            "8": 732,
+            "9": 818,
+            "4": 478,
+            "7": 708,
+            "10": 798,
+            "5": 664,
+            "3": 130
+          }
+        },
+        "val": {
+          "documents": 500,
+          "characters": 42566,
+          "tokens": 42566,
+          "min_characters": 42,
+          "max_characters": 143,
+          "sha256": "3bbb210da1cf4375ec6466a15ad3e0d3938428f074881b19c1466a25580f00a3",
+          "by_kind": {
+            "stack": 250,
+            "queue": 250
+          },
+          "operation_lengths": {
+            "7": 72,
+            "9": 96,
+            "5": 56,
+            "6": 78,
+            "4": 46,
+            "3": 8,
+            "8": 68,
+            "10": 76
+          }
+        },
+        "test": {
+          "documents": 50,
+          "characters": 3955,
+          "tokens": 3955,
+          "min_characters": 42,
+          "max_characters": 130,
+          "sha256": "8448cbcea2a4e83251082b5e0a9fcdd7d55579235a6a2cb4497cc3e2f750cef1",
+          "by_kind": {
+            "stack": 25,
+            "queue": 25
+          },
+          "operation_lengths": {
+            "6": 8,
+            "7": 4,
+            "8": 4,
+            "9": 14,
+            "5": 8,
+            "10": 4,
+            "3": 2,
+            "4": 6
+          }
+        }
+      }
+    }
+  },
+  "vocab_size": 96,
+  "data_version": "9773bdcf9d1e58e56c72e00c628fc401a400c736ce3a0f26e84da66e10d03239"
+}
