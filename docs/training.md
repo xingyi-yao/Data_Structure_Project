@@ -67,3 +67,14 @@ python -m src.training.compare_generation --checkpoint checkpoints/stack_queue/f
 默认seed42、temperature0.8、top_k20、新增160字符，两份模型相同设置。开发时把prompts改为development版本。C按完整句子、角色/事件延续、明显重复三个可重叠维度评分，微调模型也必须参与故事验收。第5页展示初期与预训练最佳模型；中期完整保留在交付包。第6页展示50题前后对照并补故事能力保留结果。第9页同一微调权重演示两种任务，缓存对比时固定权重。
 
 检查点内含UI所需的 `model_state_dict/config/tokenizer/training_step/validation_loss`，另含优化器、历史、训练配置、数据签名、阶段、父权重、词表哈希、随机状态。直接交给C的ModelService加载，无需修改C代码。旧B权重仅作历史归档，不自动转换。
+
+## C现有UI的默认文件位置
+
+已核对 `ui/config.py`：界面默认寻找 `checkpoints/pretrain_best.pt` 和 `checkpoints/finetune_best.pt`，不会自动扫描本轮隔离实验子目录。若正式训练后直接使用原UI，可在开跑前选择以下路径覆盖方式，不用修改C代码：
+
+```powershell
+python -m src.training.pretrain --config configs/pretrain_stories.json --checkpoint-dir checkpoints
+python -m src.training.finetune --config configs/finetune_stack_queue.json --checkpoint checkpoints/pretrain_best.pt --checkpoint-dir checkpoints
+```
+
+如果继续使用配置中的隔离子目录，则正式交付时将两份best复制到上述UI默认位置，复制前核对目标文件，保留已有模型，不直接覆盖。词表已内嵌，无需另外替换共享tokenizer.json。本轮没有正式权重，因此未执行发布复制；已完成的是两阶段短权重通过原ModelService的加载与生成核查，未声称完成浏览器中的正式演示。
