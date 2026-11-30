@@ -28,9 +28,12 @@ class TransformerBlock(nn.Module): #定义一个神经网络模块
             dropout=dropout,
         )
 
-    def forward(self, x, past_kv=None, use_cache=False):
+    def forward(self, x, past_kv=None, use_cache=False, cache=None, layer_id=0):
         # 第一部分：归一化 → Attention → 残差相加
-        attention_output = self.attention(self.ln1(x), past_kv=past_kv, use_cache=use_cache)
+        # cache 为预分配缓存对象（A 新增）：由外部持有，本层不返回 present。
+        attention_output = self.attention(
+            self.ln1(x), past_kv=past_kv, use_cache=use_cache,
+            cache=cache, layer_id=layer_id)
         if use_cache:
             attention_output, present = attention_output
         x = x + self.attn_output_dropout(attention_output)  #在原来基础上补充一些信息

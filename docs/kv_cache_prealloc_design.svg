@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="680" height="560" role="img">
+  <title>预分配 KV Cache 设计图</title>
+  <desc>预分配缓冲区布局与写入指针，以及与动态拼接版的每步复制量对比</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="560" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">预分配缓冲区（每层一对，构造时一次性分配）</text>
+  <text x="60" y="70" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#085041">K 层 0</text>
+  <rect x="120" y="56" width="320" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <path d="M144 56v28 M168 56v28 M192 56v28 M216 56v28 M240 56v28 M264 56v28 M288 56v28 M312 56v28 M336 56v28 M360 56v28 M384 56v28 M408 56v28" stroke="#5DCAA5" stroke-width="0.5"/>
+  <rect x="120" y="56" width="144" height="28" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+  <text x="192" y="70" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#04342C">已写入 length=t</text>
+  <text x="60" y="118" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#085041">V 层 0</text>
+  <rect x="120" y="104" width="320" height="28" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <path d="M144 104v28 M168 104v28 M192 104v28 M216 104v28 M240 104v28 M264 104v28 M288 104v28 M312 104v28 M336 104v28 M360 104v28 M384 104v28 M408 104v28" stroke="#5DCAA5" stroke-width="0.5"/>
+  <rect x="120" y="104" width="144" height="28" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+  <text x="192" y="118" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#04342C">已写入 length=t</text>
+  <path d="M264 70 L264 148 L256 148" fill="none" stroke="#993C1D" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="280" y="140" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#993C1D">写入指针：每步只写 1 个新位置（红色箭头处）</text>
+  <text x="468" y="70" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#5F5E5A">每个格子 = 1 个位置</text>
+  <text x="468" y="88" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#5F5E5A">形状 [B,H,128,16]</text>
+  <text x="468" y="106" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#5F5E5A">右侧灰色区不分配</text>
+  <text x="468" y="124" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#5F5E5A">不读取、不复制</text>
+  <text x="424" y="60" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#5F5E5A">← 128 格 →</text>
+  <text x="40" y="176" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">注意力只读取 [:length] 视图；reset() 只把 length 归零，缓冲区直接复用于下一个请求</text>
+  <text x="40" y="216" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">每步复制量对比（解码第 t 步，B=1, 4 头, 2 层, 每头 16 维）</text>
+  <text x="60" y="248" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">动态拼接：cat 复制全部 t 个旧位置，随 t 线性增长</text>
+  <rect x="80" y="262" width="480" height="30" rx="4" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+  <rect x="80" y="262" width="60" height="30" fill="#F5C4B3" stroke="#993C1D" stroke-width="1"/>
+  <rect x="80" y="262" width="240" height="30" fill="#F0997B" stroke="#993C1D" stroke-width="1"/>
+  <rect x="80" y="262" width="480" height="30" fill="#D85A30" stroke="#993C1D" stroke-width="1" fill-opacity="0.55"/>
+  <text x="570" y="278" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#712B13">t=128 时 128 KB</text>
+  <text x="60" y="328" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">预分配：只写 1 个新位置，恒定不变</text>
+  <rect x="80" y="342" width="4" height="30" fill="#0F6E56"/>
+  <rect x="84" y="342" width="476" height="30" rx="4" fill="none" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="4 3"/>
+  <text x="570" y="358" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#0F6E56">恒定 1 KB（128 分之一）</text>
+  <text x="40" y="408" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">生成循环四类场景</text>
+  <g>
+    <rect x="40" y="424" width="145" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="112" y="446" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#0C447C">首轮 prefill</text>
+    <text x="112" y="466" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#0C447C">整段写入</text>
+    <text x="112" y="482" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#0C447C">length = P</text>
+  </g>
+  <g>
+    <rect x="205" y="424" width="145" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="277" y="446" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#0C447C">逐 token 解码</text>
+    <text x="277" y="466" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#0C447C">只输入 1 个 token</text>
+    <text x="277" y="482" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#0C447C">写 1 个位置</text>
+  </g>
+  <g>
+    <rect x="370" y="424" width="145" height="72" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+    <text x="442" y="446" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#854F0B">窗口满</text>
+    <text x="442" y="466" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#854F0B">reset + 用最后 128 个</text>
+    <text x="442" y="482" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#854F0B">token 重新 prefill</text>
+  </g>
+  <g>
+    <rect x="535" y="424" width="125" height="72" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+    <text x="597" y="446" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#854F0B">切换新请求</text>
+    <text x="597" y="466" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#854F0B">reset 后缓冲区</text>
+    <text x="597" y="482" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#854F0B">直接复用</text>
+  </g>
+  <text x="40" y="528" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">正确性主判据：同权重下，无缓存 / 动态 / 预分配三种模式 Greedy 生成序列逐 token 相同</text>
+  <text x="40" y="546" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">测试覆盖：以上四类场景 + 复制量计数器实测（方案详见 docs/kv_cache_prealloc_plan.md）</text>
+</svg>
