@@ -1,0 +1,9 @@
+{
+  "draws": 1000,
+  "width": 512,
+  "active_target_tokens": 366563,
+  "mean_active_targets": 366.56298828125,
+  "full_width_draws": 232,
+  "padding_targets_masked": true,
+  "implication": "Documents <=513 tokens have exactly one start and are fully represented; longer documents use a random subwindow. Most current stories fit, so missing endings are not established as the main source of semantic errors."
+}

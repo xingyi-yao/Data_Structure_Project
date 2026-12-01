@@ -1,0 +1,69 @@
+{
+  "seed": 20261202,
+  "original_training_documents": 97434,
+  "curriculum_documents": 24000,
+  "short_complete_documents": 12000,
+  "original_distribution_documents": 12000,
+  "short_pool": 63016,
+  "selection": "Half 128..384 BPE-token stories with >=5 sentence segments, balanced double quotes and no exact normalized repeated sentence; half distinct original training documents. Structural filter, not semantic quality certification.",
+  "excluded_counts": {
+    "outside_128_384_tokens": 34022,
+    "exact_normalized_sentence_repeat": 275,
+    "odd_double_quote_count": 93,
+    "fewer_than_five_sentence_segments": 28
+  },
+  "audit_documents": 100,
+  "audit_strata": {
+    "short": 25,
+    "medium": 25,
+    "long": 25,
+    "over_window": 25
+  },
+  "full_training_length_buckets": {
+    "short": 8493,
+    "medium": 54919,
+    "long": 21362,
+    "over_window": 12660
+  },
+  "entire_story_fits_512_input_fraction": 0.87006589075682,
+  "original_val_test_unchanged": true,
+  "tokenizer_sha256": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+  "prompts_selection": "First ten in original split order, complete first sentence 40..160 characters, not used in previous prompt files and no normalized training-document opening match; no model outputs used.",
+  "new_prompt_ids": {
+    "val": [
+      "story-c79ebb2e07c9fe2174d7",
+      "story-ded7cb2d2ec82d84ee0b",
+      "story-d5c3a232c62fc94f6261",
+      "story-d4d574c3519473ba97af",
+      "story-fb403863139f1e925fe1",
+      "story-88280495c9c881c63315",
+      "story-f14e929901f2e5cfadb7",
+      "story-3ea171e017d704caf8d1",
+      "story-bfda199ec2ec20640059",
+      "story-d9d55f868f819687e9ae"
+    ],
+    "test": [
+      "story-85a86c913c3865b64cdb",
+      "story-9d5e6a4f08bb518c7933",
+      "story-e35ef43c1141ada24265",
+      "story-8f61b2e881ee26e12cb7",
+      "story-cb91d887a29993b6ff29",
+      "story-3e6cfdfde78894dfc081",
+      "story-cdcb363d2c8211225cf7",
+      "story-f2df2aa12903a9308fb5",
+      "story-012a6557a39cc73dadcc",
+      "story-8d15a354fbde212cc43e"
+    ]
+  },
+  "final_tasks": 50,
+  "final_task_sequence_overlap_with_old_splits": 0,
+  "final_tasks_selection": "New seed20261202, 25 abstract sequences shared by stack/queue; terminal length strata 5 empty,10 singleton,10 longer; operation count3..10 and alphabetabcdef unchanged.",
+  "model_predictions_used": false,
+  "files": {
+    "data/prepared/story_v2/audit_100.jsonl": "ae4707fb9d3693e1bb4f3c181212edcccd5f8ca7aa4627e8677427a0eaecfb0b",
+    "data/prepared/story_v2/development_prompts.json": "3bbe320e7914d9539e0abf7c7f1217b40a485f528289191a054868f4c36a5622",
+    "data/prepared/story_v2/final_story_prompts.json": "7945eec202fad179ca725a6855c6f1a1e987f5d2e0e2d6752eb3ab17f2617694",
+    "data/prepared/story_v2/final_tasks.jsonl": "da61eb51c40e2edaead45b55f8b5b0b8d0ee3521bcf09457ee5f6a68a1b29cc4",
+    "data/prepared/story_v2/train_curriculum.jsonl.gz": "e26e3e6cdf87da019cba38e8575eeaa6f504ad51f3677133600cb61f543cb515"
+  }
+}

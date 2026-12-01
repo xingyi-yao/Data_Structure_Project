@@ -1,0 +1,813 @@
+{
+  "review_type": "Execution assistant full-text review of 100 fixed stratified training stories; not independent human certification.",
+  "rubric": "Character/object continuity, event causality, meaningful repetition, ending. Explicit fantasy and unhappy endings are not automatically errors.",
+  "reviewed": 100,
+  "flagged": 13,
+  "removed_from_selected_curriculum": 4,
+  "final_training_documents": 23996,
+  "target": "data/prepared/story_v2/train_curriculum_reviewed.jsonl.gz",
+  "target_sha256": "79a66c5fea0f123e9deb6877aae58bf6a0b4ab99fc49a400f5ab6890e89cce6c",
+  "caution": "Stratified audit oversamples long stories; do not interpret 13/100 as whole-corpus defect rate. Remaining curriculum has not been fully semantically certified.",
+  "annotations": [
+    {
+      "index": 1,
+      "id": "story-d8ec2e38fc9006589f28",
+      "length_bucket": "short",
+      "tokens": 241,
+      "decision": "retain_with_observation",
+      "note": "发现头骨后告诉母亲，人物和处理链清楚。"
+    },
+    {
+      "index": 2,
+      "id": "story-ad13b13d5ebd6a91aa36",
+      "length_bucket": "short",
+      "tokens": 248,
+      "decision": "retain_with_observation",
+      "note": "蛇找朋友到女孩接纳，主线清楚；unite时态生硬。"
+    },
+    {
+      "index": 3,
+      "id": "story-d6fee1deb833f239aaf6",
+      "length_bucket": "short",
+      "tokens": 256,
+      "decision": "exclude_from_v2_training",
+      "note": "饥饿、厕所笑话与突然出现食物缺少关系。"
+    },
+    {
+      "index": 4,
+      "id": "story-401f78f4490527ca137b",
+      "length_bucket": "short",
+      "tokens": 255,
+      "decision": "retain_with_observation",
+      "note": "女孩怕冰屋，父亲讲解后消除恐惧，关系清楚。"
+    },
+    {
+      "index": 5,
+      "id": "story-44dbf4323ce0450efe46",
+      "length_bucket": "short",
+      "tokens": 217,
+      "decision": "retain_with_observation",
+      "note": "番茄烘干过头，结果与动作对应，结尾消极但非逻辑错误。"
+    },
+    {
+      "index": 6,
+      "id": "story-49b159916b857eee654d",
+      "length_bucket": "short",
+      "tokens": 256,
+      "decision": "retain_with_observation",
+      "note": "失家小鸟进入家庭，找到归宿，主线清楚。"
+    },
+    {
+      "index": 7,
+      "id": "story-16321b16d0bfa5f1f60a",
+      "length_bucket": "short",
+      "tokens": 172,
+      "decision": "retain_with_observation",
+      "note": "小鸟拜访邻居并玩耍，短篇完整。"
+    },
+    {
+      "index": 8,
+      "id": "story-3fdd9f9262e3b72ec6d9",
+      "length_bucket": "short",
+      "tokens": 255,
+      "decision": "retain_with_observation",
+      "note": "摘玫瑰被刺后母亲帮助，动作衔接清楚。"
+    },
+    {
+      "index": 9,
+      "id": "story-0aaa6401e8020b8667de",
+      "length_bucket": "short",
+      "tokens": 242,
+      "decision": "exclude_from_v2_training",
+      "note": "watch trumpet反复代替演奏，搭配错误且重复推进不足。"
+    },
+    {
+      "index": 10,
+      "id": "story-9d24a82a8bbb3d0cf379",
+      "length_bucket": "short",
+      "tokens": 236,
+      "decision": "retain_with_observation",
+      "note": "女孩制作领带送父亲，事件一致；纸墨与领带材料交代较粗。"
+    },
+    {
+      "index": 11,
+      "id": "story-1be4bdb35dffed5cbd72",
+      "length_bucket": "short",
+      "tokens": 242,
+      "decision": "retain_with_observation",
+      "note": "灰色田野人员消失，黑暗结尾成立但消失机制无铺垫。"
+    },
+    {
+      "index": 12,
+      "id": "story-3caf05c37b6f894c005a",
+      "length_bucket": "short",
+      "tokens": 244,
+      "decision": "retain_with_observation",
+      "note": "海边潮水后转冰淇淋，时间顺序明确，称重问题略突兀。"
+    },
+    {
+      "index": 13,
+      "id": "story-7ec848a2c01ee1e5ef7f",
+      "length_bucket": "short",
+      "tokens": 255,
+      "decision": "exclude_from_v2_training",
+      "note": "牛肉先说融化，后说烤硬发苦，同一过程解释矛盾。"
+    },
+    {
+      "index": 14,
+      "id": "story-6ebb0ef42a0279c9ccb5",
+      "length_bucket": "short",
+      "tokens": 181,
+      "decision": "retain_with_observation",
+      "note": "女孩被浪冲倒逃离海边，事件连贯。"
+    },
+    {
+      "index": 15,
+      "id": "story-4fa477b49875b969958c",
+      "length_bucket": "short",
+      "tokens": 249,
+      "decision": "retain_with_observation",
+      "note": "男孩观察松鼠并惊喜，important修饰刻意但人物一致。"
+    },
+    {
+      "index": 16,
+      "id": "story-654ae3cce982b061dd18",
+      "length_bucket": "short",
+      "tokens": 247,
+      "decision": "retain_with_observation",
+      "note": "士兵两次求助态度转变无解释，主线存在但因果薄弱。"
+    },
+    {
+      "index": 17,
+      "id": "story-471292e309c6136f9239",
+      "length_bucket": "short",
+      "tokens": 255,
+      "decision": "retain_with_observation",
+      "note": "准备考试取得许可证，目标与结果一致，细节笼统。"
+    },
+    {
+      "index": 18,
+      "id": "story-69448bb2305795676356",
+      "length_bucket": "short",
+      "tokens": 219,
+      "decision": "retain_with_observation",
+      "note": "鸭子把笔当玩具，动物童话设定不直接判错。"
+    },
+    {
+      "index": 19,
+      "id": "story-eda64dd883e59a5cbaed",
+      "length_bucket": "short",
+      "tokens": 232,
+      "decision": "retain_with_observation",
+      "note": "母女看日落，路上小插曲与结尾一致。"
+    },
+    {
+      "index": 20,
+      "id": "story-834a2aa030b23ecc2277",
+      "length_bucket": "short",
+      "tokens": 231,
+      "decision": "retain_with_observation",
+      "note": "男孩在树下收集叶子石子带回家，关系清楚。"
+    },
+    {
+      "index": 21,
+      "id": "story-278fc8feb4995ad4ae69",
+      "length_bucket": "short",
+      "tokens": 252,
+      "decision": "retain_with_observation",
+      "note": "发现棒棒糖后与母亲分享，故事链清楚。"
+    },
+    {
+      "index": 22,
+      "id": "story-31c1cae4947020d3b5b0",
+      "length_bucket": "short",
+      "tokens": 236,
+      "decision": "retain_with_observation",
+      "note": "螃蟹找到毯子带回家，按动物童话理解，非现实性不自动剔除。"
+    },
+    {
+      "index": 23,
+      "id": "story-81af72a45553c9a41d71",
+      "length_bucket": "short",
+      "tokens": 226,
+      "decision": "exclude_from_v2_training",
+      "note": "呼啦圈起初拿在手里，后突然说太深陷入地面，状态缺乏转换。"
+    },
+    {
+      "index": 24,
+      "id": "story-a7a260a75442a423f487",
+      "length_bucket": "short",
+      "tokens": 238,
+      "decision": "exclude_from_v2_training",
+      "note": "吃点心使人干净的因果与主要动作无合理关联。"
+    },
+    {
+      "index": 25,
+      "id": "story-d684c9b3525e1e816f3b",
+      "length_bucket": "short",
+      "tokens": 231,
+      "decision": "retain_with_observation",
+      "note": "Bob早餐、看鸟、回家晚餐，时间人物保持一致。"
+    },
+    {
+      "index": 26,
+      "id": "story-b84483ed6daf60cafa10",
+      "length_bucket": "medium",
+      "tokens": 261,
+      "decision": "retain_with_observation",
+      "note": "鸭子尝试湖水后其他动物加入，叙事连贯；一次试验不构成现实安全证明。"
+    },
+    {
+      "index": 27,
+      "id": "story-afbbb21b1cabaae88c11",
+      "length_bucket": "medium",
+      "tokens": 327,
+      "decision": "retain_with_observation",
+      "note": "火箭室内飞被父母劝阻后转室外，主线明确。"
+    },
+    {
+      "index": 28,
+      "id": "story-0326e1fd7bc02d6e9682",
+      "length_bucket": "medium",
+      "tokens": 306,
+      "decision": "retain_with_observation",
+      "note": "一家餐馆点餐与离开，事件完整。"
+    },
+    {
+      "index": 29,
+      "id": "story-06868d84e563476962cf",
+      "length_bucket": "medium",
+      "tokens": 317,
+      "decision": "retain_with_observation",
+      "note": "办公室袭击由保安制止，情节冲突强但人物因果可跟随。"
+    },
+    {
+      "index": 30,
+      "id": "story-3fd067fd6f02eb2c6a42",
+      "length_bucket": "medium",
+      "tokens": 291,
+      "decision": "retain_with_observation",
+      "note": "红衣需洗，换蓝衣等洗好，物品状态一致。"
+    },
+    {
+      "index": 31,
+      "id": "story-4d8b9603de72e59d7cfc",
+      "length_bucket": "medium",
+      "tokens": 372,
+      "decision": "retain_with_observation",
+      "note": "女孩给鹅取名，互动与结尾一致。"
+    },
+    {
+      "index": 32,
+      "id": "story-7612f308e6b9888aa274",
+      "length_bucket": "medium",
+      "tokens": 364,
+      "decision": "retain_with_observation",
+      "note": "兔子找蛋、打不开、朋友帮助，主线清楚；从此不虚弱结论略夸张。"
+    },
+    {
+      "index": 33,
+      "id": "story-2f0a21132ace06e8395b",
+      "length_bucket": "medium",
+      "tokens": 263,
+      "decision": "retain_with_observation",
+      "note": "母女买冰淇淋坐下享用，短篇完整。"
+    },
+    {
+      "index": 34,
+      "id": "story-2a87a450fd2a5926f8a0",
+      "length_bucket": "medium",
+      "tokens": 306,
+      "decision": "retain_with_observation",
+      "note": "男孩疲累仍采花带回家，动机与结果一致。"
+    },
+    {
+      "index": 35,
+      "id": "story-7b5f5ccc9bacf9a52e3a",
+      "length_bucket": "medium",
+      "tokens": 311,
+      "decision": "retain_with_observation",
+      "note": "公主探索岛屿后返船，场景和人物一致。"
+    },
+    {
+      "index": 36,
+      "id": "story-cc7aec417c5fa89693ff",
+      "length_bucket": "medium",
+      "tokens": 319,
+      "decision": "retain_with_observation",
+      "note": "父子按地图找到宝箱，线索与结果一致。"
+    },
+    {
+      "index": 37,
+      "id": "story-542cf8e7af5e10e7e443",
+      "length_bucket": "medium",
+      "tokens": 366,
+      "decision": "retain_with_observation",
+      "note": "母女睡前唱歌遇雷雨去睡觉，主线可跟随，sign用法需语境。"
+    },
+    {
+      "index": 38,
+      "id": "story-f7cd868f77bdd3dab435",
+      "length_bucket": "medium",
+      "tokens": 348,
+      "decision": "retain_with_observation",
+      "note": "玩具交流、感到冷后进屋取暖，事件自然。"
+    },
+    {
+      "index": 39,
+      "id": "story-14b326cf7544e27645e3",
+      "length_bucket": "medium",
+      "tokens": 375,
+      "decision": "retain_with_observation",
+      "note": "北极旅行与告别，设定夸张但童话叙事完整。"
+    },
+    {
+      "index": 40,
+      "id": "story-c611aced75759351d49b",
+      "length_bucket": "medium",
+      "tokens": 286,
+      "decision": "exclude_from_v2_training",
+      "note": "异响引发害怕，母亲查看后突然带冰淇淋，异响未解释且结果脱节。"
+    },
+    {
+      "index": 41,
+      "id": "story-64bf4bf2e1c49107bc83",
+      "length_bucket": "medium",
+      "tokens": 340,
+      "decision": "retain_with_observation",
+      "note": "母女一起准备梨汁馅饼，人物与动作一致。"
+    },
+    {
+      "index": 42,
+      "id": "story-51adddb69e88453dd228",
+      "length_bucket": "medium",
+      "tokens": 344,
+      "decision": "retain_with_observation",
+      "note": "橡实变树有时间压缩，set on branch搭配不当，仍有明确事件链。"
+    },
+    {
+      "index": 43,
+      "id": "story-f7bd9d0204dcd3167fde",
+      "length_bucket": "medium",
+      "tokens": 334,
+      "decision": "retain_with_observation",
+      "note": "共同捉蟋蟀再放生，问题、协作与结果明确。"
+    },
+    {
+      "index": 44,
+      "id": "story-75fdc6483758e7096851",
+      "length_bucket": "medium",
+      "tokens": 323,
+      "decision": "retain_with_observation",
+      "note": "许愿洞穴冒险回家，魔法设定允许超现实变化。"
+    },
+    {
+      "index": 45,
+      "id": "story-7a7be3bcf5cf64e8879f",
+      "length_bucket": "medium",
+      "tokens": 310,
+      "decision": "retain_with_observation",
+      "note": "国王与女孩共舞后告别，人物事件一致。"
+    },
+    {
+      "index": 46,
+      "id": "story-e83eecd24f12c20f973b",
+      "length_bucket": "medium",
+      "tokens": 352,
+      "decision": "retain_with_observation",
+      "note": "机器人掉落后变成卡树，过渡不足，但寻找救助主线存在。"
+    },
+    {
+      "index": 47,
+      "id": "story-ef7a251c7620c13be5b0",
+      "length_bucket": "medium",
+      "tokens": 308,
+      "decision": "retain_with_observation",
+      "note": "面条出现不明物，移除后继续吃，身份未解但主线尚可辨。"
+    },
+    {
+      "index": 48,
+      "id": "story-0885a5b3576d87626a00",
+      "length_bucket": "medium",
+      "tokens": 326,
+      "decision": "retain_with_observation",
+      "note": "女孩和母亲用弹珠探索花园，前后动作相连。"
+    },
+    {
+      "index": 49,
+      "id": "story-4c984f042f7b6bea110c",
+      "length_bucket": "medium",
+      "tokens": 332,
+      "decision": "retain_with_observation",
+      "note": "孩子独自Safari生病死亡，悲剧结尾不是自动判错理由。"
+    },
+    {
+      "index": 50,
+      "id": "story-3d1e65084adbbe911cb1",
+      "length_bucket": "medium",
+      "tokens": 303,
+      "decision": "retain_with_observation",
+      "note": "公园遇雨再见彩虹，天气变化与人物反应连贯。"
+    },
+    {
+      "index": 51,
+      "id": "story-fe450f704bde36487137",
+      "length_bucket": "long",
+      "tokens": 499,
+      "decision": "retain_with_observation",
+      "note": "堵车不能去动物园，结尾仍等待且反复希望；无解不等于断句，重复需注意。"
+    },
+    {
+      "index": 52,
+      "id": "story-f0b04187c16736cbe5e4",
+      "length_bucket": "long",
+      "tokens": 496,
+      "decision": "retain_with_observation",
+      "note": "尺蠖遇新朋友，结尾from one simple inch搭配勉强。"
+    },
+    {
+      "index": 53,
+      "id": "story-d1af79ab9532882dc04c",
+      "length_bucket": "long",
+      "tokens": 398,
+      "decision": "retain_with_observation",
+      "note": "甲虫藏叶恶作剧，前后动作与结尾一致。"
+    },
+    {
+      "index": 54,
+      "id": "story-f50734ca65f281307203",
+      "length_bucket": "long",
+      "tokens": 411,
+      "decision": "exclude_from_v2_training",
+      "note": "煤炭反光让花获得力量，未交代魔法，物理与因果关系牵强。"
+    },
+    {
+      "index": 55,
+      "id": "story-d0688548bdcdff868468",
+      "length_bucket": "long",
+      "tokens": 429,
+      "decision": "exclude_from_v2_training",
+      "note": "精灵已到机场却再次要求去机场，想坐飞机的目标未兑现。"
+    },
+    {
+      "index": 56,
+      "id": "story-0c0cdc81f040528cd5f0",
+      "length_bucket": "long",
+      "tokens": 390,
+      "decision": "retain_with_observation",
+      "note": "女孩在围栏边与鸟游戏，童话设定下可理解。"
+    },
+    {
+      "index": 57,
+      "id": "story-3300aead7ff50bc5d479",
+      "length_bucket": "long",
+      "tokens": 390,
+      "decision": "exclude_from_v2_training",
+      "note": "会叫的华夫饼、树与猫头鹰突然串联，核心物品功能和事件衔接弱。"
+    },
+    {
+      "index": 58,
+      "id": "story-3122384f9a633864d3a5",
+      "length_bucket": "long",
+      "tokens": 417,
+      "decision": "retain_with_observation",
+      "note": "手机收拾、狗惊吓、朋友道歉三段日常事件，段间关系弱但时间顺序明确。"
+    },
+    {
+      "index": 59,
+      "id": "story-dc7011775e7af637d766",
+      "length_bucket": "long",
+      "tokens": 388,
+      "decision": "retain_with_observation",
+      "note": "纸巾与球卡树是同一天两件事，人物与地点保持。"
+    },
+    {
+      "index": 60,
+      "id": "story-b27bb04441de57aa3ad1",
+      "length_bucket": "long",
+      "tokens": 480,
+      "decision": "retain_with_observation",
+      "note": "争干草引来猫并和解，重复对话为两人争执而非模型循环。"
+    },
+    {
+      "index": 61,
+      "id": "story-abde28423146374db51d",
+      "length_bucket": "long",
+      "tokens": 392,
+      "decision": "exclude_from_v2_training",
+      "note": "起初母亲穿漂亮衬衫，结尾女孩展示她的衬衫，物品所属变化缺乏交代。"
+    },
+    {
+      "index": 62,
+      "id": "story-7016d65b17cb92b16e77",
+      "length_bucket": "long",
+      "tokens": 386,
+      "decision": "retain_with_observation",
+      "note": "柜内腐烂物引出保管物品的道理，解释与动作一致。"
+    },
+    {
+      "index": 63,
+      "id": "story-1583242542f444c0b782",
+      "length_bucket": "long",
+      "tokens": 404,
+      "decision": "retain_with_observation",
+      "note": "玩具熊补丁交给母亲处理后移除，状态和人物一致。"
+    },
+    {
+      "index": 64,
+      "id": "story-bc4f3c975173f214a543",
+      "length_bucket": "long",
+      "tokens": 393,
+      "decision": "retain_with_observation",
+      "note": "兄妹玩火柴的叙事前后相连，教育导向有问题，但不以道德偏好冒充逻辑错误。"
+    },
+    {
+      "index": 65,
+      "id": "story-0f86ac8f0cb42f831dba",
+      "length_bucket": "long",
+      "tokens": 424,
+      "decision": "retain_with_observation",
+      "note": "serious shop修饰刻意，购物主线与选择物品一致。"
+    },
+    {
+      "index": 66,
+      "id": "story-e53e1e38899ce90eb429",
+      "length_bucket": "long",
+      "tokens": 470,
+      "decision": "retain_with_observation",
+      "note": "积木桥装饰后展示，plain与形状表述略矛盾，核心事件清楚。"
+    },
+    {
+      "index": 67,
+      "id": "story-62f3f535496656fef8e9",
+      "length_bucket": "long",
+      "tokens": 408,
+      "decision": "retain_with_observation",
+      "note": "女孩听会说话的树建议拿酸橙回家，明确童话设定，动作相连。"
+    },
+    {
+      "index": 68,
+      "id": "story-ac60fc02b2edcd2f98be",
+      "length_bucket": "long",
+      "tokens": 385,
+      "decision": "retain_with_observation",
+      "note": "扭蛋机投币不足，求助银行职员后成功，问题与处理对应。"
+    },
+    {
+      "index": 69,
+      "id": "story-34d02684a644533626f5",
+      "length_bucket": "long",
+      "tokens": 418,
+      "decision": "retain_with_observation",
+      "note": "鸭子带尖石学飞，石头用途不清，鼓励后飞行的主线可辨。"
+    },
+    {
+      "index": 70,
+      "id": "story-b668a6224827c9557170",
+      "length_bucket": "long",
+      "tokens": 411,
+      "decision": "retain_with_observation",
+      "note": "画家安慰摔伤女孩，绘画使其情绪好转，不等于医治伤口。"
+    },
+    {
+      "index": 71,
+      "id": "story-0e72290af23adc15ef0b",
+      "length_bucket": "long",
+      "tokens": 428,
+      "decision": "retain_with_observation",
+      "note": "暴雨后重见沙地，结尾每逢下雨玩沙与先前躲雨对照生硬。"
+    },
+    {
+      "index": 72,
+      "id": "story-88221d60ed2d28b5bc2f",
+      "length_bucket": "long",
+      "tokens": 445,
+      "decision": "retain_with_observation",
+      "note": "士兵发现营火后加入同伴，地点与人物一致。"
+    },
+    {
+      "index": 73,
+      "id": "story-6123a10cb059a3ff4903",
+      "length_bucket": "long",
+      "tokens": 388,
+      "decision": "retain_with_observation",
+      "note": "母女探索富裕国度，描写笼统但主线稳定。"
+    },
+    {
+      "index": 74,
+      "id": "story-19502428d7b3cea98803",
+      "length_bucket": "long",
+      "tokens": 419,
+      "decision": "retain_with_observation",
+      "note": "孩子按烤箱按钮导致蛋糕烤焦，道歉再做新蛋糕，因果和结果明确。"
+    },
+    {
+      "index": 75,
+      "id": "story-12ff2ad3a1877659fb69",
+      "length_bucket": "long",
+      "tokens": 396,
+      "decision": "retain_with_observation",
+      "note": "女孩受伤由家人送医后恢复，人物与处理链清楚。"
+    },
+    {
+      "index": 76,
+      "id": "story-b2717a0a664a64142c75",
+      "length_bucket": "over_window",
+      "tokens": 558,
+      "decision": "retain_with_observation",
+      "note": "朋友互嘲狗后与狗和解，称谓变化属于争执内容而非叙述人物混乱。"
+    },
+    {
+      "index": 77,
+      "id": "story-17bb8f45df85a4c59f76",
+      "length_bucket": "over_window",
+      "tokens": 580,
+      "decision": "retain_with_observation",
+      "note": "母亲忙完给灯换灯泡，等待与结果完整。"
+    },
+    {
+      "index": 78,
+      "id": "story-f9abdcfed004822b7f01",
+      "length_bucket": "over_window",
+      "tokens": 814,
+      "decision": "retain_with_observation",
+      "note": "探索树洞惊动松鼠，解释后获邀请看收藏，冲突化解清楚。"
+    },
+    {
+      "index": 79,
+      "id": "story-f7b83f7b1143ec2b69d1",
+      "length_bucket": "over_window",
+      "tokens": 1063,
+      "decision": "retain_with_observation",
+      "note": "贪心切大蛋糕掉地，母亲教导后分享剩余蛋糕，事件链可跟随。"
+    },
+    {
+      "index": 80,
+      "id": "story-d3f751eed5f7d6bab6fd",
+      "length_bucket": "over_window",
+      "tokens": 868,
+      "decision": "retain_with_observation",
+      "note": "玩骑士惊醒狗后道歉，结尾外貌寓意与具体事件匹配较弱。"
+    },
+    {
+      "index": 81,
+      "id": "story-9626e47bae32ea3b3453",
+      "length_bucket": "over_window",
+      "tokens": 821,
+      "decision": "retain_with_observation",
+      "note": "女孩误玩针刺手，母亲清理并改用珠子，人物与结果明确。"
+    },
+    {
+      "index": 82,
+      "id": "story-6decc6c8f5f30f2119c1",
+      "length_bucket": "over_window",
+      "tokens": 807,
+      "decision": "retain_with_observation",
+      "note": "玩具熊失踪后写信归来，童话人格化设定可接受；seat反复误用为sit。"
+    },
+    {
+      "index": 83,
+      "id": "story-bd38c0549f04a400ba14",
+      "length_bucket": "over_window",
+      "tokens": 669,
+      "decision": "retain_with_observation",
+      "note": "系鞋带被气球吸引，最后记起鞋带再出发，伏笔有回收。"
+    },
+    {
+      "index": 84,
+      "id": "story-502c5d55319c79683354",
+      "length_bucket": "over_window",
+      "tokens": 690,
+      "decision": "retain_with_observation",
+      "note": "双胞胎讨论换牙与牙仙后睡觉，主线一致；三岁掉牙属于年龄设定疑点。"
+    },
+    {
+      "index": 85,
+      "id": "story-0597962deea20824ae11",
+      "length_bucket": "over_window",
+      "tokens": 659,
+      "decision": "retain_with_observation",
+      "note": "发现骨架求助，母亲给恐龙可能性，保留疑问不自动判错。"
+    },
+    {
+      "index": 86,
+      "id": "story-1743a78b47208b52681a",
+      "length_bucket": "over_window",
+      "tokens": 768,
+      "decision": "exclude_from_v2_training",
+      "note": "真熊追逐与纸箱海盗游戏混合，结尾无视仍咆哮的熊却快乐玩耍，危险/事件状态未解决。"
+    },
+    {
+      "index": 87,
+      "id": "story-3a553143e60034342837",
+      "length_bucket": "over_window",
+      "tokens": 547,
+      "decision": "retain_with_observation",
+      "note": "孩子与父母接触海豚后告别，人物事件一致。"
+    },
+    {
+      "index": 88,
+      "id": "story-5b41fd6d3a11112829d0",
+      "length_bucket": "over_window",
+      "tokens": 671,
+      "decision": "retain_with_observation",
+      "note": "拥抱松树转为与朋友亲吻后吃点心，主线松散但明确时间顺序。"
+    },
+    {
+      "index": 89,
+      "id": "story-ed8ac6a0ecbb7c1c2fe3",
+      "length_bucket": "over_window",
+      "tokens": 967,
+      "decision": "retain_with_observation",
+      "note": "孩子尝试辣椒，回忆过去尝沙拉后接受，前后动机明确。"
+    },
+    {
+      "index": 90,
+      "id": "story-14e261fd79665bf82864",
+      "length_bucket": "over_window",
+      "tokens": 800,
+      "decision": "retain_with_observation",
+      "note": "争抢灯后道歉分享，冲突与处理清楚。"
+    },
+    {
+      "index": 91,
+      "id": "story-0d23bbe4a8c258fab950",
+      "length_bucket": "over_window",
+      "tokens": 516,
+      "decision": "exclude_from_v2_training",
+      "note": "鸟离开被解释成让食物给陌生男子，未提供支持该意图的情节。"
+    },
+    {
+      "index": 92,
+      "id": "story-cf9b69e93468e8bdbfe2",
+      "length_bucket": "over_window",
+      "tokens": 712,
+      "decision": "exclude_from_v2_training",
+      "note": "与青蛙和解后突然说忘记黑暗，前文没有黑暗情境。"
+    },
+    {
+      "index": 93,
+      "id": "story-87a0f0436a8eec304aaf",
+      "length_bucket": "over_window",
+      "tokens": 620,
+      "decision": "retain_with_observation",
+      "note": "一顶小冠同时卡在两个头上，夸张动作，其他争抢与轮流的主线清楚。"
+    },
+    {
+      "index": 94,
+      "id": "story-3b212f403c468638f9e5",
+      "length_bucket": "over_window",
+      "tokens": 746,
+      "decision": "retain_with_observation",
+      "note": "怕吵小羊到理解孤独并一起玩，人物和动机一致。"
+    },
+    {
+      "index": 95,
+      "id": "story-751a79f3260d2c50df2c",
+      "length_bucket": "over_window",
+      "tokens": 966,
+      "decision": "retain_with_observation",
+      "note": "爬树被狗吓落受伤，由母亲照料并反思，事件与后果相连。"
+    },
+    {
+      "index": 96,
+      "id": "story-f7eecd66e77d6247f8a9",
+      "length_bucket": "over_window",
+      "tokens": 761,
+      "decision": "retain_with_observation",
+      "note": "纸箱被狗破坏、追赶后母亲救助并换玩具，事件清楚。"
+    },
+    {
+      "index": 97,
+      "id": "story-568b5348bfd3eebd37f4",
+      "length_bucket": "over_window",
+      "tokens": 529,
+      "decision": "retain_with_observation",
+      "note": "纸箱公主游戏遭火灾的悲剧有明确收尾，悲剧不是语义错误。"
+    },
+    {
+      "index": 98,
+      "id": "story-3ac2dadc1a406d9e4122",
+      "length_bucket": "over_window",
+      "tokens": 867,
+      "decision": "retain_with_observation",
+      "note": "女孩吹口哨陪修车工，修好车后告别，动机与结果一致。"
+    },
+    {
+      "index": 99,
+      "id": "story-c0cdd8f57e9e2f9190c2",
+      "length_bucket": "over_window",
+      "tokens": 555,
+      "decision": "retain_with_observation",
+      "note": "女孩向父亲展示舞蹈并获鼓励，人物事件完整。"
+    },
+    {
+      "index": 100,
+      "id": "story-b0200fa58ef5cb33b608",
+      "length_bucket": "over_window",
+      "tokens": 929,
+      "decision": "retain_with_observation",
+      "note": "舞者体重与饮食对话有明确目标与变化，非现实医疗建议。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "step": 2000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " Every day they would go to the market and see the biggest mountain. The traptains were very big, it was so big that they wanted to see the trail and play together.\nOne day, they saw a beautiful butterfly. The butterfly was very excited and said, \"Look at this bird!\" The friends all laughed and started to clap. They looked at it with joy.\nThe butterfly said, \"Wow! That is"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " Every day the bird would go to the cage and the bird would bring her food and make sure it was safe.\nOne day, the bird found a very special bird. The bird was so happy to share it with the bird. But then, the bird was being sad. She tried to take the bird away from it, but it was too late.\nThe bird felt sad for the bird's kind and said, \"If"
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He would throw them in his room and make it spin all day long. He loved going to the beach, and they both enjoyed it.\nSuddenly, he heard a loud noise. He got down and saw a big truck coming towards him. He stopped and looked around. He saw that the truck was stuck in a deep hole. He was so scared and he ran back to his mommy for help.\nAs he was running "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He had a big pile of soap all he could do something special. He was so excited and wanted to make a big castle with his family.\nBonnie asked his dad to help him fill the garden. His dad said yes, and Bonnie was very excited. She grabbed some big stones and put them in a bucket and started to work.\nThe bunny was very happy and he couldn't wait to help"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Blossy would come and make beautiful flowers with her friend, Sammy. One day Blossy saw an old man walking by. He wanted to take the flower home with him. So he asked Sammy if he could have it. \nBlossy replied yes, so the old man took the flower out of the tree. He took the flower and put it in his pocket. Sammy put the flower in a special "
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a group of birds flying around him. He wanted to catch them, but the birds started to move. John was so worried that he just wanted to run away.\nHe wanted to make his way up close, so he asked his mom, \"Can I catch some bird?\"\nHis mom smiled and said, \"Yes, of course, but be careful.\"\nJohn ran to the garden and saw a big bird"
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw it around and throw the automobile from his toy soldiers. One day, Timmy's mom took him to the store. Timmy was so excited to see it. He ran to his mom and said, \"Mommy, this is a soldier today. What's that big one?\" \n\"It's a special dar and useful button!\" Timmy exclaimed.\nHis mom smiled and said, \"That's "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a big castle with lots of other kingdom. Everyone was happy and excited to see the king very well.\nOne day, the king went on a trail and stopped looking at a big boat. He wanted to try it, but the captain was too strong. He told his friends about it. His friends were sad and told him not to worry.\nThe king said that he should not touch the "
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was a small dog and the rabbit were best friends.\nOne day, the monkey and the rabbit were playing in the park when they saw a big box. The rabbit said: \"Let's play with it!\" The monkey agreed and they went to the box. They looked around for a long time, but they couldn't find the box.\nThe monkey said, \"I'm sorry, turkey. Don't worry, that "
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw many trees and flowers. Sam was very happy to see the trees and the birds. He wanted to climb on the tree and see what was inside.\nSam saw a big tree. He thought it was very interesting. He wanted to climb the tree so much. He climbed up the tree and climbed up. But there was a big tree. The tree was very high for Sam to climb. Sam did not climb "
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "step": 200,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " Every day they saw something new and exciting. It was a big, brown rabbit. The rabbit wanted to know what it was, but it was a friendly fox with a long tail.\nThe fox asked the rabbit why was an old bear. The rabbit said he would love to help the fox.\nThe rabbit said it was very nice and special. The fox said that they should always ask for help and that it can help"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " Every day the bird would fly around the cage and sing all day long. The bird would fly around the cage every day, and it would fly in the sky.\nOne day, a little child came across the cage. The child wanted to stay and sing her new friend. She tried her best to be friends with his friends and she flew with him.\nThe butterfly flew around the cage and sang her songs. After a"
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He would throw them around and throw them. One day the little boy saw the little boy crying. The little boy asked the boy why he was crying and he said he was sorry. The little boy said he was sorry. He went to his mom and took him to the doctor. He put his toy back on the toy and the doctor gave him a big hug. The little boy smiled and said he was very"
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He had many fun things to do. He liked to run around and explore the world. \nOne day, Bonnie was walking and he heard a loud noise. He looked up and saw a big box with a big, scary monster! \nHe had never seen anything like it before. He knew he would be friends with his friends and he ran away. After a while, Bonnie was sad and his friends were very "
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Blossom would come and make beautiful flowers with her friend, Sammy. One day Blossy and Sammy were both walking through the garden. Blossy saw a big and pretty flower in the garden. \"What are you doing?\", Blossy asked, \"I am looking for a flower for me.\"\nThe flower replied, \"I found a flower, but I want to keep it all around us and make it "
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a group of birds flying around him. He wanted to catch them and play with them.\nJohn and his friends decided to join in, and even their friends soon. They wanted to join in, but they had to stay close to their garden and listen to their mom.\nJohn said it was time to go home. His mom said that they could stay safe for the next day. John smiled "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw it around and throw the aster all day long. But sometimes, Timmy had to clean the dust of the dust of the dust of his toys.\nOne day, Timmy put his toy into his room and ran outside. He saw a butterfly and he was very happy to see it more fun. He went back to pick it up, leaving it with his toy for a long time. Timmy smiled "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a big house with lots of other kingdoms. Every day, the king would come to the kingdom and watch the kingdom.\nOne day, the king arrived at a big box. It was a beautiful package with lots of money to buy. The kingdom knew that the kingdom was his special package and he had never seen before.\nThe kingdom was very excited and said, \"Thank"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was a very honest. The rabbit was very happy and loved to share every day.\nOne day, the monkey and the rabbit were playing hide-and-seek. They both wanted to hide and seek. So, they went searching for more time.\nAs they were hiding, they found a hidden hidden behind a tree. They both found a big, red ball, and they had never seen it before. The rabbit "
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw many trees and flowers. Sam was very happy to see the trees and the birds. He wanted to see how many it was.\nSuddenly, Sam saw a big hill. He thought it was fun to climb it, but he did not want to climb it. He looked around for a long time, but he couldn't see the top. He thought of a plan, but nothing happened.\nThen, Sam had an idea"
+    }
+  ]
+}
