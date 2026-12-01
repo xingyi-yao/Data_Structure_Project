@@ -1,0 +1,17 @@
+{
+  "measured_cases": 12,
+  "all_integer_outputs_equal": true,
+  "boundary_pairs_checked": 824,
+  "random_pairs_checked": 55296,
+  "production_batches_checked": 60,
+  "max_materialized_bytes": 176553984,
+  "memory_budget_bytes": 268435456,
+  "input_hashes_unchanged": true,
+  "benchmark_script_sha256_verified": true,
+  "protected_code_and_data_unchanged": true,
+  "full_tests": "64 passed; 38 subtests passed; zero skipped",
+  "chart_visual_inspection": "both PNGs inspected; labels and legends readable",
+  "formal_training_started": false,
+  "final_test_used": false,
+  "source_data_version": "9773bdcf9d1e58e56c72e00c628fc401a400c736ce3a0f26e84da66e10d03239"
+}
