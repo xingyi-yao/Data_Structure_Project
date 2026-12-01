@@ -1,0 +1,8 @@
+# B: Windows / Python 3.12 / RTX 50-series validation environment.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+sympy==1.13.3
+numpy
+matplotlib
+pytest
+psutil

@@ -78,3 +78,24 @@ python -m src.training.finetune --config configs/finetune_stack_queue.json --che
 ```
 
 如果继续使用配置中的隔离子目录，则正式交付时将两份best复制到上述UI默认位置，复制前核对目标文件，保留已有模型，不直接覆盖。词表已内嵌，无需另外替换共享tokenizer.json。本轮没有正式权重，因此未执行发布复制；已完成的是两阶段短权重通过原ModelService的加载与生成核查，未声称完成浏览器中的正式演示。
+
+## CUDA环境与强制GPU核查
+
+本机显卡为RTX 5070 Laptop GPU，驱动573.22，约8GB显存。原验证环境使用CPU版PyTorch，因此原CUDA用例曾跳过；这不代表本机没有NVIDIA显卡。针对该Blackwell显卡，补验采用官方PyTorch 2.7.1+cu128构建。驱动保持不变，无需另装完整CUDA Toolkit来运行此预编译包。
+
+在新克隆中建立GPU环境的通用方法：
+
+```powershell
+python -m venv .venv-cuda
+.venv-cuda\Scripts\python.exe -m pip install -r configs/requirements-cuda.txt
+.venv-cuda\Scripts\python.exe -m pytest tests/test_generation.py::TestGeneration::test_cuda -q
+.venv-cuda\Scripts\python.exe -m pytest -q -rs
+.venv-cuda\Scripts\python.exe -m src.training.smoke_check --device cuda
+.venv-cuda\Scripts\python.exe -m src.training.cuda_preflight
+```
+
+本次实际GPU解释器位于仓库旁的 `../venv-cuda/Scripts/python.exe`，CPU解释器仍保留在 `../venv/Scripts/python.exe`。GPU环境独立安装PyTorch和对应SymPy，通用依赖只读复用CPU环境，不修改旧环境或系统Python。
+
+`smoke_check --device cuda` 在CUDA不可用时直接失败，不将跳过当通过；检查真实模型的前向、反向、保存、加载、中断恢复、微调与缓存输出一致性。恢复对照启用确定性算法与CUBLAS_WORKSPACE_CONFIG，结果见 `docs/evidence/b_cuda_smoke_check.json`。
+
+`cuda_preflight` 保持正式候选的512上下文、128维、4层、4头、batch16，分别运行10步预训练和微调；它只验证GPU容量和运行闭环，不是正式训练。输出峰值显存和配置到 `docs/evidence/b_cuda_preflight.json`；计时包含数据和绘图，不用作C的缓存性能结果。正式训练仍按前文配置运行，选择GPU环境并传入 `--device cuda`。

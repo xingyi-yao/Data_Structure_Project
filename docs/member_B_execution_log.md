@@ -144,3 +144,32 @@ main原有 `data/raw/` 小文本、问答和旧processed示例路径保持不变
 补充代码与核查记录已成功发布，提交为 `04e76583c45e8052296e8cd788d80cef8d360149`。最后复核C原UI发现它默认读取根checkpoints中的两份best，而候选配置采用隔离子目录；已在 `docs/training.md` 补充命令行路径覆盖与交付方式，不修改C的UI配置。本轮没有正式权重可供复制，正式训练后才执行该交接。此说明与本记录的文档更新继续推送同一member-B分支。
 
 为避免Windows或其他平台克隆时自动转换换行而破坏校验，本轮只针对B归档与准备数据追加 `.gitattributes` 规则；新数据固定UTF-8/LF。归档历史文件本来存在的尾随空白保持原样，非归档改动通过 `git diff --check`。`archive/conftest.py` 仅阻止pytest执行历史版本测试，原归档测试文件没有改写。
+
+
+## 十、2026年12月1日追加：CUDA补验已完成
+
+用户要求补齐此前跳过的GPU验证。本轮先用nvidia-smi确认本机确有NVIDIA GeForce RTX 5070 Laptop GPU、驱动573.22、约8GB显存。此前跳过的原因是验证环境安装了PyTorch 2.5.1+cpu，不能据此推断硬件没有GPU。本轮不修改驱动、A/C代码或main。
+
+在工作区建立 `work/venv-cuda`，独立安装官方PyTorch 2.7.1+cu128及SymPy 1.13.3，通用依赖只读复用原CPU环境。已重新检查原CPU环境仍为2.5.1+cpu，没有更新系统Python或用户已有Conda环境。GPU实际加载的torch模块来自venv-cuda目录。
+
+针对RTX 50系列选择官方支持Blackwell的CUDA 12.8构建。安装包为3,273,024,349字节，普通代理传输存在提前断开；改用分段校验及官方CDN直连断点续传，最终完整SHA256为 `2bb8c05d48ba815b316879a18195d53a6472a03e297d971e916753f8e1053d30`，与官方索引一致后才安装。仅清理了确认位于工作区的可重建cuda_parts下载缓存，未清理旧成果。系统代理设置保持原样。
+
+实际GPU结果如下：
+
+| 检查 | 操作与位置 | 结果 |
+|---|---|---|
+| CUDA硬件执行 | CUDA环境中创建GPU矩阵并相乘，执行同步后检查数值 | 通过，实际设备为RTX 5070，计算能力12.0，运行时CUDA12.8 |
+| 原先跳过的测试 | `tests/test_generation.py::TestGeneration::test_cuda`，原测试文件未修改 | 1项通过 |
+| 全套测试 | CUDA环境运行 `python -m pytest -q -rs` | 56项通过、34个subtests通过、0跳过 |
+| 真实模型闭环 | `python -m src.training.smoke_check --device cuda` | GPU前向、反向、保存、加载、6步预训练和6步微调通过 |
+| GPU中断恢复 | 第2步后模拟中断，再恢复至第6步；开启确定性算法及CUBLAS工作区配置 | 参数最大差0，训练历史一致 |
+| C原加载和生成接口 | 分别加载两阶段短权重，在GPU比较缓存／普通Greedy输出 | 均可加载，输出一致；C代码未修改 |
+| 正式候选配置容量 | `python -m src.training.cuda_preflight` | 512上下文、128维、4层、4头、batch16，10步预训练与10步微调通过 |
+
+候选模型参数量883,456，PyTorch峰值分配显存992,390,144字节，约946.4MiB。此口径不包含驱动等全部GPU占用，不能当成nvidia-smi总显存，也不是C的性能优化结果。短运行计时包含数据准备与绘图，不据此声称缓存加速。
+
+预检权重和原始日志位于本仓库 `outputs/cuda-preflight-20261201-105030/`，按既有规则不上传权重。它们仅证明配置可在GPU运行，不能作为正式预训练或最终微调成果；未使用最终50题，也未填写正式故事连贯性、任务准确率或缓存性能数字。
+
+证据文件为 `docs/evidence/b_cuda_targeted_test.txt`、`b_cuda_tests.txt`、`b_cuda_smoke_check.json`、`b_cuda_preflight.json` 和 `b_cuda_validation_summary.json`。新增B预检入口和可复现GPU依赖清单 `configs/requirements-cuda.txt`，实际命令补充在 `docs/training.md`；.gitignore仅追加GPU虚拟环境忽略规则。
+
+截至此次补验，原“55通过、1项CUDA跳过”仅为历史CPU环境结果；当前CUDA环境的全套结果已经是“56通过、无跳过”。本轮GPU记录和B核查入口继续发布到member-B，A/C源文件与所选main版本的差异仍为0。正式长训练仍属于下一阶段。

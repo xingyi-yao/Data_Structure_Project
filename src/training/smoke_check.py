@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import tempfile
 import logging
+import os
 from unittest.mock import patch
 import torch
 from config import PROJECT_ROOT
@@ -15,10 +16,20 @@ from .prepare_data import read_jsonl, write_json, write_jsonl
 from .evaluate_tasks import score_checkpoint
 
 
-def run(output):
+def run(output, device='cpu'):
     torch.set_num_threads(2)
-    evidence = dict(purpose='integration smoke test only; not formal training or final acceptance', device='cpu',
+    if device == 'cuda':
+        os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
+        torch.use_deterministic_algorithms(True)
+    if device == 'cuda' and not torch.cuda.is_available():
+        raise RuntimeError('要求实际CUDA验证，但当前环境不可用CUDA；不得跳过后算作通过')
+    evidence = dict(purpose='integration smoke test only; not formal training or final acceptance', device=device,
                     packages={name: importlib.metadata.version(name) for name in ('torch', 'numpy', 'matplotlib', 'pytest')})
+    if device == 'cuda':
+        torch.cuda.reset_peak_memory_stats()
+        evidence['gpu'] = dict(name=torch.cuda.get_device_name(0), capability=list(torch.cuda.get_device_capability(0)),
+                               cuda_runtime=torch.version.cuda, total_memory_bytes=torch.cuda.get_device_properties(0).total_memory,
+                               deterministic_algorithms=True)
     class ClosingTemporaryDirectory(tempfile.TemporaryDirectory):
         def cleanup(self):
             # C 的原日志工具持有Windows文件句柄；只关闭本次临时目录下的handler。
@@ -43,7 +54,7 @@ def run(output):
         def args(name, fine=False):
             values = ['--data', str((tasks if fine else stories)/'train.jsonl'), '--val-data', str((tasks if fine else stories)/'val.jsonl'),
                       '--checkpoint-dir', str(root/name/'checkpoints'), '--output-dir', str(root/name/'logs'),
-                      '--device', 'cpu', '--max-steps', '6', '--warmup-steps', '1', '--batch-size', '2',
+                      '--device', device, '--max-steps', '6', '--warmup-steps', '1', '--batch-size', '2',
                       '--eval-interval', '2', '--eval-batches', '2', '--prompts', str(root/'prompts.json'), '--sample-tokens', '4']
             if fine:
                 values += ['--batch-size', '4', '--checkpoint', str(root/'full/checkpoints/pretrain_best.pt'), '--replay-data', str(stories/'train.jsonl'),
@@ -80,24 +91,29 @@ def run(output):
         fine_args = args('finetune', True)
         fine, fine_tokenizer, fine_history = trainer.run_training(fine_args, True)
         path = root/'finetune/checkpoints/finetune_best.pt'
-        restored, restored_tokenizer, state = load_checkpoint(path)
+        restored, restored_tokenizer, state = load_checkpoint(path, device)
         assert state['parent_checkpoint']['sha256'] == trainer.file_hash(fine_args.checkpoint)
         assert fine_tokenizer.to_dict() == tokenizer.to_dict() == restored_tokenizer.to_dict()
         services = {}
         for name, checkpoint in (('pretrain', fine_args.checkpoint), ('finetune', path)):
-            service = ModelService(device='cpu')
+            service = ModelService(device=device)
             metadata = service.load_model(checkpoint)
             result = service.generate('One day', 4, strategy='greedy', use_kv_cache=True)
+            plain = service.generate('One day', 4, strategy='greedy', use_kv_cache=False)
             assert result['generated_tokens'] == 4
-            services[name] = dict(loaded=True, generated_tokens=4, vocab_size=metadata['vocab_size'])
+            assert result['text'] == plain['text']
+            services[name] = dict(loaded=True, generated_tokens=4, vocab_size=metadata['vocab_size'], cache_output_equal=True)
         evidence['ui_service'] = services
         evidence['finetune'] = dict(steps=6, parent_hash_verified=True, same_vocabulary=True,
                                      story_validation_recorded='story_val' in fine_history[-1], story_replay_examples_per_batch=1)
-        scored = score_checkpoint(path, read_jsonl(tasks/'val.jsonl'), max_new_tokens=16)
+        scored = score_checkpoint(path, read_jsonl(tasks/'val.jsonl'), device=device, max_new_tokens=16)
         evidence['task_evaluator'] = dict(validation_examples_scored=len(scored['predictions']), final_test_used=False)
         evidence['stage_samples'] = dict(early=True, middle=True, end=True, settings_identical=True)
         for label in ('early', 'middle', 'end'):
             assert (root/f'full/logs/samples_{label}.json').is_file()
+    if device == 'cuda':
+        torch.cuda.synchronize()
+        evidence['gpu']['peak_memory_allocated_bytes'] = torch.cuda.max_memory_allocated()
     write_json(output, evidence)
     print(json.dumps(evidence, indent=2))
 
@@ -105,7 +121,9 @@ def run(output):
 if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=PROJECT_ROOT/'docs/evidence/b_smoke_check.json')
+    parser.add_argument('--output', type=Path)
+    parser.add_argument('--device', choices=('cpu', 'cuda'), default='cpu')
     args = parser.parse_args()
     (PROJECT_ROOT/'outputs').mkdir(exist_ok=True)
-    run(args.output)
+    output = args.output or PROJECT_ROOT/f'docs/evidence/{"b_cuda_smoke_check" if args.device == "cuda" else "b_smoke_check"}.json'
+    run(output, args.device)

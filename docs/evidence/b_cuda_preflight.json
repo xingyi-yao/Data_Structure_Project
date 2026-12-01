@@ -1,0 +1,64 @@
+{
+  "purpose": "GPU capacity and training integration preflight only; not formal experiment",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "cudnn": 90701,
+  "driver": "573.22",
+  "model": {
+    "vocab_size": 96,
+    "context_length": 512,
+    "n_embd": 128,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "parameters": 883456,
+  "batch_size": 16,
+  "pretrain_steps": 10,
+  "finetune_steps": 10,
+  "story_replay_fraction": 0.25,
+  "pretrain_wall_seconds": 8.56717200006824,
+  "finetune_wall_seconds": 4.649315000046045,
+  "peak_memory_allocated_bytes": 992390144,
+  "pretrain_history": [
+    {
+      "step": 5,
+      "learning_rate": 0.00021666226336928708,
+      "eligible": true,
+      "train": 4.120895148830827,
+      "val": 4.120483549115713
+    },
+    {
+      "step": 10,
+      "learning_rate": 3e-05,
+      "eligible": true,
+      "train": 3.942523856076104,
+      "val": 3.942912410961985
+    }
+  ],
+  "finetune_history": [
+    {
+      "step": 5,
+      "learning_rate": 7.222075445642904e-06,
+      "eligible": true,
+      "train": 4.345439399778843,
+      "val": 4.365587837842046,
+      "story_val": 3.9367484427488186
+    },
+    {
+      "step": 10,
+      "learning_rate": 1e-06,
+      "eligible": true,
+      "train": 4.3343669980764385,
+      "val": 4.354362439136116,
+      "story_val": 3.934669189953833
+    }
+  ],
+  "local_artifacts": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\outputs\\cuda-preflight-20261201-105030",
+  "final_test_used": false
+}

@@ -4,6 +4,7 @@
 !/outputs/**/
 !/outputs/**/.gitkeep
 .venv/
+.venv-cuda/
 __pycache__/
 *.pyc
 
