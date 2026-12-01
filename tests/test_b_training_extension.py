@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+import json
 from pathlib import Path
 from unittest.mock import patch
 import torch
@@ -12,6 +13,15 @@ from src.training.trainer import parse_args, run_training, file_hash
 
 
 class TestTrainingExtension(unittest.TestCase):
+    def test_resume_can_clear_warm_start_from_config(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            config=root/'config.json'
+            config.write_text(json.dumps({'warm_start':str(root/'source.pt')}),encoding='utf-8')
+            args=parse_args(False,['--config',str(config),'--resume',str(root/'last.pt'),'--no-warm-start'])
+            self.assertIsNone(args.warm_start)
+            self.assertEqual(args.resume,root/'last.pt')
+
     @unittest.skipUnless(torch.cuda.is_available(), 'requires real CUDA')
     def test_bf16_update_and_fp32_checkpoint_remain_compatible(self):
         model = GPT(3,16,32,1,0,4).cuda()

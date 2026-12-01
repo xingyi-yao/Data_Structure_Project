@@ -8,6 +8,7 @@ import string
 import unicodedata
 import urllib.request
 import time
+import gzip
 from collections import Counter
 from pathlib import Path
 
@@ -32,6 +33,9 @@ def write_jsonl(path, records):
 
 
 def read_jsonl(path):
+    if Path(path).suffix == '.gz':
+        with gzip.open(path, 'rt', encoding='utf-8') as stream:
+            return [json.loads(line) for line in stream if line.strip()]
     return [json.loads(line) for line in Path(path).read_text(encoding='utf-8').splitlines() if line.strip()]
 
 

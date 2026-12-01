@@ -1,0 +1,62 @@
+{
+  "step": 500,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " One day, the ree liall big and hads cand a sorl this band her. She was to to ther naw and she eand he thappy ond hidely to cars. Onooke day, saw She ref the to"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " One liked howr a loay loved to poce calide sorl the shand her ad hing so. She liovery way sheing ing trand sue tle to day, Lily wento mommy ose. She rem the to"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " He wer sook he was a day and ther saingid, sord. They and her gich was they ther the saing, and and a band sumed hidely to cars. Ther, beamars and tire to ands"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " One day, the ree day, the was fards cand a sord the shane her and hour. She to forn and and wing ing thatpy waskll to not cad. Suddon, he furs and tirl at and "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " One day, the ree day day, saw had saix ind sor rut ing neack, \"Lold. She the they nit's yo, \"Ind ine to appy and higely to cars.\"Oner, he fars and tire and cri"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " One day, the reard a day, said, the ling a sororthe shane hing and was on to they lith and, aing ine thatpla betle to name. The pento was ands, woind so the to"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " One day, the ree day day, saw theys cand a sord. Thimband her ad a wand to fut fores. She denied the thappy was law and to cam suento mommmy se. She he to hat "
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Onamed to every. Every bearand had and ith sororthe shand her ad and day. He liked a liky so ind ing to hem to tlew and to caris. Onower and saw hing so day, s"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " One day, the ree do and saw to hads calind sord. One day, he girl to day. She livent said, being ind thatplay, tle wery bock and and bird ands and tird and cro"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " One day, therree don day, was fary mom but sor rum. He went happy houd. She ther wer andy sheing ing thatpla betl wither so day. Oner, he was law mom so the th"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "step": 500,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to eat. She was a big bang it and saw a big little bird. She saw a beautiful big box and wanted to be nice and she didn't eat. She asked her mom said, but it was so much. She took a big noise. She told her mom her mum and tried to the big eyes. She looked at it with her mommy for her and she said her mommy"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " Everyday, she liked to go to the flowers and the garden. One day, she asked her mommy and she wanted to help. Lily was very sad. The little girl wanted to play together. She wanted to make her mommy.\nLily felt happy to the m sad and saw a beautiful flower. She was happy and her mommy. She felt so happy and felt very happy that she had an else. She saw a very "
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They were many things and go to the park. One day, they were playing with a big house. They are very much fun.\n\"Wow, she saw a big dog on the kitchen. Lily. She asked it to make a small toy ball. She said Lily, \"I want to play with you want to eat. You love you to help me you, there, they are happy. You can do to eat a big "
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Every day when he found a big tree. One day the frog was a big man called a big bird. The man was to eat. He wanted to be the track with a big toy dog from the bird. He thought it was so much fun to the sky. She tried to find the sun up the bump. He wanted to come down, but it was too fast of his friend. He had a great"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " Every day she would go to eat. One day, the track of a big man said to the bird. Suddenly, she found a little girl was a big, she wanted to a big noise. The little boy was very nice boy felt so much. She saw a big noise. She saw a big cat and tried to get it and started to go to the store, yellow park for the box and said, he "
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " Every day she would go to eat. She was a big bzult and the track and went over to make a big tree. She saw a voice on, and wanted to play together. She wanted to make many things.\nOne day, she saw a little girl named Lily had a small bird. \"No, we play of the m so happy and play with it with her mommy for the box of the cit."
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would watch the park and eat. He asked a big tree. He didn't listen to play with his head. She found a long time for a big, and said, \"Can you?\" Lily wanted to make many things. He had to do the tree again. He looked around for a big ball and it. He was in the park. He thought the mtered into the room and said. He said, he "
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Every day she would play with her toys. One day day, she saw her mom asked her mommy and she wanted to help.\nLily was very sad that she wanted to get the bird. She asked her mom said, \"Yes, \"Yes, you to try to the sky. She said, \"I will be safe.\"\nAs she saw a big big box and put the store, they had an and the bird said, he "
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " Every day she would play with her toys. One day, Lily's mom and told her mommy and play with her mommy and asked her friend. \nLily went to the park on the bird. One day, she told her mommy if she felt happy to try her new toys. She found her mom and said she smiled and said the mcal with her mommy for a big car. She put her to her mom that "
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " Every day she would go to eat. She was a big bzult and the track and it was very old and saw it was very excited. She opened the track and a big noise. The little boy was very nice and he had to try to the sky. She started to the tra garden. But she saw it is not want to go to the forest, they had an and the garden. She smiled "
+    }
+  ]
+}

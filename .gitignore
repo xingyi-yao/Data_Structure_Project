@@ -15,3 +15,4 @@ __pycache__/
 
 # B 数据准备的可重建下载缓存；来源说明与许可证仍入库。
 /data/sources/tinystories/stories.jsonl
+/data/sources/tinystories/stories_100k.jsonl

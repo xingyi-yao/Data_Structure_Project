@@ -14,6 +14,7 @@ import psutil
 from config import PROJECT_ROOT
 from src.tokenizer import load_tokenizer
 from .dataset import DocumentDataset
+from .document_encoding import make_document_encoder
 from .prepare_data import read_jsonl, write_json
 
 
@@ -137,8 +138,10 @@ def sha(path):
 
 def run(args):
     torch.set_num_threads(1)
-    source = PROJECT_ROOT/'data/prepared/stories/train.jsonl'
-    vocabulary = PROJECT_ROOT/'data/prepared/tokenizer.json'
+    source = Path(getattr(args,'data',PROJECT_ROOT/'data/prepared/stories/train.jsonl'))
+    vocabulary = Path(getattr(args,'tokenizer',PROJECT_ROOT/'data/prepared/tokenizer.json'))
+    source = source if source.is_absolute() else PROJECT_ROOT/source
+    vocabulary = vocabulary if vocabulary.is_absolute() else PROJECT_ROOT/vocabulary
     hashes = dict(train=sha(source), tokenizer=sha(vocabulary))
     all_rows = read_jsonl(source)
     chosen = random.Random(args.seed).sample(all_rows, max(args.documents))
@@ -158,8 +161,10 @@ def run(args):
             sampling='uniform document then uniform valid start, matching production; each round has a fresh precomputed plan shared by both stores'),
         environment=dict(python=platform.python_version(), torch=torch.__version__, system=platform.system(),
                          release=platform.release(), processor=platform.processor()),
-        inputs=dict(train_path=str(source.relative_to(PROJECT_ROOT)), hashes=hashes,
-                    selected=[dict(id=r['id'], characters=len(r['text'])) for r in chosen]),
+        inputs=dict(train_path=source.relative_to(PROJECT_ROOT).as_posix(),
+                    tokenizer_path=vocabulary.relative_to(PROJECT_ROOT).as_posix(),
+                    full_train_documents=len(all_rows), hashes=hashes,
+                    selected=[dict(id=r['id'], characters=len(r['text']),tokens=len(ids)) for r,ids in zip(chosen,base.documents)]),
         common_encoding_seconds=common_encoding_seconds, script_sha256=sha(__file__), cases=[])
     for count in args.documents:
         docs = base.documents[:count]
@@ -229,10 +234,13 @@ def run(args):
             del lazy, materialized, store, stores
             gc.collect()
     report['full_train_projection'] = []
+    # BPE的字符数不等于token数，容量必须按实际编码长度计算。
+    encode = make_document_encoder(tokenizer)
+    full_lengths = [len(encode(r['text'])) for r in all_rows]
     for width in args.widths:
-        windows = sum(max(1, len(r['text'])-width) for r in all_rows)
+        windows = sum(max(1, length-width) for length in full_lengths)
         report['full_train_projection'].append(dict(width=width, windows=windows,
-            lazy_token_bytes=8*sum(len(r['text']) for r in all_rows), materialized_xy_bytes=16*windows*width,
+            lazy_token_bytes=8*sum(full_lengths), materialized_xy_bytes=16*windows*width,
             compact_shared_xy_window_bytes=8*windows*(width+1), measured=False))
     assert hashes == dict(train=sha(source), tokenizer=sha(vocabulary)), '正式输入被改动'
     report['input_hashes_unchanged'] = True
@@ -301,14 +309,18 @@ def render_report(report, directory):
         '| W | 按需token GiB | 物化x/y GiB | 共享x/y窗口 GiB |', '|---:|---:|---:|---:|']
     for row in report['full_train_projection']:
         lines.append(f'| {row["width"]} | {row["lazy_token_bytes"]/1024**3:.3f} | {row["materialized_xy_bytes"]/1024**3:.2f} | {row["compact_shared_xy_window_bytes"]/1024**3:.2f} |')
-    lines += ['', '容量由真实训练文档长度精确计数后按int64字节数推算，未物化完整18,000篇。任何超过预算的场景在分配前跳过；本次小场景逐项状态见JSON。上述存储不含模型、优化器、GPU显存、操作系统或Python对象。', '',
-              '## 复现', '', '```powershell', 'python -m src.training.window_storage_benchmark', '```', '',
+    command='python -m src.training.window_storage_benchmark --data '+report['inputs']['train_path']+' --tokenizer '+report['inputs'].get('tokenizer_path','data/prepared/tokenizer.json')
+    command+=' --documents '+' '.join(map(str,report['protocol']['documents']))+' --widths '+' '.join(map(str,report['protocol']['widths']))+' --output-dir '+directory.as_posix()
+    lines += ['', f'容量由真实编码后的token长度精确计数后按int64字节数推算，未物化完整{report["inputs"].get("full_train_documents",18000):,}篇。任何超过预算的场景在分配前跳过；本次小场景逐项状态见JSON。上述存储不含模型、优化器、GPU显存、操作系统或Python对象。', '',
+              '## 复现', '', '```powershell', command, '```', '',
               '默认结果目录为 docs/experiments/window_storage/。不同设备、线程数和运行负载会改变耗时；小样本CPU实测不能直接当作完整GPU训练吞吐量。']
     (directory/'REPORT.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--data',type=Path,default=PROJECT_ROOT/'data/prepared/stories/train.jsonl')
+    parser.add_argument('--tokenizer',type=Path,default=PROJECT_ROOT/'data/prepared/tokenizer.json')
     parser.add_argument('--documents', type=int, nargs='+', default=[8,32,64])
     parser.add_argument('--widths', type=int, nargs='+', default=[64,128,256,512])
     parser.add_argument('--batch-size', type=int, default=16)

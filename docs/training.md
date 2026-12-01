@@ -135,3 +135,27 @@ python -m src.training.run_experiment --config configs/pretrain_capacity256_5000
 开发任务评测入口 `evaluate_task_development` 固定抽取验证集64题，种子20261201，栈/队列各32；模型冻结后才使用 `evaluate_tasks --split test` 的最终50题。同一模拟器只核查标准答案，预测必须来自真实模型。
 
 最终权重完成后，可用 `export_model` 导出精简加载文件，再用 `install_demo_weights` 放到现有UI默认的两个checkpoint路径。安装前核对来源哈希，已有不同文件先备份；不修改UI、模型、Tokenizer或推理源代码。当前是否已有正式交付，以本轮实际结果和交付清单为准。
+
+## BPE与扩充语料候选
+
+字符候选未达故事展示标准后，复用现有BPE编码/加载格式，新词表单独保存在 `data/prepared/tokenizer_bpe2048.json`。它只从审阅训练故事学习，原字符词表不覆盖；已有C服务支持内嵌BPE词表，无需修改A/C源文件。BPE基础候选为512上下文、256维、4层4头、4,339,200参数。BPE loss是每词片段交叉熵，不能直接与字符loss比较。
+
+```powershell
+python -m src.training.prepare_bpe_candidate
+python -m src.training.prepare_bpe_candidate --incremental
+python -m src.training.run_experiment --config configs/pretrain_bpe2048_5000.json
+python -m src.training.review_continuations --checkpoint checkpoints/stories_bpe2048_5000/pretrain_best.pt --output docs/experiments/training_extension/bpe2048_development.json --tokens 192
+```
+
+两种词表准备方法得到完全相同的完整词表；增量方法只在B准备层维护受影响词段与最大堆，编码器仍用原实现。数据集构建时还缓存重复词段的编码，缓存不跨词表复用，不改变文档边界或token ID。
+
+扩充版本在原17,906篇审阅训练记录上增加79,528篇，最终训练97,434篇、验证1,000、测试1,000。原验证、测试和BPE词表保持不变；新增故事排除所有原始划分的全文指纹，避免回流。`train_expanded_100k.jsonl.gz`直接供训练读取，完整文件和版本哈希见expanded_data_manifest.json；来源缓存不入Git，固定来源metadata入库。
+
+```powershell
+python -m src.training.prepare_expanded_stories --download
+python -m src.training.run_experiment --config configs/pretrain_bpe_expanded_10000.json
+# 中断后恢复同一轮训练，不能修改总步数或其他恢复约束：
+python -m src.training.run_experiment --config configs/pretrain_bpe_expanded_10000.json --no-warm-start --resume checkpoints/stories_bpe_expanded_10000/pretrain_last.pt
+```
+
+重新下载只用于重建来源；克隆后已有压缩训练文件即可离线训练。原始小版本和失败输出继续保留。BPE长续写使用192个新token，种子42、temperature0.7、top-k20；三阶段160-token记录另存。最终验收提示仍留到模型冻结后，当前是否已经进入微调，以最新执行记录和实际产物为准。

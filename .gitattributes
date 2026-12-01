@@ -4,3 +4,5 @@
 archive/** -text
 data/prepared/** -text
 data/sources/tinystories/stories.metadata.json -text
+*.gz binary
+*.pt binary

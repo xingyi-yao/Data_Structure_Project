@@ -39,6 +39,8 @@ def parser(finetune=False):
     if not finetune:
         integers.update(context_length=256, n_embd=128, n_layer=4, n_head=4)
         p.add_argument('--warm-start', type=Path, help='从预训练权重开启新实验；重置优化器、步数及随机流，区别于严格resume')
+        p.add_argument('--no-warm-start', dest='clear_warm_start', action='store_true',
+                       help='清除配置中的warm-start；恢复该轮训练时与--resume搭配')
         p.add_argument('--initialization', choices=('module_defaults', 'small_normal'), default='module_defaults')
     for name, value in integers.items():
         p.add_argument('--'+name.replace('_', '-'), type=int, default=value)
@@ -68,7 +70,10 @@ def parse_args(finetune=False, argv=None):
             if action.choices and value not in action.choices:
                 p.error(f'{key} 不在允许取值中')
             p.set_defaults(**{key: value})
-    return p.parse_args(argv)
+    args = p.parse_args(argv)
+    if getattr(args,'clear_warm_start',False):
+        args.warm_start = None
+    return args
 
 
 def get_lr(step, warmup_steps, max_steps, max_lr, min_lr):

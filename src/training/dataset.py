@@ -1,6 +1,7 @@
 from pathlib import Path
 import torch
 from torch.utils.data import Dataset
+from .document_encoding import make_document_encoder
 
 
 class TextDataset(Dataset):
@@ -66,8 +67,9 @@ class DocumentDataset(Dataset):
         self.context_length = context_length
         self.pad_id = tokenizer.encode(' ')[0]
         self.documents, self.answer_starts = [], []
+        encode = make_document_encoder(tokenizer)
         for row in records:
-            ids = torch.tensor(tokenizer.encode(row['text']), dtype=torch.long)
+            ids = torch.tensor(encode(row['text']), dtype=torch.long)
             if len(ids) < 2:
                 raise ValueError('每篇文档至少需要两个 token')
             if answer_only:
@@ -75,7 +77,7 @@ class DocumentDataset(Dataset):
                     raise ValueError('任务样本超过上下文，禁止截断操作；请增大 context_length')
                 if not row['text'].startswith(row['prompt']):
                     raise ValueError('任务 text 必须以 prompt 开头')
-                answer_start = len(tokenizer.encode(row['prompt']))
+                answer_start = len(encode(row['prompt']))
                 if answer_start >= len(ids):
                     raise ValueError('任务答案不能为空')
             else:

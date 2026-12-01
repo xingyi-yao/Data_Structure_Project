@@ -1,0 +1,28 @@
+{
+  "source": "data/prepared/stories/train_reviewed.jsonl",
+  "source_sha256": "42894348a2beefbb15ff652dfe13782f66da23ed9844cabbca0a8b04e9fd77cb",
+  "tokenizer": "data/prepared/tokenizer_bpe2048.json",
+  "tokenizer_sha256": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+  "implementation": "existing src/tokenizer/bpe_tokenizer.py; unchanged",
+  "implementation_sha256": "685062a91f9f84d778ba313df107e8870bca666f85ee29e2f3f8a330fc5ca52c",
+  "requested_vocab_size": 2048,
+  "actual_vocab_size": 2048,
+  "base_characters": 96,
+  "learned_merges": 1952,
+  "training_documents": 17906,
+  "characters": 15511187,
+  "tokens": 7075001,
+  "median_tokens": 349.0,
+  "max_tokens": 1195,
+  "context_coverage": {
+    "256": 0.08957891209650397,
+    "512": 0.856472690718195,
+    "1024": 0.9918463084999442
+  },
+  "all_training_stories_roundtrip": true,
+  "task_training_prefix_checks": 5000,
+  "original_character_tokenizer_unchanged": true,
+  "validation_and_test_not_used_for_learning": true,
+  "wall_seconds": 413.2821041001007,
+  "caution": "BPE token CE is not directly comparable with character CE; new vocabulary requires training new weights"
+}
