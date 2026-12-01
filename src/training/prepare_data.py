@@ -53,8 +53,9 @@ def fingerprint(text):
     return digest(' '.join(re.findall(r'[a-z0-9]+', text.lower())))
 
 
-def fetch_stories(path, count=20000):
+def fetch_stories(path, count=20000, source_url=None):
     """仅顺序读取官方 train 文件前缀，获得足够完整故事后关闭连接。"""
+    source_url = SOURCE if source_url is None else source_url
     records, seen, reasons = [], set(), Counter()
     raw_hash = hashlib.sha256()
     read_bytes = 0
@@ -65,7 +66,7 @@ def fetch_stories(path, count=20000):
         end = read_bytes+1024*1024-1
         if total_bytes:
             end = min(end, total_bytes-1)
-        request = urllib.request.Request(SOURCE+f'?range_start={read_bytes}', headers={
+        request = urllib.request.Request(source_url+f'?range_start={read_bytes}', headers={
             'User-Agent': 'SmallGPT-Course-DataPrep/1.0', 'Range': f'bytes={read_bytes}-{end}'})
         for attempt in range(5):
             try:
@@ -107,7 +108,7 @@ def fetch_stories(path, count=20000):
         if total_bytes and read_bytes >= total_bytes and len(records) < count:
             raise ValueError(f'完整故事不足：{len(records)} / {count}')
     write_jsonl(path, records)
-    meta = dict(dataset='roneneldan/TinyStories', revision=REVISION, source_file='TinyStories-train.txt', source_url=SOURCE,
+    meta = dict(dataset='roneneldan/TinyStories', revision=REVISION, source_file=source_url.split('?')[0].rsplit('/',1)[-1], source_url=source_url,
                 selection='first eligible complete stories in official train file; not a uniform sample of the full corpus',
                 official_validation_used=False, requested_stories=count, source_stories_scanned=source_index,
                 downloaded_prefix_bytes=read_bytes, downloaded_prefix_sha256=raw_hash.hexdigest(),

@@ -47,18 +47,19 @@ def main():
     p.add_argument('--pretrain', type=Path, required=True)
     p.add_argument('--finetune', type=Path, required=True)
     p.add_argument('--split', choices=('val', 'test'), default='val')
+    p.add_argument('--data', type=Path, help='显式指定已冻结的独立题目文件；默认仍使用原split路径')
     p.add_argument('--device', default='cpu')
     p.add_argument('--max-new-tokens', type=int, default=32)
     p.add_argument('--output', type=Path, default=PROJECT_ROOT/'outputs/finetune/task_comparison.json')
     args = p.parse_args()
     if args.max_new_tokens < 1:
         p.error('max-new-tokens 必须大于零')
-    path = PROJECT_ROOT/f'data/prepared/stack_queue/{args.split}.jsonl'
+    path = args.data or PROJECT_ROOT/f'data/prepared/stack_queue/{args.split}.jsonl'
     rows = read_jsonl(path)
     # 加载第二个模型之前释放第一个模型；两者使用相同题目和解码设置。
     results = {name: score_checkpoint(ckpt, rows, args.device, args.max_new_tokens)
                for name, ckpt in (('pretrain', args.pretrain), ('finetune', args.finetune))}
-    write_json(args.output, dict(split=args.split, data_sha256=file_hash(path),
+    write_json(args.output, dict(split=args.split, data_path=str(path), data_sha256=file_hash(path),
                settings=dict(strategy='greedy', max_new_tokens=args.max_new_tokens, use_kv_cache=False), **results))
     print(json.dumps({name: result['metrics'] for name, result in results.items()}, indent=2))
 

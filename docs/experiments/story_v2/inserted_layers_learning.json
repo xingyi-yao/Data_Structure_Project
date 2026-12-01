@@ -1,0 +1,14 @@
+{
+  "step": 800,
+  "new_zero_initialized_output_projections_have_nonzero_weights": true,
+  "parameter_norms": {
+    "blocks.1.attention.proj.weight": 0.9879538416862488,
+    "blocks.1.feedforward.net.2.weight": 1.360146403312683,
+    "blocks.3.attention.proj.weight": 0.9745420217514038,
+    "blocks.3.feedforward.net.2.weight": 1.323797583580017,
+    "blocks.5.attention.proj.weight": 1.0220873355865479,
+    "blocks.5.feedforward.net.2.weight": 1.357459545135498,
+    "blocks.7.attention.proj.weight": 1.2382758855819702,
+    "blocks.7.feedforward.net.2.weight": 1.5806925296783447
+  }
+}

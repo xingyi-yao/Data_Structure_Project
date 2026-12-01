@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "first_192_tokens_match_v1_raw": true,
+      "display_is_unchanged_raw_prefix": true,
+      "actual_generated_tokens": 256
+    }
+  ],
+  "all_match": true
+}
