@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import math
+from contextlib import nullcontext
 from pathlib import Path
 import torch
 from config import PROJECT_ROOT, ModelConfig
@@ -31,10 +32,13 @@ def parser(finetune=False):
     p.add_argument('--val-data', type=Path)
     p.add_argument('--resume', type=Path)
     p.add_argument('--device', default='auto')
+    p.add_argument('--precision', choices=('fp32', 'bf16'), default='fp32')
+    p.add_argument('--training-context-length', type=int, help='实际训练窗口；不改变检查点的模型上下文上限')
     integers = dict(batch_size=16, max_steps=1000, eval_interval=100, eval_batches=20,
                     seed=42, warmup_steps=100, sample_tokens=160)
     if not finetune:
         integers.update(context_length=256, n_embd=128, n_layer=4, n_head=4)
+        p.add_argument('--warm-start', type=Path, help='从预训练权重开启新实验；重置优化器、步数及随机流，区别于严格resume')
         p.add_argument('--initialization', choices=('module_defaults', 'small_normal'), default='module_defaults')
     for name, value in integers.items():
         p.add_argument('--'+name.replace('_', '-'), type=int, default=value)
@@ -141,6 +145,9 @@ def record_samples(model, tokenizer, args, step, label):
 
 
 def run_training(args, finetune=False):
+    warm_start = getattr(args, 'warm_start', None)
+    if warm_start and args.resume:
+        raise ValueError('warm-start 与 resume 不能同时使用')
     for name in ('batch_size', 'max_steps', 'eval_interval', 'eval_batches'):
         if getattr(args, name) < 1:
             raise ValueError(f'{name} 必须大于零')
@@ -159,7 +166,10 @@ def run_training(args, finetune=False):
         raise ValueError('输出目录已有本阶段产物；请用 --resume 或新的输出/检查点目录，避免覆盖旧实验')
     set_seed(args.seed)
     device, stage = get_device(args.device), 'finetune' if finetune else 'pretrain'
-    source = args.resume or (args.checkpoint if finetune else None)
+    precision = getattr(args, 'precision', 'fp32')
+    if precision == 'bf16' and (device.type != 'cuda' or not torch.cuda.is_bf16_supported()):
+        raise ValueError('bf16训练要求支持BF16的CUDA设备')
+    source = args.resume or (args.checkpoint if finetune else warm_start)
     state = {}
     frozen = load_tokenizer(args.tokenizer_path)
     if source:
@@ -168,13 +178,24 @@ def run_training(args, finetune=False):
             raise ValueError('检查点词表与冻结词表不一致')
         if finetune and not args.resume and state.get('stage', 'pretrain') != 'pretrain':
             raise ValueError('新微调必须从预训练检查点开始')
+        if warm_start and state.get('stage', 'pretrain') != 'pretrain':
+            raise ValueError('warm-start 必须来自预训练检查点')
+        if warm_start:
+            requested = ModelConfig(tokenizer.vocab_size, args.context_length, args.n_embd, args.n_layer, args.dropout, args.n_head).to_dict()
+            if requested != dict(model.config):
+                raise ValueError('warm-start配置与权重结构不一致；改变容量须从零训练')
     else:
         tokenizer = frozen
         config = ModelConfig(tokenizer.vocab_size, args.context_length, args.n_embd, args.n_layer, args.dropout, args.n_head)
         model = initialize_for_training(GPT(**config.to_dict()), args.initialization).to(device)
+    training_context = getattr(args, 'training_context_length', None)
+    if training_context is None:
+        training_context = model.context_length
+    if not 1 <= training_context <= model.context_length:
+        raise ValueError('训练窗口必须在1和模型上下文上限之间')
     val_path = args.val_data or args.data.with_name('val.jsonl')
     files = [args.data, val_path]
-    datasets = {name: DocumentDataset(read_jsonl(path), tokenizer, model.context_length, answer_only=finetune)
+    datasets = {name: DocumentDataset(read_jsonl(path), tokenizer, training_context, answer_only=finetune)
                 for name, path in (('train', args.data), ('val', val_path))}
     training_data, story_val, baseline = datasets['train'], None, None
     if finetune:
@@ -184,7 +205,7 @@ def run_training(args, finetune=False):
         if baseline is None:
             baseline = evaluate(model, story_val, batch_size=args.batch_size, eval_batches=args.eval_batches, device=device)['loss']
         if args.replay_fraction:
-            replay = DocumentDataset(read_jsonl(args.replay_data), tokenizer, model.context_length)
+            replay = DocumentDataset(read_jsonl(args.replay_data), tokenizer, training_context)
             training_data = ReplayDataset(training_data, replay, args.replay_fraction)
             files.append(args.replay_data)
     signature = hashlib.sha256(json.dumps([file_hash(p) for p in files]).encode()).hexdigest()
@@ -195,7 +216,7 @@ def run_training(args, finetune=False):
             raise ValueError('断点缺少优化器状态')
         if state.get('stage', 'pretrain') != stage or state.get('data_signature') != signature:
             raise ValueError('续训阶段或数据与检查点不一致')
-        for key in ('max_steps', 'warmup_steps', 'learning_rate', 'min_lr', 'batch_size', 'replay_fraction', 'story_loss_tolerance', 'initialization'):
+        for key in ('max_steps', 'warmup_steps', 'learning_rate', 'min_lr', 'batch_size', 'replay_fraction', 'story_loss_tolerance', 'initialization', 'precision', 'training_context_length'):
             old = state.get('training_config', {})
             if key in old and old[key] != getattr(args, key, None):
                 raise ValueError(f'续训配置变化：{key}')
@@ -212,7 +233,8 @@ def run_training(args, finetune=False):
     logger = get_logger(args.output_dir/'training_log.txt')
     config = {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()}
     (args.output_dir/'run_config.json').write_text(json.dumps(config, indent=2)+'\n', encoding='utf-8')
-    parent = state.get('parent_checkpoint') if args.resume else (dict(path=str(source), sha256=file_hash(source)) if finetune else None)
+    parent = state.get('parent_checkpoint') if args.resume else (dict(path=str(source), sha256=file_hash(source),
+        training_step=state.get('training_step'), mode='finetune' if finetune else 'warm_start_reset_optimizer') if source else None)
     milestones = {max(1, args.max_steps//10): 'early', max(1, args.max_steps//2): 'middle', args.max_steps: 'end'}
     model.train()
     for step in range(start+1, args.max_steps+1):
@@ -221,11 +243,12 @@ def run_training(args, finetune=False):
             group['lr'] = lr
         x, y = training_data.get_batch(args.batch_size, device)
         optimizer.zero_grad(set_to_none=True)
-        if isinstance(training_data, ReplayDataset):
-            logits, _ = model(x)
-            loss = mixed_document_loss(logits, y)
-        else:
-            _, loss = model(x, y)
+        with torch.autocast(device_type='cuda', dtype=torch.bfloat16) if precision == 'bf16' else nullcontext():
+            if isinstance(training_data, ReplayDataset):
+                logits, _ = model(x)
+                loss = mixed_document_loss(logits, y)
+            else:
+                _, loss = model(x, y)
         if not torch.isfinite(loss):
             raise RuntimeError(f'第 {step} 步 Loss 非有限')
         loss.backward()

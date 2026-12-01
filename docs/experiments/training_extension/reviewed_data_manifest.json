@@ -1,0 +1,30 @@
+{
+  "original_documents": 18000,
+  "reviewed_documents": 17906,
+  "excluded_documents": 94,
+  "candidate_count": 119,
+  "explicit_the_end_retained": 25,
+  "source": "data/prepared/stories/train.jsonl",
+  "source_sha256": "d368584906afa60c8cc28f23ab7f8ebfd159a05c7fb3387ea622c4bb06634b56",
+  "output": "data/prepared/stories/train_reviewed.jsonl",
+  "output_sha256": "42894348a2beefbb15ff652dfe13782f66da23ed9844cabbca0a8b04e9fd77cb",
+  "policy": "Terminal .!? or quote, or explicit case-insensitive The End; conservative structural policy, not semantic certification",
+  "original_splits_unchanged": true,
+  "validation_and_test_unchanged": true,
+  "no_generated_replacements": true,
+  "reviewed_characters": 15511187,
+  "tokenizer_sha256": "efe2f40528e12f31b4fde98cd93b8c98140f053d19e4e5b423c8e98ee77811d1",
+  "splits": {
+    "val": {
+      "documents": 1000,
+      "sha256": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07",
+      "overlap_with_reviewed_train": 0
+    },
+    "test": {
+      "documents": 1000,
+      "sha256": "278802c98bc4e99c71e9f85ccc3aaeeff273a882ca727cae7cd51a660dc06b2d",
+      "overlap_with_reviewed_train": 0
+    }
+  },
+  "reviewed_version_sha256": "b4b624490b98092284f076f433c13c472aea42872e657d9ef5dfd0daedcfb04c"
+}
