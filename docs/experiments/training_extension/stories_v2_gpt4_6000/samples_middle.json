@@ -1,0 +1,62 @@
+{
+  "step": 3000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were scared and did not know what to do. They did not like the noise in the forest. They started to argue. They wanted to see the noise from the river.\nOne of them, a small rabbit and a bird, saw the noise coming from the river. They were very curious and wanted to see what it was. The rabbit, the rabbit, and the bird all ran and ran after the noise"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had many friends, but he was not a good bird. He had many friends who liked to hear him.\nOne day, the bird found a big box. He wanted to see what was inside. He opened the box and found a big ball. He wanted to play with the ball with his friends. But his friends did not want to play with him.\nThe bird tried to play with the ball in the "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He loved his blocks and his blocks. He would build it with blocks and blocks. He was so enthusiastic that he could fit them all.\nOne day, he decided to build a race. He was very excited. He wanted to show his blocks to his friends. So, he worked very hard to build the highest. He practiced all the pieces of blocks, and even the most poor car was very "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He wanted to make sure his mother was right. So he asked his mother for help. \n\"What is the best bee?\" Bonnie asked.\nHer mother smiled and said, \"Let's build a big garden with our garden. Come play with me and I will show you a big plant to plant it soon.\"\nBonnie was excited and started to work. The bee was very happy and said, \"Thank you, Bon"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day he would go to the market with a big tree. Every day he would stretch his arms and reach the beautiful flower.\nOne day, Blossom saw a girl. She was playing with a ball. Blossom wanted to play too, so he picked it up and threw it at her. But the ball kept bouncing over and down, and Blossom stopped.\nBlossom had an idea. It "
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a grill on the ground. John looked closer and saw a little bird sitting on a branch. John asked his mom, \"What is the bird?\"\nHis mom said, \"That bird is very weak. It is dangerous to stay dangerous and scary to help others. We need to find it.\"\nJohn was so excited. He wanted to help the bird, but he couldn't get out. He asked "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " Every day he would go to the market with his mom and dad. They all had to choose one.\nOne day, Timmy's mom said, \"We have a special folder!\" She put a big hat and a hat. Timmy was so happy! He took a big hat and put it on his head.\nBut when it was time for Timmy to go home, he heard a knock on the door. He opened"
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a small house near the park. Every day, he would wake up early and play with his friends.\nOne day, a boy named Tim wanted to play with a ball. He wanted to play with the ball and the ball. Tim's mom saw him looking sad. \"Why are you sad?\" she asked. \"Why are you sad?\"\nTim thought for a moment. He had an idea. He thought for"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The rabbit was always running around the park. One day, they decided to have a race. They were all very excited and they both ran to the race. The rabbit said, \"Let's race first!\" They both started racing their way. \nAt the race, one of them passed by a big hill. The rabbit said, \"Let's race with you!\" The rabbit agreed, and they all lined up their race.\nThe"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree and thought it would be fun to climb it. He started to climb the tree. Suddenly, he saw a little bird sitting on a branch. Sam was sad because he lost his way.\nSam wanted to help the bird. He said, \"You can help me get your nest home.\" Sam tried to get the nest, but it was hard. He was scared of his nest. He said, \"Please"
+    }
+  ]
+}

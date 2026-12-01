@@ -15,7 +15,9 @@
 
 三份4层模型的同组192-token开发续写已完成。2000步强化并未呈现明确语义改善，具体观察及决策见REFINEMENT_REVIEW.md；不直接进入该候选的任务微调。
 
-当前在本地执行8层容量候选，配置configs/pretrain_story_v2_depth8_8000.json；初始化先经测试与1/16/128/512-token推理logits逐项对拍，参数7,498,240。新的残差Block初始加零，保留V1语义起点，具体来源与方法见depth_expansion.json。运行8000步新优化轮次，结束后本地命令自动生成同组开发续写；不会自动根据最终测试挑模型。训练目录checkpoints/stories_v2_depth8_8000，日志outputs/stories_v2_depth8_8000，结束汇总在../training_extension/stories_v2_depth8_8000。
+8层容量候选已完成8000步，验证CE1.1386747、训练CE1.0603517、峰值分配显存2,036,338,176字节，总墙钟2806.80秒（含准备/评估/阶段样例）。完整开发输出仍有明显角色与事件混乱，未认定语义达标，逐篇观察见DEPTH_REVIEW.md。源best SHA256为d85fef7594c305c77240b741189ca01dd19cb041ca4d1673f1780343d69edc6f；所有原始曲线与输出在../training_extension/stories_v2_depth8_8000。
+
+现已从上述8层best开启GPT4-only来源6000步新优化轮次，配置configs/pretrain_story_v2_gpt4_6000.json，训练数据26,476篇，模型与BPE词表、旧验证及开发/最终提示不变。2000步训练CE0.971991，旧验证CE1.208966；新的来源与旧验证风格不同，不凭这两个数判断语义效果，仍需完整固定开发续写。目录checkpoints/stories_v2_gpt4_6000、outputs/stories_v2_gpt4_6000。联合微调尚未执行，新最终测试尚未使用。
 
 完整项目测试83项、92个subtests通过，无跳过，记录tests_before_capacity.txt。联合微调配置finetune_story_v2_6000.json仅为预备方案，尚未执行；它使用512训练窗口以尽量保留完整故事，并将每批降为24控制显存。是否启动仍取决于容量候选开发输出。
 
@@ -32,3 +34,12 @@
 ## 尚待完成
 
 审阅新开发输出，判断语义是否真正改善；必要时记录数据/容量诊断；根据证据决定联合微调与版本取舍；冻结后执行新留出；更新图表、交接、总执行日志，测试和只推送member-B。当前没有宣称新版本优于V1，也没有把旧49/50成绩继承给新权重。A/C源码和main未修改。
+
+
+## 最新状态：GPT4来源6000步完成，最后延长8000步运行中
+
+GPT4来源6000步的最佳train CE0.8893587、val CE1.1643572；完整开发原文仍未语义达标，暂不进行任务微调，见GPT4_TRAINING_REVIEW.md。现执行最后一个固定上限的8000步低学习率新轮次，配置pretrain_story_v2_gpt4_extension_8000.json，从c9e2b14c7c17d37005af682465677eee98dab3067378118feb126975419a596e初始化。目录checkpoints/stories_v2_gpt4_extension_8000及outputs同名目录，完成后自动保存gpt4_extension_pretrain_development.json/.md。
+
+恢复此轮须使用完整last，原8000步总调度不变：python -m src.training.run_experiment --config configs/pretrain_story_v2_gpt4_extension_8000.json --no-warm-start --resume checkpoints/stories_v2_gpt4_extension_8000/pretrain_last.pt。先检查进程是否已运行/已完成，不能并发重复启动同一目录。精简演示权重不能精确resume。
+
+若仍无明确语义改善，不继续增加分支；V1正式权重与49/50保留。联合微调及新最终留出尚未执行。统一代码测试85项、94个subtests通过，无跳过。此状态是阶段进度，不是故事成功报告。

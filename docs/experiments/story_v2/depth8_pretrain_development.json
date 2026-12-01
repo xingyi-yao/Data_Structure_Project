@@ -1,0 +1,79 @@
+{
+  "checkpoint": "checkpoints/stories_v2_depth8_8000/pretrain_best.pt",
+  "sha256": "d85fef7594c305c77240b741189ca01dd19cb041ca4d1673f1780343d69edc6f",
+  "model": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 8,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "stage": "pretrain",
+  "step": 8000,
+  "prompts_sha256": "3bbe320e7914d9539e0abf7c7f1217b40a485f528289191a054868f4c36a5622",
+  "split": "development",
+  "final_test_used": false,
+  "device": "cuda",
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 192,
+    "use_kv_cache": true
+  },
+  "wall_seconds": 87.29191979998723,
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were very curious and so they decided to explore the woods. \nIn the forest, they saw a big, scary bear. The bear was barking loudly and louder until the bear got scared. He quickly ran away as fast as he could. \nSuddenly, one of the animals started to fight. The bear was scared and ran away quickly. The animals were very angry and they had to leave the bear alone. \nThe animals in the forest very sorry and they were never going back to the woods. From"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had a big nest on the cage and was very happy. The bird loved to fly and sing songs all day.\nOne day, the bird went to the cage to the bird. The bird saw a big tree with lots of leaves. The bird was happy because it had a friend like the bird. The bird went to the cage with the bird and tried to fly the bird's nest. The bird was happy and danced with the bird.\nAs the bird flew back to its nest, the "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He had a big toy car that he loved very much. He loved to take it everywhere he went.\nOne day, his mom gave him a big surprise. It was a big present for him! It was a very special present for him, but the boy liked it very much.\nHe took it outside and put it in his pocket. It was a beautiful toy car! He was so happy he decided to give it to his mom. She took him back inside and gave him a hug.\nThe boy "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He hopped around the house and started to hop around the garden. Suddenly, he heard a loud noise coming from the garden. He stopped and looked up. There was a big, mean fox. The fox asked the fox, \"Why are you running around?\" \nBonnie replied, \"I'm going to join you and play with you. I like to jump in the rain.\"\nThe fox shook her head and said, \"That's too loud for you, I don't want to go home.\"\nThe fox was happy"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day she would go to the market with her mum and dad. They all had so much fun looking for things to buy.\nOn the day of the market, Blossa was very tired from playing in the market. But then she noticed something strange. It was a big yellow bird! \"Look at that duck!\" she said.\nHer mum and dad said, \"That's a great idea! We can put it in the tree and take it home for a little while.\"\nSo Blossa and"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a group of birds flying around him. He wanted to catch them, but he didn't know that. He thought it was fun to be friends.\nJohn decided to play with the birds. He threw them up and down the tree again. He was having so much fun! He felt like his friends were flying around with him.\nJohn decided to go play with his friends. He had so much fun that he forgot all about the group of birds. He felt happy and happy"
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw them in his toy and make them laugh all day. One day, Timmy's little sister came into his room and saw Timmy's soldier with a broken toy. Timmy didn't know where to recognize it, but his sister didn't know what to do. Timmy felt sad and angry.\nTimmy went to her room and told her about his toy soldier for recognized how to recognize his toy. His sister was happy and thanked Timmy for recognized "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a big castle with lots of other kingdoms. Every day, the king would go to the castle and watch them play games.\nOne day, the king went to the castle. He saw a big tree with lots of leaves. He knew he needed to get there. He asked the king if he could play with the leaves with him, but the king was too shy to join. The king thought for a moment and then said, \"OK, of course you can.\"\nThe king was happy"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was a very nice rabbit. They liked to play together and have lots of fun.\nOne day, the rabbit and the rabbit were playing in the park, when they heard a loud noise. They looked around and saw a big, dangerous monster. The rabbit wanted to get closer to them, but the rabbit was scared.\nThe rabbit said, \"I don't want to go away, but I want to see what is happening. I have an idea.\"\nThe bear thought for a moment and then said,"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy. He wanted to climb the tree and see what was inside.\nSam thought for a moment and then said, \"Let's climb the tree!\" So, Sam climbed the tree and climbed the tree. He climbed higher and higher until he reached the top. He was so happy and proud.\nAfter a while, Sam heard a voice. It was Tim's mom. She said, \"Hey, you two friend. You are a very smart and helpful.\""
+    }
+  ],
+  "note": "raw outputs; manual review required; no seed/prompt selection"
+}

@@ -1,0 +1,40 @@
+{
+  "stage": "pretrain",
+  "step": 6000,
+  "max_steps": 6000,
+  "model": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 8,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "parameters": 7498240,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.7.1+cu128",
+  "precision": "bf16",
+  "peak_memory_allocated_bytes": 2036338176,
+  "wall_seconds_including_evaluation_and_samples": 2136.8243406000547,
+  "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\stories_v2_gpt4_6000\\pretrain_best.pt",
+  "checkpoint_sha256": "c9e2b14c7c17d37005af682465677eee98dab3067378118feb126975419a596e",
+  "parent_checkpoint": {
+    "path": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\stories_v2_depth8_8000\\pretrain_best.pt",
+    "sha256": "d85fef7594c305c77240b741189ca01dd19cb041ca4d1673f1780343d69edc6f",
+    "training_step": 8000,
+    "mode": "warm_start_reset_optimizer"
+  },
+  "best_validation_loss": 1.1643571705707423,
+  "last_evaluation": {
+    "step": 6000,
+    "learning_rate": 3e-05,
+    "eligible": true,
+    "train": 0.8893586941833465,
+    "val": 1.1643571705707423
+  },
+  "data_sha256": "b413254e53480d6c59e33146ba33a80004d75b230c1d2f2213290e62e0229724",
+  "val_sha256": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07",
+  "tokenizer_sha256": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+  "final_test_used": false,
+  "quality_status": "requires actual output review; validation loss alone is not acceptance"
+}

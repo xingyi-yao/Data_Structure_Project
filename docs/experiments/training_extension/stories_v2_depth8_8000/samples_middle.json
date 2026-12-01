@@ -1,0 +1,62 @@
+{
+  "step": 4000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " Suddenly, they saw a big bear. The bear said the bear looked very sad. The bear said the bear wouldn't be so sad. The bear said that he wanted to play with the bear and asked the bear if he had a friend. The bear was sad because he didn't want to share his toys. The bear felt sad and told the bear that they both wanted to play with the rabbit. The bear "
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " Every day the bird would fly around and sing and sing all day long. The bird would fly and sing a song to everyone.\nOne day, the bird met a new friend named Mark. Mark asked Flark if he could play with, but the tree said no. Mark tried to fly away as fast as his friends could. Mark tried and tried, but he was too fast for him. He was very sad"
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He had a big toy car that he really wanted to play with. \nHe played with it every day until it started to rain. He was so wet that he wanted to play with it. \nHe wanted to make his car clean up, so he asked his mom for help. His mom told him he could put the car in the car. The car looked very dirty and he felt much better. \nAs he was doing "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He hopped around the house and started to hop around the garden. Suddenly, he heard a loud roar. It was coming from a big tree. It was a little boy!\nThe bunny was so scared. He quickly hopped out of the tree and looked around. He saw the little boy in the bushes and felt safe again.\nBinnie hopped closer and looked around. He was so excited that he stopped and saw that "
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day she would go to the market with her mum. They would look at each other and play games together.\nOne day, Blossie wanted to go the market with her dad. She wanted to go on an adventure. But when she got there, she saw a big tree with a big jar of apples. Blossie quickly ran over to the tree and picked up the apples and started to pick it "
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a grill on the ground. It looked like it was a bird and it was fat! John asked his mum what it was and she said it was like a bird that was going to happen.\nJohn was so excited, he took a deep breath and watched it until it was time to go home. Suddenly, he heard a voice behind him. It was an old lady. She smiled "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw it in his hands and throw it in all day long. One day, Timmy went to the park to play. He threw the toy to the swings and his soldiers all around him. Timmy was very happy and he ran around the park, laughing with his new goldiers.\nLater that day, Timmy went back to the park with his friends. They played on the swings and the slide, and "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a house with many other kingdom. Every day, he would go out to play in the garden.\nOne day, he heard a voice calling him. He was a fairy who had a very big fairy. She said: \"Hi king! What are you doing? I'm looking for something to eat?\" The fairy replied, \"I am looking for something new to do. I can do to find a very "
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " Every day they would go to the market together. The monkey looked at each other and smiled at each other. The monkey and the rabbit had lots of fun, and they had a lot of fun together. They had a lot of fun, until the sun started to set.\nThe two friends sat down and looked up at it. The rabbit smiled and waved at it. They were all so happy! They had a great"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam picked it up and took it home. He was very curious about the big tree.\nSam walked up to his owner, his owner. She was very kind and said, \"Look, Sam! That tree is very special!\" Sam looked around for a long time and found a new toy. He loved playing with it very much.\nSam picked up his toy and started to play "
+    }
+  ]
+}

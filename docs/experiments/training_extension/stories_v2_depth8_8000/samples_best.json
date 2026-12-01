@@ -1,0 +1,62 @@
+{
+  "step": 8000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were very curious and so they decided to hide underground. But when they got there, the birds were very scared.\nSuddenly, they heard a voice calling out from behind a tree. It was a friendly rabbit, a small rabbit, and the rabbit was very friendly. She gently stepped closer and closer to the rabbit, who said hello. The rabbit looked up at him and said, \"Hello, rabbit! Would you "
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " Every day she would go to the cage to take a nap. Everyone was happy and happy.\nOne day, a little girl came along. She saw the bird singing and wanted to play with it. But she remembered her mommy. She had to stay in the cage for a while, so she put it in a cage.\nThe bird flew away with the little girl and ate the nest for dinner. As she flew back "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He had a big toy car that he used to play with. He was so excited to play with it. \nSuddenly, his mom shouted, \"Stop that little boy, it's time to finish playing with your toys!\"\nThe little boy replied, \"I'm sorry Mommy, I didn't want to play with my car.\"\nHis mom said, \"It's okay, I understand. I'm glad you can play with your cars and "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He hopped around the house and started to hop around the garden. Suddenly, he heard a loud noise coming from the garden. He stopped and looked up. There was a big, mean fox. The fox asked the fox, \"Why are you running around?\" \nBonnie replied, \"I'm going to join you and play with you. I like to jump in the rain.\"\nThe fox shook her head and said, \"That's"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day she would go to the market with her mum and dad. They all had so much fun looking for things to buy.\nOn the day of the market, Blossa was very tired from playing in the market. But then she noticed something strange. It was a big dog! It was so cute and made the dog so happy.\nBlossa decided to take the dog home and show it to his"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a group of birds flying around him. He wanted to catch them, but the birds started to tear him. He wanted to catch the birds too. \nSuddenly, a loud noise started to rain! John quickly ran to his mother's house. She was surprised to see John running away. \nJohn started to cry. She ran over to John and said, \"What's happening?\" \nJohn saw a big "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw them in his toy and make them laugh all day. \nOne day, Timmy's little friend came over to play. Timmy was very sad because he wanted to play with his soldiers instead. Timmy was very angry and shouted, \"Stop! That's not your toy!\"\nTimmy felt bad and said, \"I'm sorry, I didn't mean to hurt myself.\"\nBut then, Timmy's friend came over and "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a big castle with lots of other kingdoms. Every day, the king would come to the castle and play with his friends.\nOne day, the king went to the castle. He asked his friend, a little girl named Lily. \"Can you help me fix the castle? I will help you,\" said Lily. \"But we want to help the king.\"\nThe king felt sad and said, \"I can help"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was a very honest. The monkey wanted to win a game to share with the rabbit. So, the monkey and the rabbit decided to race around the park.\nWhen they arrived, the monkey said to the rabbit, \"Let's race the race!\" The rabbit was very excited and they started asking it. The rabbit was really smart and won the race.\nThe race was the fastest race and the rabbit "
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy. He wanted to climb the tree and climb up the tree.\nSam climbed the tree and climbed up the tree. He saw many tall trees and many trees. He saw a big tree with many rocks under the tree. He sat down and looked up. He saw all the tall trees, the big tree, and even a big tree. Tim was very "
+    }
+  ]
+}
