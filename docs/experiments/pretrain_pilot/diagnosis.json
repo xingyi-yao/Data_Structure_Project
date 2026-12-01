@@ -1,0 +1,45 @@
+{
+  "source_checkpoint_sha256": "52663a5b7b4ff74d97c4eac5eab8c9865fd15714ff28d788f4d944d95ff5ea0f",
+  "token_embedding_std": 0.9921010136604309,
+  "position_embedding_std": 0.9754042029380798,
+  "validation_windows": 80,
+  "validation_original_loss": 2.2612232627089695,
+  "validation_zero_position_loss": 2.322194537881349,
+  "zero_position_note": "inference-only intervention, not a trained model; not proof that position information is unnecessary",
+  "fixed_batch": {
+    "training_story_ids": [
+      "story-41da3658c14fb23c539a",
+      "story-5425bf14d39375f1a802"
+    ],
+    "batch_size": 2,
+    "context_length": 128,
+    "dropout_disabled": true,
+    "steps": 200,
+    "learning_rate": 0.001,
+    "losses": [
+      {
+        "step": 0,
+        "loss": 2.122889757156372
+      },
+      {
+        "step": 25,
+        "loss": 0.059423960745334625
+      },
+      {
+        "step": 50,
+        "loss": 0.011685462668538094
+      },
+      {
+        "step": 100,
+        "loss": 0.007760236505419016
+      },
+      {
+        "step": 200,
+        "loss": 0.006483017932623625
+      }
+    ]
+  },
+  "diagnostic_weights_saved": false,
+  "source_checkpoint_unchanged": true,
+  "final_test_used": false
+}

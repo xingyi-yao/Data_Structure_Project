@@ -1,0 +1,76 @@
+{
+  "source": "data/prepared/stories/train.jsonl",
+  "documents": 18000,
+  "characters": 15621663,
+  "source_sha256": "d368584906afa60c8cc28f23ab7f8ebfd159a05c7fb3387ea622c4bb06634b56",
+  "tokenizer_sha256": "efe2f40528e12f31b4fde98cd93b8c98140f053d19e4e5b423c8e98ee77811d1",
+  "length": {
+    "min": 301,
+    "median": 778.0,
+    "mean": 867.8701666666667,
+    "p90": 1308.0,
+    "p95": 1657.0,
+    "max": 2400
+  },
+  "context_coverage": {
+    "256": {
+      "documents": 0,
+      "fraction": 0.0
+    },
+    "512": {
+      "documents": 764,
+      "fraction": 0.042444444444444444
+    },
+    "1024": {
+      "documents": 14652,
+      "fraction": 0.814
+    },
+    "2048": {
+      "documents": 17735,
+      "fraction": 0.9852777777777778
+    }
+  },
+  "unknown_characters": {},
+  "normalized_duplicates": 0,
+  "leftover_source_markers": 0,
+  "ending_without_common_terminal_punctuation": 119,
+  "ending_review_examples": [
+    {
+      "id": "story-7b810f0031170c692baf",
+      "tail": "randpa smiled and said, \"That sounds like a wonderful idea.\" \nTommy and his grandpa took a walk around the hospital together. Tommy was finally feeling restful,"
+    },
+    {
+      "id": "story-6718404ff42978602dd0",
+      "tail": " then reached beneath his cape and pulled out a beautiful diamond necklace. The eagle was so amazed that it dropped the gem and flew away with the necklace.\nThe"
+    },
+    {
+      "id": "story-1c11ca2c1883c7e3c877",
+      "tail": "t.\n\"Mom, it fits!\" he said.\nHis mom smiled and said, \"Yes, it does. Now you can have your own little car.\"\nTimmy just stared in amazement at the teddy bear with"
+    },
+    {
+      "id": "story-48e265750b453c953878",
+      "tail": " forgot all about the tree and instead looked up at the sky, feeling peaceful and happy. She waved goodbye to the tree, happy that she'd got to explore it. \nTHE"
+    },
+    {
+      "id": "story-b0ec51291578a64cf678",
+      "tail": "e little boy smiled at the kindness. He felt so grateful that his friends had forgiven him. Mama was right, it was safe to make mistakes, and it was even better"
+    },
+    {
+      "id": "story-6bdbb1f85f9cd30e8312",
+      "tail": "with the colorful rocks, forgetting all about their fears of the enormous rock. Through their rock hunt, they had learned that life can be filled with wonderful"
+    }
+  ],
+  "suspicious_low_letter_fraction": [],
+  "review_sample_ids": [
+    "story-21bfd7e1cf7f32422c6c",
+    "story-c0a257c3848ed5ca01ee",
+    "story-4ca684cc9a3108f86d69",
+    "story-548e1035f6b3c7ad97f6",
+    "story-a633dbec6c914f731690",
+    "story-842623db2236c258c77e",
+    "story-c46c9915814d441ce0b5",
+    "story-ac6b1e05a2e19266dc1f"
+  ],
+  "final_test_used": false,
+  "limitation": "official training-file prefix subset; structural checks and eight samples do not certify all story semantics"
+}

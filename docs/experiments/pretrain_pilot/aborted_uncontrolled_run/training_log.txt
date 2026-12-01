@@ -1,0 +1,2 @@
+2026-12-01 15:22:56,253 step=100 train=2.629529 val=2.625311 best=2.625311 retention_eligible=True
+2026-12-01 15:23:29,227 step=200 train=2.351627 val=2.349385 best=2.349385 retention_eligible=True

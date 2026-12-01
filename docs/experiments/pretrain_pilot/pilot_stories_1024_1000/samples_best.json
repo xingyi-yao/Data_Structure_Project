@@ -1,0 +1,62 @@
+{
+  "step": 1000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " gra bundoke wr wad a d be wand haysan nidd Hirorthind ane he, id he ad. totout fo Theay ald wier ine t angs I hillwiely bom d s wanond he ands awome he athache"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " gra bundoo she wad a d be wand hace canedd sirorthind ane he, id he ar. totout fo Theay ald wiey ine t angs to tll toun tom d s wanond he furs awome he to ache"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": "\nOnd s. He bome wad a d be wand hace canedd sirorthind ane he, id he ar. totout fo Theay ald wiey ine t angs to tll toun tom d s wenond he furs awome he to ache"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " gra s. soo she sad a d be wand hays canedd sororthe s ane he, id he tong. tout fo Theay ald wier ine t angs way ll toun bom d s wenond he ands awome as athache"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " gra s. anok bre. d ay the wand hays canidd sororthe shane he, biche ar. totout fo Theay ald wier ine t angs way llitely bom d s wenond he angs awome an athache"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " gre bundoke wre. d as hed wand haysm. Hedacoororthind ane he, id anoud. tot thery Theay al, wiey ine t ang s ay ll toun bom d s wenond he furs awome he athache"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " gra s. sooo br sad a d be wand haysm. nedd sororthind ane h \"\nThe hear. totothery Theay ald fiey ine t angs way llwiely bom d s wanond he angs an me as athache"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Ond bundoke wr a d a d be wand heds llyidacairorthe s ane he, ad he ad. watout fo Tithedy s wier ine t angs to tllwiely tomad s wanond he angs awome an to ache"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " Ona ly loke br g d a d be wand haysm. nedd Hirorthind ane he, wache ad. totout fo Theay ald wier ine t angs way llwiely bom d s wanond he ands awome he athache"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " Her l. lokerer wad a d be wand hays llyidd sororthind ane he, id he tont. t tt fo Theay al, wiey ine t angs way ll toun bomad s wanond he ands awome al athache"
+    }
+  ]
+}

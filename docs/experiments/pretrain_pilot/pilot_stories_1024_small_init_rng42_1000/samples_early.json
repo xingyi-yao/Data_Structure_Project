@@ -1,0 +1,62 @@
+{
+  "step": 100,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": "igra e. thee br sad a d be wand hd s canidd sirorthiis ane h hhed a wad. toty t fo nd ariy s wiey ine tenapm uoe lhwiely tom d ssuynond heinarsl. ome al  thachs"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": "igra e. thee br sad a y be wand hd s canidd sirorthiis ane he,hed hhotonn. ty t fo nd ariy s wiey ine tenapm  ae lhwiely tom d s wanond heinarslr ome al  thachs"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": "igra e. thee br sad a y be wand hd s canidd sirorthiis ane he,hed hhoto. toty t fo nd ariy s wiey ine tenapm  ae lhwiely tom d s wanond heinarslr ome al  thachs"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": "igra e. tooe br sad a y be wand hd san nidd sirorthiis ane he,hed hhead. toty t fo nd ariy s wiey inhe thapm toe lhwiely tom d s wanon, heinarsl. ome al  thachs"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": "igra e. sooe bre. d a y be wand mdds canidd sirorthiishane he,hed hhead. toty t fo nd ariy s wiey ine t anpm toe lhwiely tom d ssuynond heinarslawome an to achs"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": "igra e. tooe br sad a y be wand mddsan nidd sirorthiis ane h arid hhoud. toty t fo nd arey s eierandhe tanpm tohilhwiely tom d s wanond heinarslr ome al  thachs"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": "igra e. tooe br sad a y be wand md s canidd sirorthiishane he,hed hhead. toty t fo nd ariy s wier ine tenapm  ae lhwiely tom d s wanond heinarsl. ome al  thachs"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": "igra e. tooe br sad a y be wand mdds canidd sirorthiishane he,hed hhoud. t ty t fo n. ariy s wiey ine tenapm tohilhwiely tom d s wanond heinarsl. ome al  thachs"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": "igra e. sooe br sad a y be wand mdds canidd sirorthiis ane he,hed hhead. t ty t fo nd arey s wiey ine tenapm  ae lhwiely tom d ssuynond heinarsl. ome al  thache"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": "igra e. sooe bre. d a y be wand mdds canidd sirorthiis ane he,hed a wad. toty t fo nd ariy s wiey ine teanpm  ae lhwiely tom d s penond heimarsl. ome al  thache"
+    }
+  ]
+}

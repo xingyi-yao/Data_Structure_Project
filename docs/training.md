@@ -16,7 +16,7 @@
 python -m src.training.pretrain --config configs/pretrain_stories.json
 ```
 
-默认候选：字符级、512上下文、128维、4层、4头、batch16、5000步。先短时测速度和验证表现，再决定正式预算。JSON为扁平配置，命令行显式参数覆盖JSON，同名未知字段报错。配置内相对路径以仓库根目录为基准。
+当前下一轮候选：字符级、1024上下文、128维、4层、4头、batch16、5000步，采用B训练入口的small_normal初始化。两次1000步试跑已完成，但仍未达到连贯生成标准，因此此配置不代表正式效果已经验收或参数已经最终冻结。JSON为扁平配置，命令行显式参数覆盖JSON，同名未知字段报错。配置内相对路径以仓库根目录为基准。
 
 数据为JSONL，训练／验证分别读取，不再次按字符切分。模型从零初始化，仅使用A的模型实现，不加载外部预训练模型。保留B旧流程的AdamW、warmup、cosine decay和梯度裁剪。验证损失按有效token数加权，评估不消耗训练随机流。
 
@@ -98,4 +98,19 @@ python -m venv .venv-cuda
 
 `smoke_check --device cuda` 在CUDA不可用时直接失败，不将跳过当通过；检查真实模型的前向、反向、保存、加载、中断恢复、微调与缓存输出一致性。恢复对照启用确定性算法与CUBLAS_WORKSPACE_CONFIG，结果见 `docs/evidence/b_cuda_smoke_check.json`。
 
-`cuda_preflight` 保持正式候选的512上下文、128维、4层、4头、batch16，分别运行10步预训练和微调；它只验证GPU容量和运行闭环，不是正式训练。输出峰值显存和配置到 `docs/evidence/b_cuda_preflight.json`；计时包含数据和绘图，不用作C的缓存性能结果。正式训练仍按前文配置运行，选择GPU环境并传入 `--device cuda`。
+首次 `cuda_preflight` 使用当时的512上下文、128维、4层、4头、batch16，分别运行10步预训练和微调，历史结果在 `docs/evidence/b_cuda_preflight.json`。脚本读取当前候选配置；现在重跑将使用1024，建议以 `--output` 指定新文件保留历史记录。它只验证容量和闭环，计时包含数据和绘图，不作为C的缓存性能结果。正式训练需选择GPU环境并传入 `--device cuda`。
+
+## 1000步开发试跑与初始化对照
+
+长度审阅后新增1024上下文的两次试跑，不改A/C模型源码。原初始化验证loss最低2.2698，小方差初始化为2.2081，但两者真实续写仍有大量拼写碎片，低温/Greedy也未解决，因此不进入最终故事评分或任务微调。完整记录在 `docs/experiments/pretrain_pilot/REPORT.md`。
+
+```powershell
+python -m src.training.pretrain_pilot --config configs/pretrain_pilot_1024.json
+python -m src.training.pretrain_pilot --config configs/pretrain_pilot_1024_small_init.json
+```
+
+`--initialization module_defaults`保持原模块构造结果；`small_normal`仅在从零训练时将Linear/Embedding权重设为std=0.02的正态分布、Linear偏置置零。LayerNorm与模型结构不变。额外初始化使用独立随机状态，不改变后续抽样；已有检查点加载/续训/微调时绝不重新初始化，并检查恢复阶段的初始化配置。
+
+1000步只有16000次带放回抽样。随机流与检查点对拍确认，实际见到10609篇不同训练故事，并非遍历全部18000篇。后续应验证更长预算是否改善词句，而不是只调整采样参数掩盖问题。两次试跑权重保存在本地独立checkpoint子目录；未上传Git，未当作正式模型。
+
+若最终采用1024，A/C应从最终检查点读取配置和参数量，跨窗口性能场景的提示加输出需超过1024；本轮没有替她们改脚本。原窗口存储图仍明确对应W=512，不能把该图的数值当成W=1024的实测。

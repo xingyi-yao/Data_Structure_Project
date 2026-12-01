@@ -1,0 +1,62 @@
+{
+  "step": 1000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Ona ly, Squlory. d ay lbinga d haysm. Heda sirorthe s ane he, wache to t. He t fo ngay ay she ey ine te aplouge llidely tom d sco monde thanos t ommind to ache"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " Ona ly loke wry. dar dabe wa d hays lanida sirorthe s ane he, id a wad. Shay t fo ng. Shald wiey ine t angs way llidely tom d sckenond he angs awome as athache"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " Ona s. He bome wad a d be wand haysan nidd sirorthinin ne h ared he ad. Shay t fo ng. Shald wiey ine ten ploune llidely tom d sckenonde thangs aw me as athache"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Ond One So she wad ay the wa shad san neda sirorthe shane he, gaca war. Shay t fo Tithedy s wier ine t angs une llwiely bomad sckenond he furs t ome he to ache"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " Ona Onedoke wale d ay loveda d hays pliedd sirorthind anen w, id he ad. Shay t fo Theay, fone er ine ten ploune llwiely tomad s wenond he angser ome alo the th"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " Ona linane s She d a dabe wand ad salanidd sirorthe s ane he, id a war. Shay t fo ngas ay sheier ine ten pl way llitoun tomad sckenond he angser ome as athe to"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " Ond he sooe br sad a d be wand hace canedacairorthe s ane h ar d he tone. He t fo ngas ay skeier ine t angs une llwiely tom d sckenond he andser ome he to ache"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Ona ly, So lory. da ay be wa shed sananeda sirorthe s ane he, ad a war. Shay t fo Tithedy sheier ine t angs way llitoun bom d sckenond he angser ome he to ache"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " Ona lox So lory. d ay loveda d hedsay neday. Sorthe sh ne he, wache to t. tout fo Tithe y she er ine t angs way llitoun tom d sco mon, he anoslaw me as to ache"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " Ona Onalite wal. Wha d be wand hays llyida sirorthe s ane he, id a war. Shay t fo ngas ay she erande ten ploune llidely tomad s wanond he angs awome as athe to"
+    }
+  ]
+}

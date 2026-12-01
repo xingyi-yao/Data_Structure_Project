@@ -35,6 +35,7 @@ def parser(finetune=False):
                     seed=42, warmup_steps=100, sample_tokens=160)
     if not finetune:
         integers.update(context_length=256, n_embd=128, n_layer=4, n_head=4)
+        p.add_argument('--initialization', choices=('module_defaults', 'small_normal'), default='module_defaults')
     for name, value in integers.items():
         p.add_argument('--'+name.replace('_', '-'), type=int, default=value)
     floats = dict(learning_rate=1e-5 if finetune else 3e-4, min_lr=1e-6 if finetune else 3e-5,
@@ -60,6 +61,8 @@ def parse_args(finetune=False, argv=None):
             value = action.type(value) if value is not None and action.type else value
             if isinstance(value, Path) and not value.is_absolute():
                 value = PROJECT_ROOT/value
+            if action.choices and value not in action.choices:
+                p.error(f'{key} 不在允许取值中')
             p.set_defaults(**{key: value})
     return p.parse_args(argv)
 
@@ -73,6 +76,24 @@ def get_lr(step, warmup_steps, max_steps, max_lr, min_lr):
 
 def file_hash(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def initialize_for_training(model, strategy):
+    """B的从零训练初始化选项；加载/恢复已有权重时绝不重新初始化。"""
+    if strategy == 'module_defaults':
+        return model
+    if strategy != 'small_normal':
+        raise ValueError('未知初始化策略')
+    def initialize(module):
+        if isinstance(module, (torch.nn.Linear, torch.nn.Embedding)):
+            torch.nn.init.normal_(module.weight, mean=0., std=.02)
+            if isinstance(module, torch.nn.Linear) and module.bias is not None:
+                torch.nn.init.zeros_(module.bias)
+    # 初始化额外抽随机数，不能顺带改变随后抽文档/窗口的CPU随机流。
+    # 模型此时尚在CPU；保留GPU dropout的随机流不变。
+    with torch.random.fork_rng(devices=[]):
+        model.apply(initialize)
+    return model
 
 
 def mixed_document_loss(logits, targets):
@@ -150,7 +171,7 @@ def run_training(args, finetune=False):
     else:
         tokenizer = frozen
         config = ModelConfig(tokenizer.vocab_size, args.context_length, args.n_embd, args.n_layer, args.dropout, args.n_head)
-        model = GPT(**config.to_dict()).to(device)
+        model = initialize_for_training(GPT(**config.to_dict()), args.initialization).to(device)
     val_path = args.val_data or args.data.with_name('val.jsonl')
     files = [args.data, val_path]
     datasets = {name: DocumentDataset(read_jsonl(path), tokenizer, model.context_length, answer_only=finetune)
@@ -174,7 +195,7 @@ def run_training(args, finetune=False):
             raise ValueError('断点缺少优化器状态')
         if state.get('stage', 'pretrain') != stage or state.get('data_signature') != signature:
             raise ValueError('续训阶段或数据与检查点不一致')
-        for key in ('max_steps', 'warmup_steps', 'learning_rate', 'min_lr', 'batch_size', 'replay_fraction', 'story_loss_tolerance'):
+        for key in ('max_steps', 'warmup_steps', 'learning_rate', 'min_lr', 'batch_size', 'replay_fraction', 'story_loss_tolerance', 'initialization'):
             old = state.get('training_config', {})
             if key in old and old[key] != getattr(args, key, None):
                 raise ValueError(f'续训配置变化：{key}')
