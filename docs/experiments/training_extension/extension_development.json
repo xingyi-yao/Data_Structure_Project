@@ -1,0 +1,78 @@
+{
+  "checkpoint": "checkpoints/stories_extension_5000/pretrain_best.pt",
+  "sha256": "8c2d687992e1e6f837cb9e458903595c7ac45806ad46bcd5919e744e706c4791",
+  "model": {
+    "vocab_size": 96,
+    "context_length": 1024,
+    "n_embd": 128,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "stage": "pretrain",
+  "step": 5000,
+  "prompts_sha256": "002f40ecdcd0b4c0cd71814794beaea8af548efda4cb0e10e05d8490af4279cf",
+  "split": "development",
+  "final_test_used": false,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 384,
+    "use_kv_cache": true
+  },
+  "wall_seconds": 96.51519299997017,
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " One day, she reall all bearatiful she with his runing. One day, she around a little girl for in the went play hill to cran. One day, but it was would so the rain too play with her sky. She was so happy so heavy to play and was so clean of the carde bird. He was so happy the closer the climb hight.\nOne day, she was very try happy and the rom see and come. So, the best on her finds "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " One day, they loved to be was friend. Her mom was with her was a big dog. He liked around she was heard appy and her mom scared. One day, Max looked a find cried to to explor. As so he could his mom to stoor and too.\nSuddenly, she learn and she wated to fanished was a scared. She was scared hided her and to the bird and round said timed rom see and come. So, then girl that he spec"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " He went to see wanted to to the pask. He dog ropped in to her and head. He fall and and said in the sky.\n\"I want his my box down.\" His mom and said, \"What his friend you be and says.\"\n\"So, the be says. He went to to the park it.\" They said. \"Mom, and I looking his come stay. He down to like him and the grabbecause and othe his big uceling and it too.\"\nThe pott the started the spee"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " One day, they loved to be was friend. He docided to se went the caround to help over.\nJack, wilked her and saw the walk to jumped to be the rold of in family so fun. He was so happy she sad.\nThe moth parked to her othe could it was so how the could be him aid and looked the come see he little girl down her was a little try of sad so excited to her aboth. Everyone got on her fish e"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He went to shree dog to play of the park. One day, he saw a lot caround to fun for a special. He saw a a picturil with the could and became on the tire and crass. He was very happy the could his mom the who to new one the sight. The bird saw he was excited it was a very the could but file. He decided to go was a little try of sad so the rom.\nHe mom come at heard and something the "
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " He was so excited to down watch he mom in the water. One day, he had a big friends, a big smeled in the special lowers. The decided to play on the tire and craseful to explor. As so he could his moth pasth his new a big was so carele. \nOne day, the bird found a dong and the closer. She little girl down the was a little try of sad. Timmy rembed and the scared a loud of the park in "
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " One day, they liked a big was friend. He dog old his back him and he dog. He liked at the sky eyes, he asked a trunious to jumperent be the roll of in family so fun. He was so happy the sad.\nThe moth pasked a little ball with the clean of the carde bird. He was so happy the to decided to his for and and was very fiend. He would to scare mom see and come.\nJohn had asked has happy t"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " He was so excited to play with his mom in the water. One day, he had a night they like and said, \"Yes, are you know want to do specioul the rock of in family so fun.\" \nThe did not started to his moth pasth his new a big was a big clean of the card before and was so happy. The nod wanted the slooked one the was a little try of sad so the rom seen to come.\nWhen he was so happy the g"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " One day, she reall and bearatiful she with hir room. One day, Lily was a pay they like and said, \"Yes, are you know want to do specioul the rock of in family so fun. Lily was so happy to and help at the the toys with heard it to sclean of the card betterfuling her. She started to was full up it was the grabbly and decided to gett someling and and was the toys. She said, \"But it we"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was little boy named Timmy. Timmy loved to proud in to her mom house. He toys heard and said, \"Yes, are you to will the couldn't ready and lown to play and speciould her and said, \"I said his mom to stoo to a too.\" \nBut was so hurppy and she wated to fast a happy and the closer. They went to the park was very fiends the sinside to like and it too go. Timmy had asked has happy t"
+    }
+  ],
+  "note": "raw outputs; manual review required; no seed/prompt selection"
+}

@@ -1,0 +1,62 @@
+{
+  "step": 2500,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " One day, they liked a big was froce canid coors. The bird his mom hourse. He liked a said, beig big a band suee. It wanted to scornon, he farst. She he started"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " One day, they liked a loved to play plaind siderthing and her mom hourse. She was so a by she eard, a bange un the walk to the surnony. They saw a time a bach."
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " He went to shre. He saw very shad said, \"What's thing and her bight. He was to flow and you fiend he trands. He lowered to the surnon, he farst. He is felt cri"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " One day, they like a day a a big com. He dog, was will new to go his foo. He liked a a big, big big a band suee. It wanted to scurntoner it his wome he sto cre"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He went othere gad a dabe was froce canid friends with he hougght hour. He fallly namaled she excited that suned he she box dand he reead and lown time to her."
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " He was and shre. He lotsed a some smil in thir runcis. He had a carear. He fallly namally dingery her thappy a trund he box day. One day, he saw a tirl and cre"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " One day, they liked a big was froce canid friends with he hougght hour. She the mom and a she excited thappy of land her scad. She on, he farst would so the tr"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " He was look he walk ay big and house. He dog rout with he hought his foor the mall said, but inside a band suee. It wanted to scurntoned it his would so the hi"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " One day, they like a day and she complying siderthing and her mom hourse. She was so her for in the strangs. She her mom smide spento the farst. She ref that s"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was littlerle don't bearal. She mom ind sory the shaned was do her something mong. She she excited to play hill to creach fiends.\nHe was hold her her the br"
+    }
+  ]
+}

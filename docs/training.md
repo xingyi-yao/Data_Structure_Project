@@ -114,3 +114,24 @@ python -m src.training.pretrain_pilot --config configs/pretrain_pilot_1024_small
 1000步只有16000次带放回抽样。随机流与检查点对拍确认，实际见到10609篇不同训练故事，并非遍历全部18000篇。后续应验证更长预算是否改善词句，而不是只调整采样参数掩盖问题。两次试跑权重保存在本地独立checkpoint子目录；未上传Git，未当作正式模型。
 
 若最终采用1024，A/C应从最终检查点读取配置和参数量，跨窗口性能场景的提示加输出需超过1024；本轮没有替她们改脚本。原窗口存储图仍明确对应W=512，不能把该图的数值当成W=1024的实测。
+
+## 后续较长训练与候选设置
+
+上述1000步结果属于早期试跑。后续128维模型在原数据上追加5000步，累计6000步，验证loss为1.2394；全部10个开发提示的长续写仍有明显语法、拼写和指代问题，因此未交作正式故事模型。原始记录见 `docs/experiments/pretrain_pilot/stories_extension_5000/` 与 `docs/experiments/training_extension/extension_development.md`。
+
+```powershell
+python -m src.training.review_story_endings
+python -m src.training.pretrain_pilot --config configs/pretrain_extension_5000.json
+python -m src.training.review_continuations --checkpoint checkpoints/stories_extension_5000/pretrain_best.pt --output docs/experiments/training_extension/extension_development.json
+python -m src.training.run_experiment --config configs/pretrain_capacity256_5000.json
+```
+
+新候选从零训练，宽度256、4层4头、1024上限；同时采用17,906篇派生训练数据、学习率0.001与BF16。它是工程候选，不是只改容量的单因素对照，不能把差异归因给某一项。实际完成与生成审阅结果见本轮实验目录，不以配置存在代表运行已完成。
+
+`--warm-start`只加载预训练权重，开启新的优化器、步数与学习率计划，并在检查点保留父权重来源；`--resume`才是按原配置恢复优化器及随机流，两者互斥。已有同名产物仍会被保护，复现实验需新目录或严格恢复，不能覆盖原结果。
+
+`--precision bf16`要求支持BF16的CUDA设备，只在训练前向中启用自动混合精度；参数保存为FP32，评估与记录生成仍为FP32。默认`fp32`保持原行为。`--training-context-length`可用较短的实际训练窗口，不能超过模型上限；操作题过长仍会报错，不静默截断。后续任务微调可用256窗口，模型检查点仍记录1024上限。
+
+开发任务评测入口 `evaluate_task_development` 固定抽取验证集64题，种子20261201，栈/队列各32；模型冻结后才使用 `evaluate_tasks --split test` 的最终50题。同一模拟器只核查标准答案，预测必须来自真实模型。
+
+最终权重完成后，可用 `export_model` 导出精简加载文件，再用 `install_demo_weights` 放到现有UI默认的两个checkpoint路径。安装前核对来源哈希，已有不同文件先备份；不修改UI、模型、Tokenizer或推理源代码。当前是否已有正式交付，以本轮实际结果和交付清单为准。

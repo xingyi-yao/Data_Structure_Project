@@ -39,9 +39,10 @@ def main():
         wall_seconds=time.perf_counter()-start,samples=results,
         note='raw outputs; manual review required; no seed/prompt selection')
     write_json(output,record)
-    lines=['# 固定开发提示续写原文','','这是开发阶段审阅，不是C的独立最终评分；全部提示按原顺序保留。','']
+    lines=['# 固定开发提示续写原文','','这是开发阶段审阅，不是C的独立最终评分；全部提示按原顺序保留。JSON保留逐字符输出，Markdown仅清除行末空格便于排版。','']
     for i,row in enumerate(results,1):
-        lines += [f'## {i}. {row["id"]}','','提示：'+row['prompt'],'','```text',row['continuation'],'```','']
+        formatted='\n'.join(line.rstrip() for line in row['continuation'].split('\n'))
+        lines += [f'## {i}. {row["id"]}','','提示：'+row['prompt'],'','```text',formatted,'```','']
     output.with_suffix('.md').write_text('\n'.join(lines),encoding='utf-8')
     print(json.dumps(dict(output=str(output),samples=len(results),step=state['training_step'])))
 
