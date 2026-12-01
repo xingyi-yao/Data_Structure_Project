@@ -43,3 +43,6 @@ GPT4来源6000步的最佳train CE0.8893587、val CE1.1643572；完整开发原�
 恢复此轮须使用完整last，原8000步总调度不变：python -m src.training.run_experiment --config configs/pretrain_story_v2_gpt4_extension_8000.json --no-warm-start --resume checkpoints/stories_v2_gpt4_extension_8000/pretrain_last.pt。先检查进程是否已运行/已完成，不能并发重复启动同一目录。精简演示权重不能精确resume。
 
 若仍无明确语义改善，不继续增加分支；V1正式权重与49/50保留。联合微调及新最终留出尚未执行。统一代码测试85项、94个subtests通过，无跳过。此状态是阶段进度，不是故事成功报告。
+
+
+补充明确上下文的开发诊断已完成，仍未解决人物/物品关系问题，见CONTEXT_REVIEW.md；原验收不替换。最后8000步轮次运行中，1000步val CE1.178208，未微调或新最终评测。阶段提交2bb60fb已保存8层及GPT4来源6000步完整记录。
