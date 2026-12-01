@@ -173,3 +173,11 @@ main原有 `data/raw/` 小文本、问答和旧processed示例路径保持不变
 证据文件为 `docs/evidence/b_cuda_targeted_test.txt`、`b_cuda_tests.txt`、`b_cuda_smoke_check.json`、`b_cuda_preflight.json` 和 `b_cuda_validation_summary.json`。新增B预检入口和可复现GPU依赖清单 `configs/requirements-cuda.txt`，实际命令补充在 `docs/training.md`；.gitignore仅追加GPU虚拟环境忽略规则。
 
 截至此次补验，原“55通过、1项CUDA跳过”仅为历史CPU环境结果；当前CUDA环境的全套结果已经是“56通过、无跳过”。本轮GPU记录和B核查入口继续发布到member-B，A/C源文件与所选main版本的差异仍为0。正式长训练仍属于下一阶段。
+
+## 十一、待办与处理顺序更新
+
+根据老师新增的12项讲述要求，将哈希去重对照、列表队列/deque对照、数据组织说明、边界正确性、训练流程、故事能力保留及真实问题记录纳入 `docs/member_B_todo.md`。清单区分已完成的工程准备和未完成的正式实验。
+
+本次读取了现有两阶段配置、数据统计、CUDA验证摘要和数据生成代码。确认数据已准备，队列标准答案当前仍用列表首端删除；两个结构选型性能实验尚未执行。下一步先做数据工程收尾和两组可复现对照，不重做已通过的下载和GPU安装，不提前使用最终测试结果。
+
+本轮只更新分析与待办，没有启动正式训练、改变语料划分或修改A/C代码。
