@@ -1,0 +1,165 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.7.1+cu128",
+  "records": [
+    {
+      "stage": "pretrain",
+      "load": {
+        "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\pretrain_best.pt",
+        "vocab_size": 2048,
+        "context_length": 512,
+        "device": "cuda",
+        "training_step": 10000,
+        "validation_loss": 1.1766027604662708
+      },
+      "cache_checks": [
+        {
+          "label": "ordinary",
+          "input_tokens": 31,
+          "new_tokens": 8,
+          "greedy_tokens_identical": true,
+          "generated_ids": [
+            1,
+            129,
+            1,
+            109,
+            1,
+            429,
+            1,
+            166
+          ]
+        },
+        {
+          "label": "cross_context_boundary",
+          "input_tokens": 510,
+          "new_tokens": 8,
+          "greedy_tokens_identical": true,
+          "generated_ids": [
+            115,
+            69,
+            1,
+            109,
+            1,
+            166,
+            1,
+            210
+          ]
+        }
+      ],
+      "examples": {
+        "story": {
+          "text": "Once upon a time, there was a stubborn girl who always wanted to win. Every day she would go to the market with her family. One day, the little girl wanted to go to the market. She asked the market if she could",
+          "new_text": " Every day she would go to the market with her family. One day, the little girl wanted to go to the market. She asked the market if she could",
+          "prompt": "Once upon a time, there was a stubborn girl who always wanted to win.",
+          "generated_tokens": 64,
+          "seconds": 3.004619500017725,
+          "tokens_per_second": 21.300534060842796,
+          "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\pretrain_best.pt",
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "strategy": "sample",
+            "seed": 42,
+            "use_kv_cache": true
+          }
+        },
+        "task": {
+          "text": "Stack:\npush e\npush e\npop\npop\npush d\npush a\nFinal state: \"Look, I found a big box!\" Tom says. \"It is a big box with",
+          "new_text": "\"Look, I found a big box!\" Tom says. \"It is a big box with",
+          "prompt": "Stack:\npush e\npush e\npop\npop\npush d\npush a\nFinal state: ",
+          "generated_tokens": 32,
+          "seconds": 1.1157189999939874,
+          "tokens_per_second": 28.681056789543288,
+          "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\pretrain_best.pt",
+          "settings": {
+            "temperature": 1.0,
+            "top_k": null,
+            "strategy": "greedy",
+            "seed": 42,
+            "use_kv_cache": false
+          }
+        }
+      }
+    },
+    {
+      "stage": "finetune",
+      "load": {
+        "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\finetune_best.pt",
+        "vocab_size": 2048,
+        "context_length": 512,
+        "device": "cuda",
+        "training_step": 10000,
+        "validation_loss": 0.0036636325152074297
+      },
+      "cache_checks": [
+        {
+          "label": "ordinary",
+          "input_tokens": 31,
+          "new_tokens": 8,
+          "greedy_tokens_identical": true,
+          "generated_ids": [
+            1,
+            129,
+            1,
+            109,
+            1,
+            429,
+            1,
+            166
+          ]
+        },
+        {
+          "label": "cross_context_boundary",
+          "input_tokens": 510,
+          "new_tokens": 8,
+          "greedy_tokens_identical": true,
+          "generated_ids": [
+            1783,
+            1,
+            109,
+            1,
+            109,
+            1,
+            166,
+            1
+          ]
+        }
+      ],
+      "examples": {
+        "story": {
+          "text": "Once upon a time, there was a stubborn girl who always wanted to win. Every day she would go to the market with her family. One day, the little girl wanted to join in the market. She asked the market if she could",
+          "new_text": " Every day she would go to the market with her family. One day, the little girl wanted to join in the market. She asked the market if she could",
+          "prompt": "Once upon a time, there was a stubborn girl who always wanted to win.",
+          "generated_tokens": 64,
+          "seconds": 2.3856284000212327,
+          "tokens_per_second": 26.827313088421644,
+          "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\finetune_best.pt",
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "strategy": "sample",
+            "seed": 42,
+            "use_kv_cache": true
+          }
+        },
+        "task": {
+          "text": "Stack:\npush e\npush e\npop\npop\npush d\npush a\nFinal state: [d, a]\n\"No, a]\n\n\"No, a]\n\"No, a]\n\"No,",
+          "new_text": "[d, a]\n\"No, a]\n\n\"No, a]\n\"No, a]\n\"No,",
+          "prompt": "Stack:\npush e\npush e\npop\npop\npush d\npush a\nFinal state: ",
+          "generated_tokens": 32,
+          "seconds": 1.1072683000238612,
+          "tokens_per_second": 28.89995134811537,
+          "checkpoint": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\finetune_best.pt",
+          "settings": {
+            "temperature": 1.0,
+            "top_k": null,
+            "strategy": "greedy",
+            "seed": 42,
+            "use_kv_cache": false
+          }
+        }
+      }
+    }
+  ],
+  "scope": "Unmodified C ModelService and inference generate, published weights at C default paths; greedy cache equivalence includes crossing 512-token limit. Not a speed benchmark."
+}

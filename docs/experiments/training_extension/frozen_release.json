@@ -1,0 +1,73 @@
+{
+  "frozen_at": "2026-12-01T19:05:12.050207+08:00",
+  "models": {
+    "pretrain": {
+      "path": "data/models/member-B/pretrain_model.pt",
+      "sha256": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+      "source_checkpoint_sha256": "053f3f0947bf925d9112266547d3a16f040e455f73ade208cf22fd33e7560cb5",
+      "model_config": {
+        "vocab_size": 2048,
+        "context_length": 512,
+        "n_embd": 256,
+        "n_layer": 4,
+        "dropout": 0.1,
+        "n_head": 4
+      }
+    },
+    "finetune": {
+      "path": "data/models/member-B/finetune_model.pt",
+      "sha256": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125",
+      "source_checkpoint_sha256": "962f6b85b59829c7c3e2ed53171d043d41c054bb43aa0e965d8656692b719db8",
+      "model_config": {
+        "vocab_size": 2048,
+        "context_length": 512,
+        "n_embd": 256,
+        "n_layer": 4,
+        "dropout": 0.1,
+        "n_head": 4
+      }
+    }
+  },
+  "cumulative_pretraining_steps": 15000,
+  "finetuning_steps": 10000,
+  "data_version": "6c257a2be2a2c3dc131d651d657e43f21d8658c132f676c3842dd3882794c3a1",
+  "tokenizer_sha256": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+  "task_test_sha256": "8448cbcea2a4e83251082b5e0a9fcdd7d55579235a6a2cb4497cc3e2f750cef1",
+  "story_test_prompts_path": "data/prepared/stories/acceptance_prompts_unseen.json",
+  "story_test_prompts_sha256": "b2e942f7345d1aada31a5aa036d9b276da4cc320729b94cb6973703b8cede8b6",
+  "story_protocol": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 192,
+    "use_kv_cache": true,
+    "device": "cuda"
+  },
+  "task_protocol": {
+    "strategy": "greedy",
+    "max_new_tokens": 32,
+    "use_kv_cache": false,
+    "device": "cuda"
+  },
+  "validation_task_score": {
+    "stack": {
+      "correct": 32,
+      "total": 32,
+      "accuracy": 1.0
+    },
+    "queue": {
+      "correct": 32,
+      "total": 32,
+      "accuracy": 1.0
+    },
+    "total": {
+      "correct": 64,
+      "total": 64,
+      "accuracy": 1.0
+    }
+  },
+  "final_test_used_to_select": false,
+  "selection": "minimum task validation CE under original story CE guard; best and last identical; fixed validation subset and actual development continuations reviewed",
+  "known_story_limitations": "basic English short continuation; logical jumps and repetition remain; not a claim of uniformly high-quality stories",
+  "policy": "no further training or decoding selection based on final acceptance results"
+}

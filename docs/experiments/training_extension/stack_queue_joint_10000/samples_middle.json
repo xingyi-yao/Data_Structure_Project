@@ -1,0 +1,62 @@
+{
+  "step": 5000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her mommy. They would look at her and look at each other. One day, Emma heard a loud noise outside. It was the sound of the noise she was very loud.\nEmma ran over to the faun, who was looking around. He saw a big brown man running towards her. Emma smiled and waved at him.\n\"Hi,\" said the man. \"What are you "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys. One day, she felt very bored and started to cry. Her mom helped her and asked her what happened. Lily told her about the broken toy. Her mom helped her put it away and they continued to play together. But then, Lily's mom came in and saw that it was broken. She told her that she needed to get a new one to her mom and tell "
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many trees and flowers. They were green and green. They wanted to have fun.\n\"Can we play with them?\" Lily asked.\n\"Sure, Lily. But we need to be careful. You might break yourself,\" Ben said.\nThey followed the birds to the garden. They saw many flowers, flowers, flowers, and flowers. They saw some flowers and birds, and flowers.\n\"Maybe we can play with them,\" Lily said.\n"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " He loved his gun very much and would always be the right thing to do. One day he was playing in the park when he noticed a big dog on the ground. Mike was so scared that he ran away, but he couldn't move. \nMike heard a voice calling out to him. \"Hello there,\" his dad replied. \"I'm sorry, Mike,\" he said. \"I don't need to rest and "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had many things to look for. He was a very curious boy. He was always looking for food. \nOne day, the boy was playing in the woods when he saw something. It was a big tree with many things. He ran over to the tree and saw a little bird. The bird was scared and tried to get away from him. \nThe boy ran away with the bird for help. As he touched he "
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was red and green. The box was very special to find a place to find out what was inside. \nInside the box, there was a beautiful garden. The flower wanted to open it, so it started to discover something special. \nThe flower crawled around and saw a beautiful flower. The flower was so excited. It was the perfect spot to pick the flower with her friends. Every day the flower would look at "
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would throw them in his car. He would run and bump into the water. The water was soft, and they both loved it.\nOne day, Tom wanted to play with a fish. He wanted to make sandcastles. He ran to the water and took a big bucket. He used his spoon to put the bucket in the water. He used the bucket to put the bucket in the bucket and make a bucket"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike was a very nice dog. He liked to run and run and the dog every day. One day, Spike and his dog were playing hide-and-seek. Spike was looking for a big box. He looked and looked, but he couldn't find it. Spike found a hidden box in the box. He hid under a box and found a box that was hidden inside. As Spike saw "
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys. One day, she felt very bored and started to cry. Her mom helped her and asked her what happened. Lily told her about the broken toy. Her mom asked her how she could fix it. \nLily was very happy and said, \"Thank you for fixing my toy.\" Her mom said, \"It's okay, Lily. You're a good helper.\" From that day on, Lily"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was very sad because he had no friends to play with. Everyone was so sad and wanted to help. \nSuddenly, his friends heard him and came to see him. He was very happy to see them. They quickly ran away from the mule and shouted for help.\nThe friends were sad and ran away. The mule was very sad. He had no friends like him and had fun. He learned that he should "
+    }
+  ]
+}

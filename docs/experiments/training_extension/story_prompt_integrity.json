@@ -1,0 +1,36 @@
+{
+  "policy": "first ten original test stories with distinct normalized word openings absent from every training-document prefix; no model outputs used",
+  "normalization": "lowercase ASCII alphanumeric words; punctuation and whitespace ignored",
+  "training_stories": 97434,
+  "test_stories": 1000,
+  "original_prompt_file": "data/prepared/stories/acceptance_prompts.json",
+  "original_sha256": "36d29ed43076dac5f69cd4a0a1bba058c20a05c26beb585d9ebac16162cf0518",
+  "original_prompt_overlap_ids": [
+    "story-a692c02d916f95ca3ba0",
+    "story-8c7a92bfa4a7326ac39e",
+    "story-6e12e4dfcc63cbf07f2c",
+    "story-c533af012ffa232ba2f4",
+    "story-1f4f004d1250be7c7fe8",
+    "story-ac154647d3f13e3bf8f0",
+    "story-3c7ecabb6b804003b1f3"
+  ],
+  "test_candidate_openings_seen_in_train": 526,
+  "output": "data/prepared/stories/acceptance_prompts_unseen.json",
+  "output_sha256": "b2e942f7345d1aada31a5aa036d9b276da4cc320729b94cb6973703b8cede8b6",
+  "selected_ids": [
+    "story-412e2007e8ed5ea51fd4",
+    "story-0622aab8a5dc6d2983a7",
+    "story-bfd570de05f8afc212ca",
+    "story-dc5650cb8c9a34314110",
+    "story-d2e3d727e02e3a1cabdf",
+    "story-cff966d107ac3773170e",
+    "story-1209f209b6ccac030508",
+    "story-9fd3bc81e8f62fc55610",
+    "story-efe12a724f62686cd6cb",
+    "story-4f69b00770fb775a6563"
+  ],
+  "selected_opening_overlaps": 0,
+  "original_file_preserved": true,
+  "model_predictions_generated": false,
+  "caution": "No full normalized prompt equals a training-document prefix; does not claim no common shorter phrases or semantic similarities"
+}

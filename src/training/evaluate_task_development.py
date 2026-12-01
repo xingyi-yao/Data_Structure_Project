@@ -25,7 +25,7 @@ def main():
     for kind in ('stack','queue'):
         chosen.extend(rng.sample([r for r in rows if r['kind']==kind],args.count//2))
     result=score_checkpoint(args.checkpoint,chosen,args.device,32)
-    result.update(split='validation_subset',data_sha256=file_hash(path),selection_seed=20261201,
+    result.update(split='validation_subset',device=args.device,data_sha256=file_hash(path),selection_seed=20261201,
         selection_ids=[r['id'] for r in chosen],final_test_used=False,
         settings=dict(strategy='greedy',max_new_tokens=32,use_kv_cache=False))
     write_json(__import__('pathlib').Path(args.output),result)

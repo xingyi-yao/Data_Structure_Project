@@ -1,0 +1,1087 @@
+{
+  "split": "test",
+  "data_sha256": "8448cbcea2a4e83251082b5e0a9fcdd7d55579235a6a2cb4497cc3e2f750cef1",
+  "settings": {
+    "strategy": "greedy",
+    "max_new_tokens": 32,
+    "use_kv_cache": false
+  },
+  "pretrain": {
+    "checkpoint": "data\\models\\member-B\\pretrain_model.pt",
+    "sha256": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+    "metrics": {
+      "stack": {
+        "correct": 0,
+        "total": 25,
+        "accuracy": 0.0
+      },
+      "queue": {
+        "correct": 0,
+        "total": 25,
+        "accuracy": 0.0
+      },
+      "total": {
+        "correct": 0,
+        "total": 50,
+        "accuracy": 0.0
+      }
+    },
+    "predictions": [
+      {
+        "id": "task-stack-83f07cc4466b1bd94952",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npush e\npop\npop\npush d\npush a\nFinal state: ",
+        "expected": "[d, a]",
+        "generated": "\"Look, I found a big box!\" Tom says. \"It is a big box with",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-b8160d9ddd31ff05a95a",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\nenqueue b\ndequeue\nenqueue e\nenqueue f\nenqueue c\nenqueue f\nFinal state: ",
+        "expected": "[b, e, f, c, f]",
+        "generated": "\"Hello, I am Mike. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-6b7cfc51872d52e27ed0",
+        "kind": "stack",
+        "prompt": "Stack:\npush b\npush e\npop\npush a\npop\npop\npush a\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"What is that?\" she asks.\n\"I don't know,\" Tom says.\n\"Maybe it",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-a45daedd197fa8be5654",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npush d\npush d\npush f\npush e\npush f\npush e\npop\npush a\nFinal state: ",
+        "expected": "[a, d, d, f, e, f, a]",
+        "generated": "\"Ow! Ow! Ow! Ow! Ow! Ow! Ow! Ow!",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-e24d8de1cf2644de8b6b",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\nenqueue d\nenqueue d\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[d]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-44c695d4b0afbc72a085",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npop\npush d\npush a\npop\npush a\npush d\npop\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"What is that?\" she asks.\n\"I don't know,\" Tom says.\n\"Maybe it",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-b8160d9ddd31ff05a95a",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npush b\npop\npush e\npush f\npush c\npush f\nFinal state: ",
+        "expected": "[c, e, f, c, f]",
+        "generated": "\"Look, I made a big city!\" Tom says. \"It is so pretty!\"\n",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-9831b05958d1a328a650",
+        "kind": "stack",
+        "prompt": "Stack:\npush f\npush d\npush c\npop\npop\npush a\nFinal state: ",
+        "expected": "[f, a]",
+        "generated": "\"Look, I made a big mess!\" Tom says. \"It is not fair. It ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-6b7cfc51872d52e27ed0",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue b\nenqueue e\ndequeue\nenqueue a\ndequeue\ndequeue\nenqueue a\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Hello, I am Mike. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-d3a4f3f45619e304a01f",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\ndequeue\nenqueue c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "\"Hello, Mr. Squeak. I am Anna. I am a very nice cherry",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-0358331019e01140b0a7",
+        "kind": "stack",
+        "prompt": "Stack:\npush b\npush a\npop\npop\npush c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "\"Look, I made a big tower!\" She says: \"That's a tower! I ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-29929f5268a3bf588366",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\ndequeue\nenqueue d\nenqueue a\nenqueue f\ndequeue\ndequeue\ndequeue\nenqueue e\nFinal state: ",
+        "expected": "[e]",
+        "generated": "\"Hello, I am Mikedy. I am a brave knight. I am a brave ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-9dfcaa1724841af8f87e",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npop\npush b\npush a\npop\npush f\npush b\npush b\npush e\nFinal state: ",
+        "expected": "[b, f, b, b, e]",
+        "generated": "\"Ow! Ow! Ow! Ow! Ow! Ow! Ow! Ow!",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-435dc8c20dcd53b0581e",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npop\npush b\npop\npush b\npush a\npush b\npop\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"What is that?\" she asks.\n\"I don't know,\" Tom says.\n\"Maybe it",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-eba2cf8bd21aa73db5ca",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\nenqueue c\nenqueue d\ndequeue\nenqueue b\nenqueue d\nFinal state: ",
+        "expected": "[c, d, b, d]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-5057cda85eeeb8eb84f2",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\nenqueue a\ndequeue\nenqueue b\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b, b]",
+        "generated": "\"Hello, Mr. Squeak. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-7f4b8287192fc94b3ba6",
+        "kind": "stack",
+        "prompt": "Stack:\npush f\npop\npush d\npop\npush b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "\"Look, I found a big box!\" Tom says. \"It is a box with a",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-20a71a6d73134a8645a8",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue f\nenqueue a\nenqueue a\nenqueue b\nenqueue c\nenqueue c\nenqueue c\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[a, b, c, c, c]",
+        "generated": "\"Hello, Mr. Squeak. I am your friend. I am your friend. I ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-9831b05958d1a328a650",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue f\nenqueue d\nenqueue c\ndequeue\ndequeue\nenqueue a\nFinal state: ",
+        "expected": "[c, a]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-e24d8de1cf2644de8b6b",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npush d\npush d\npop\npop\nFinal state: ",
+        "expected": "[e]",
+        "generated": "\"Look, I found a big box!\" Tom says. \"It is a box with a",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-20a71a6d73134a8645a8",
+        "kind": "stack",
+        "prompt": "Stack:\npush f\npush a\npush a\npush b\npush c\npush c\npush c\npop\npop\nFinal state: ",
+        "expected": "[f, a, a, b, c]",
+        "generated": "\"Look, I made a big tower!\" She says: \"That is a great tower. ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-7a0019c6ac825c1f2ff7",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\ndequeue\nenqueue b\ndequeue\nenqueue d\ndequeue\nenqueue b\ndequeue\nenqueue d\nFinal state: ",
+        "expected": "[d]",
+        "generated": "\"Hello, I am Mikedy. What are you doing?\"\nThe second bugs are",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-70fdb54074d30557f2cd",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npush a\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Let's go to the park!\" She runs to the slide. She sees a big",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-2cea74b2b34f95ea1c7b",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npush b\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Let's go to the park!\" She runs to the slide. She sees a big",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-44c695d4b0afbc72a085",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\ndequeue\nenqueue d\nenqueue a\ndequeue\nenqueue a\nenqueue d\ndequeue\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Hello, I am Neque. I am a brave knight. I am a brave ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-83f07cc4466b1bd94952",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\nenqueue e\ndequeue\ndequeue\nenqueue d\nenqueue a\nFinal state: ",
+        "expected": "[d, a]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-80f559804321537bb7a2",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npush e\npop\npush e\npop\nFinal state: ",
+        "expected": "[d]",
+        "generated": "\"Look, I found a big box!\" Tom says. \"It is a box with a",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-a45daedd197fa8be5654",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\nenqueue d\nenqueue d\nenqueue f\nenqueue e\nenqueue f\nenqueue e\ndequeue\nenqueue a\nFinal state: ",
+        "expected": "[d, d, f, e, f, e, a]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-20d31d6ac51999b5b0a3",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npush b\npop\npush e\nFinal state: ",
+        "expected": "[a, e]",
+        "generated": "\"Look, I found a big box!\" She says: \"That is a big box. ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-0358331019e01140b0a7",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue b\nenqueue a\ndequeue\ndequeue\nenqueue c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "\"Hello, Mr. Squeak. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-4f5300032a0868a21a1c",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npop\npush d\npop\npush f\npush f\npop\npop\npush b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "\"Look, I made a big mess!\" She says: \"That's not fair! You ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-d4be2ea2f2e9ef061daf",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\ndequeue\nenqueue e\ndequeue\nenqueue b\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "\"Hello, I am Mike. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-7f284d2e42f3f10945d9",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npop\npush d\npush b\npush c\npop\npop\npop\npush c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "\"Look, I made a big mess!\" She says: \"That's not fair! You ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-7f4b8287192fc94b3ba6",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue f\ndequeue\nenqueue d\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "\"Hello, I am Mike. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-29929f5268a3bf588366",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npop\npush d\npush a\npush f\npop\npop\npop\npush e\nFinal state: ",
+        "expected": "[e]",
+        "generated": "\"Ow! Ow! Ow! Ow! Ow! Ow! Ow! Ow!",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-d3a4f3f45619e304a01f",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npop\npush c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "\"Look, I found a big cone!\" She says. \"It is a cone!\"\n",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-7a0019c6ac825c1f2ff7",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npop\npush b\npop\npush d\npop\npush b\npop\npush d\nFinal state: ",
+        "expected": "[d]",
+        "generated": "\"Look, I made a big mess!\" She says: \"That's a mess! I ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-2cea74b2b34f95ea1c7b",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\nenqueue b\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Hello, Mr. Squeak. I am a good friend. I am a good friend",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-80f559804321537bb7a2",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\nenqueue e\ndequeue\nenqueue e\ndequeue\nFinal state: ",
+        "expected": "[e]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-70fdb54074d30557f2cd",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\nenqueue a\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Hello, Mr. Squeak. I am a very nice clown. I am a",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-435dc8c20dcd53b0581e",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\ndequeue\nenqueue b\ndequeue\nenqueue b\nenqueue a\nenqueue b\ndequeue\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "\"Hello, I am Mike. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-e4faa3a1148bfe160509",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npop\npush d\npush e\npush a\npop\npush c\npop\nFinal state: ",
+        "expected": "[d, e]",
+        "generated": "\"Look, I made a big tower!\" She says: \"That is a great tower. ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-4f5300032a0868a21a1c",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\ndequeue\nenqueue d\ndequeue\nenqueue f\nenqueue f\ndequeue\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "\"Hello, I am Mikedy. I am a brave knight. I am a brave ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-5057cda85eeeb8eb84f2",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npush a\npop\npush b\npop\npush b\nFinal state: ",
+        "expected": "[c, b]",
+        "generated": "\"Look, I found a big box!\" Tom says. \"It is a big box with",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-e4faa3a1148bfe160509",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\ndequeue\nenqueue d\nenqueue e\nenqueue a\ndequeue\nenqueue c\ndequeue\nFinal state: ",
+        "expected": "[a, c]",
+        "generated": "\"Hello, I am Mike. I am a brave knight. I am a brave knight",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-eba2cf8bd21aa73db5ca",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npush c\npush d\npop\npush b\npush d\nFinal state: ",
+        "expected": "[d, c, b, d]",
+        "generated": "\"Look, I made a big tower!\" Tom says. \"It is so fun!\"\n\"Yes",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-stack-d4be2ea2f2e9ef061daf",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npop\npush e\npop\npush b\npop\npush b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "\"Look, I made a big mess!\" She says: \"That's not fair. You ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-9dfcaa1724841af8f87e",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\ndequeue\nenqueue b\nenqueue a\ndequeue\nenqueue f\nenqueue b\nenqueue b\nenqueue e\nFinal state: ",
+        "expected": "[a, f, b, b, e]",
+        "generated": "\"Hello, I am Mikedy. I am a brave knight. I am a brave ",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-20d31d6ac51999b5b0a3",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\nenqueue b\ndequeue\nenqueue e\nFinal state: ",
+        "expected": "[b, e]",
+        "generated": "\"Hello, I am Sam. I am a brave knight. I am a brave knight.",
+        "parsed": null,
+        "correct": false
+      },
+      {
+        "id": "task-queue-7f284d2e42f3f10945d9",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\ndequeue\nenqueue d\nenqueue b\nenqueue c\ndequeue\ndequeue\ndequeue\nenqueue c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "\"Hello, I am Mikedy. I am a brave knight. I am a brave ",
+        "parsed": null,
+        "correct": false
+      }
+    ]
+  },
+  "finetune": {
+    "checkpoint": "data\\models\\member-B\\finetune_model.pt",
+    "sha256": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125",
+    "metrics": {
+      "stack": {
+        "correct": 24,
+        "total": 25,
+        "accuracy": 0.96
+      },
+      "queue": {
+        "correct": 25,
+        "total": 25,
+        "accuracy": 1.0
+      },
+      "total": {
+        "correct": 49,
+        "total": 50,
+        "accuracy": 0.98
+      }
+    },
+    "predictions": [
+      {
+        "id": "task-stack-83f07cc4466b1bd94952",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npush e\npop\npop\npush d\npush a\nFinal state: ",
+        "expected": "[d, a]",
+        "generated": "[d, a]\n\"No, a]\n\n\"No, a]\n\"No, a]\n\"No,",
+        "parsed": [
+          "d",
+          "a"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-b8160d9ddd31ff05a95a",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\nenqueue b\ndequeue\nenqueue e\nenqueue f\nenqueue c\nenqueue f\nFinal state: ",
+        "expected": "[b, e, f, c, f]",
+        "generated": "[b, e, f, c, f]\n\n\"Wow, c, c]\n\n\"Wow, ",
+        "parsed": [
+          "b",
+          "e",
+          "f",
+          "c",
+          "f"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-6b7cfc51872d52e27ed0",
+        "kind": "stack",
+        "prompt": "Stack:\npush b\npush e\npop\npush a\npop\npop\npush a\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\nKitty]\nKitty\n\n\n\"]\n\n]\n\n\"Good job, a]\n\n\"Thank you",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-stack-a45daedd197fa8be5654",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npush d\npush d\npush f\npush e\npush f\npush e\npop\npush a\nFinal state: ",
+        "expected": "[a, d, d, f, e, f, a]",
+        "generated": "[a, d, d, f, e, a, a]\n\ne, e]\n\n\"Good",
+        "parsed": [
+          "a",
+          "d",
+          "d",
+          "f",
+          "e",
+          "a",
+          "a"
+        ],
+        "correct": false
+      },
+      {
+        "id": "task-queue-e24d8de1cf2644de8b6b",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\nenqueue d\nenqueue d\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[d]",
+        "generated": "[d]\n\n\"No, it's too late. We need to go to the park ",
+        "parsed": [
+          "d"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-44c695d4b0afbc72a085",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npop\npush d\npush a\npop\npush a\npush d\npop\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\n]\n]\n\n[]\n\n\"]\n]\n\n\"Thank you, a]\n\"You'",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-stack-b8160d9ddd31ff05a95a",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npush b\npop\npush e\npush f\npush c\npush f\nFinal state: ",
+        "expected": "[c, e, f, c, f]",
+        "generated": "[c, e, f, c, f]\n\nf, f]\nf, f]\nf]\n",
+        "parsed": [
+          "c",
+          "e",
+          "f",
+          "c",
+          "f"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-9831b05958d1a328a650",
+        "kind": "stack",
+        "prompt": "Stack:\npush f\npush d\npush c\npop\npop\npush a\nFinal state: ",
+        "expected": "[f, a]",
+        "generated": "[f, a]\na]\na]\na was very happy to see the avocado",
+        "parsed": [
+          "f",
+          "a"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-6b7cfc51872d52e27ed0",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue b\nenqueue e\ndequeue\nenqueue a\ndequeue\ndequeue\nenqueue a\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\"Good job, a]\nThey]\n\nThey both d]\nThey d]\nBut then",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-queue-d3a4f3f45619e304a01f",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\ndequeue\nenqueue c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "[c]\n\n\"Good job, c]\n\n\"Thank you, c]\n\nThey played together for",
+        "parsed": [
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-0358331019e01140b0a7",
+        "kind": "stack",
+        "prompt": "Stack:\npush b\npush a\npop\npop\npush c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "[c]\n\n\"Good job, a]\n\n\"Thank you, a]\n\nThey both sat down",
+        "parsed": [
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-29929f5268a3bf588366",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\ndequeue\nenqueue d\nenqueue a\nenqueue f\ndequeue\ndequeue\ndequeue\nenqueue e\nFinal state: ",
+        "expected": "[e]",
+        "generated": "[e]\n\n\"e, e]\n\n\"Hello, e]\n\n\"Hello, e]\n\n\"Hello,",
+        "parsed": [
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-9dfcaa1724841af8f87e",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npop\npush b\npush a\npop\npush f\npush b\npush b\npush e\nFinal state: ",
+        "expected": "[b, f, b, b, e]",
+        "generated": "[b, f, b, b, e]\n\"No, e]\n\"No, e, e]",
+        "parsed": [
+          "b",
+          "f",
+          "b",
+          "b",
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-435dc8c20dcd53b0581e",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npop\npush b\npop\npush b\npush a\npush b\npop\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\n]\n]\n\n[]\n\n]\n]\n]\n\"Thank you, a]\n\"You'",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-queue-eba2cf8bd21aa73db5ca",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\nenqueue c\nenqueue d\ndequeue\nenqueue b\nenqueue d\nFinal state: ",
+        "expected": "[c, d, b, d]",
+        "generated": "[c, d, b, d]\n\n\"Wow, d, d]\n\"Wow, d]\n\n",
+        "parsed": [
+          "c",
+          "d",
+          "b",
+          "d"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-5057cda85eeeb8eb84f2",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\nenqueue a\ndequeue\nenqueue b\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b, b]",
+        "generated": "[b, b]\n\n\"Wow, that's a]\nThey both laughed and played together. ",
+        "parsed": [
+          "b",
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-7f4b8287192fc94b3ba6",
+        "kind": "stack",
+        "prompt": "Stack:\npush f\npop\npush d\npop\npush b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "[b]\n\n\"No, it's mine!\" said the b]\n\"No, b]\n\"No",
+        "parsed": [
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-20a71a6d73134a8645a8",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue f\nenqueue a\nenqueue a\nenqueue b\nenqueue c\nenqueue c\nenqueue c\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[a, b, c, c, c]",
+        "generated": "[a, b, c, c, c]\n\"c, c]\n\n\"c, c]\n\n",
+        "parsed": [
+          "a",
+          "b",
+          "c",
+          "c",
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-9831b05958d1a328a650",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue f\nenqueue d\nenqueue c\ndequeue\ndequeue\nenqueue a\nFinal state: ",
+        "expected": "[c, a]",
+        "generated": "[c, a]\n\n\"Wow, that's a]\n\"Yes, it is. It's ",
+        "parsed": [
+          "c",
+          "a"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-e24d8de1cf2644de8b6b",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npush d\npush d\npop\npop\nFinal state: ",
+        "expected": "[e]",
+        "generated": "[e]\n\n\"Good job, d]\n\n\"Thank you, d]\n\nThey both d] ",
+        "parsed": [
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-20a71a6d73134a8645a8",
+        "kind": "stack",
+        "prompt": "Stack:\npush f\npush a\npush a\npush b\npush c\npush c\npush c\npop\npop\nFinal state: ",
+        "expected": "[f, a, a, b, c]",
+        "generated": "[f, a, a, b, c]\n\"Re, c]\n\n\"Re, a]\n\n",
+        "parsed": [
+          "f",
+          "a",
+          "a",
+          "b",
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-7a0019c6ac825c1f2ff7",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\ndequeue\nenqueue b\ndequeue\nenqueue d\ndequeue\nenqueue b\ndequeue\nenqueue d\nFinal state: ",
+        "expected": "[d]",
+        "generated": "[d]\n\n\"d, d]\nd]\nd, d]\nd]\nd]\nd]\nd]",
+        "parsed": [
+          "d"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-70fdb54074d30557f2cd",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npush a\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\"Good job, a]\n\n\"Thank you, a]\n\"You're welcome, a",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-stack-2cea74b2b34f95ea1c7b",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npush b\npop\npop\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\"Good morning, Max]\n\nThey both looked at each other and smiled. They",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-queue-44c695d4b0afbc72a085",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\ndequeue\nenqueue d\nenqueue a\ndequeue\nenqueue a\nenqueue d\ndequeue\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\n\"d]\nd]\nd]\nd]\nd]\nd]\nd]\nd]\nd]",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-queue-83f07cc4466b1bd94952",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue e\nenqueue e\ndequeue\ndequeue\nenqueue d\nenqueue a\nFinal state: ",
+        "expected": "[d, a]",
+        "generated": "[d, a]\n\n\"Wow, that's a]\n\"Wow, that's a, a]",
+        "parsed": [
+          "d",
+          "a"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-80f559804321537bb7a2",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npush e\npop\npush e\npop\nFinal state: ",
+        "expected": "[d]",
+        "generated": "[d]\n\n\"Good e]\n\n\"Thank you, e]\n\n\"You're welcome, e]",
+        "parsed": [
+          "d"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-a45daedd197fa8be5654",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\nenqueue d\nenqueue d\nenqueue f\nenqueue e\nenqueue f\nenqueue e\ndequeue\nenqueue a\nFinal state: ",
+        "expected": "[d, d, f, e, f, e, a]",
+        "generated": "[d, d, f, e, f, e, a]\na]\na, e]\na",
+        "parsed": [
+          "d",
+          "d",
+          "f",
+          "e",
+          "f",
+          "e",
+          "a"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-20d31d6ac51999b5b0a3",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npush b\npop\npush e\nFinal state: ",
+        "expected": "[a, e]",
+        "generated": "[a, e]\n\"No, e]\n\"No, e]\n\"No, e]\n\"No, ",
+        "parsed": [
+          "a",
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-0358331019e01140b0a7",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue b\nenqueue a\ndequeue\ndequeue\nenqueue c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "[c]\n\n\"Hello, c]\n\n\"Hello, c]\n\n\"Hi, c]\n\n\"Hi,",
+        "parsed": [
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-4f5300032a0868a21a1c",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npop\npush d\npop\npush f\npush f\npop\npop\npush b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "[b]\n\n\"Good job, f]\n\n\"Thank you, f]\nThey ]\n\n\"You'",
+        "parsed": [
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-d4be2ea2f2e9ef061daf",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\ndequeue\nenqueue e\ndequeue\nenqueue b\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "[b]\n\n\"Wow, that's a]\n\"Yes, it's so pretty!\" said Tom",
+        "parsed": [
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-7f284d2e42f3f10945d9",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npop\npush d\npush b\npush c\npop\npop\npop\npush c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "[c]\n\n\"Good job, b]\n\n\"Thank you, b]\nThey ]\n\n\"You'",
+        "parsed": [
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-7f4b8287192fc94b3ba6",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue f\ndequeue\nenqueue d\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "[b]\n\n\"Wow, that's a]\n\"Yes, it is. It is so pretty",
+        "parsed": [
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-29929f5268a3bf588366",
+        "kind": "stack",
+        "prompt": "Stack:\npush e\npop\npush d\npush a\npush f\npop\npop\npop\npush e\nFinal state: ",
+        "expected": "[e]",
+        "generated": "[e]\n\n\"Good job, a]\n\n\"Thank you, a]\n\"You're welcome, ",
+        "parsed": [
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-d3a4f3f45619e304a01f",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npop\npush c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "[c]\n\"No, I don't want to play with my cries,\" said the ",
+        "parsed": [
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-7a0019c6ac825c1f2ff7",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npop\npush b\npop\npush d\npop\npush b\npop\npush d\nFinal state: ",
+        "expected": "[d]",
+        "generated": "[d]\n\n\"No, d]\n\n\"No, d]\n\"No, I don't want ",
+        "parsed": [
+          "d"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-2cea74b2b34f95ea1c7b",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\nenqueue b\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\"Hello, little de, f]\n\n\"Hello, f]\n\n\"Hello, f]\n",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-queue-80f559804321537bb7a2",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\nenqueue e\ndequeue\nenqueue e\ndequeue\nFinal state: ",
+        "expected": "[e]",
+        "generated": "[e]\n\n\"No, I don't want to play with you,\" said the dem",
+        "parsed": [
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-70fdb54074d30557f2cd",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\nenqueue a\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\"Hello, little de, f]\n\n\"Hello, f]\n\n\"Hello, f]\n",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-queue-435dc8c20dcd53b0581e",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\ndequeue\nenqueue b\ndequeue\nenqueue b\nenqueue a\nenqueue b\ndequeue\ndequeue\ndequeue\nFinal state: ",
+        "expected": "[]",
+        "generated": "[]\n\n\n\"b]\n\nb]\nb]\nb]\nb b]\nb]\nb, b]",
+        "parsed": [],
+        "correct": true
+      },
+      {
+        "id": "task-stack-e4faa3a1148bfe160509",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npop\npush d\npush e\npush a\npop\npush c\npop\nFinal state: ",
+        "expected": "[d, e]",
+        "generated": "[d, e]\n\n\n\"Good job, e]\n\nThey run to the c]\n\"Re",
+        "parsed": [
+          "d",
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-4f5300032a0868a21a1c",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\ndequeue\nenqueue d\ndequeue\nenqueue f\nenqueue f\ndequeue\ndequeue\nenqueue b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "[b]\n\n\"b, b]\n\n\"Wow, b]\n\"Wow, that's a]\n\"",
+        "parsed": [
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-5057cda85eeeb8eb84f2",
+        "kind": "stack",
+        "prompt": "Stack:\npush c\npush a\npop\npush b\npop\npush b\nFinal state: ",
+        "expected": "[c, b]",
+        "generated": "[c, b]\n\n\"No, b]\n\"No, b]\n\"No, b]\n\nThey ",
+        "parsed": [
+          "c",
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-e4faa3a1148bfe160509",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue c\ndequeue\nenqueue d\nenqueue e\nenqueue a\ndequeue\nenqueue c\ndequeue\nFinal state: ",
+        "expected": "[a, c]",
+        "generated": "[a, c]\n\n\"Wow, c]\n\n\"Wow, c]\n\n\"Wow, c]\n\n",
+        "parsed": [
+          "a",
+          "c"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-eba2cf8bd21aa73db5ca",
+        "kind": "stack",
+        "prompt": "Stack:\npush d\npush c\npush d\npop\npush b\npush d\nFinal state: ",
+        "expected": "[d, c, b, d]",
+        "generated": "[d, c, b, d]\n\n\"No, b, d, d]\n\n\"No, ",
+        "parsed": [
+          "d",
+          "c",
+          "b",
+          "d"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-stack-d4be2ea2f2e9ef061daf",
+        "kind": "stack",
+        "prompt": "Stack:\npush a\npop\npush e\npop\npush b\npop\npush b\nFinal state: ",
+        "expected": "[b]",
+        "generated": "[b]\n\n\"No, I want to play with my bicycle,\" said Tom.\n\"",
+        "parsed": [
+          "b"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-9dfcaa1724841af8f87e",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\ndequeue\nenqueue b\nenqueue a\ndequeue\nenqueue f\nenqueue b\nenqueue b\nenqueue e\nFinal state: ",
+        "expected": "[a, f, b, b, e]",
+        "generated": "[a, f, b, b, e]\n\"e, b]\n\n\"e, b]\n\n",
+        "parsed": [
+          "a",
+          "f",
+          "b",
+          "b",
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-20d31d6ac51999b5b0a3",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue a\nenqueue b\ndequeue\nenqueue e\nFinal state: ",
+        "expected": "[b, e]",
+        "generated": "[b, e]\n\n\"Thank you, e]\n\n\"You're welcome, e]\nThey played",
+        "parsed": [
+          "b",
+          "e"
+        ],
+        "correct": true
+      },
+      {
+        "id": "task-queue-7f284d2e42f3f10945d9",
+        "kind": "queue",
+        "prompt": "Queue:\nenqueue d\ndequeue\nenqueue d\nenqueue b\nenqueue c\ndequeue\ndequeue\ndequeue\nenqueue c\nFinal state: ",
+        "expected": "[c]",
+        "generated": "[c]\n\n\"Hi, c]\n\n\"Hi, c]\n\n\"Hi, c]\n\n\"Hi,",
+        "parsed": [
+          "c"
+        ],
+        "correct": true
+      }
+    ]
+  }
+}

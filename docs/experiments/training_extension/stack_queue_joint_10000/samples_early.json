@@ -1,0 +1,62 @@
+{
+  "step": 1000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her mum. One day, the market was very cold and cold. It was cold and the wind was cold, and Emma was very happy.\nShe wanted to make her mommy clean her room, so she grabbed her teddy bear and started her walk. She walked and walked, until she came back with a big smile on her face. Every day she would take off her "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, she felt dizzy and wanted to sneak up close to her mom.\nLily's mom saw that Lily was sad because she knew she had to stay away. Lily went back to her mom and helped her mom clean up. They worked together to build a big pile of leaves and dirt.\nAfter a few minutes, Lily's mom asked her what was happening."
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many trees and flowers and trees. One day, they saw a big tree with many flowers and trees. It was so big and had many friends. Some were green and some were yellow and blue. Lily was very happy.\nAt the tree, Lily was tired. She said, \"I want to sleep in the tree, but it doesn't go well.\" She looked around and saw a big tree with a branch."
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " He loved his gun and was so much fun he could run and jump and have fun. One day, he wanted to go to the park to play with his friends.\nThe next day, Mike wanted to go on an adventure. He asked his friend Bill, \"I want to play a game!\" \"No, I want to play a game!\" said the turtle.\nThe turtle felt sad and asked what was wrong. "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had a big bag of yummy treat. He wanted to share it with the man. So he went to the store and asked his friend the nice woman if he wanted to buy it. She said she could buy the treat for her, but the old man said no.\nThe old man felt sad and angry. He went to the store with the money and they both bought the money. The old man was very "
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was a little girl named Lily. She loved to play with her toys every day. She would play with her toys and run around in the box. One day, Lily and her mom went to the park. Lily saw a big slide, but the slide was too high and it made a big mess. Lily's mom said it was okay, but Lily didn't want to go for an adventure. So, her mom"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would throw his toy cars around and around the park. He loved to take the toy trucks and trucks at home.\nOne day, the boy went to the park to play. The boy saw a small bird with a small beak, a yellow ball and a black ball. The bird was very happy and grateful.\nAt the park, the boy saw the boy playing with the ball. The boy wanted to play with"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " He loved to eat bananas every day. Spike was very strong and had lots of bananas. One day, Spike found a special banana. He was so excited to eat it. He quickly got closer to it and asked his mom to help him carry the banana. His mom said yes and gave him his banana. The banana was very happy and thanked his mom for his help. From that day on"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to eat spicy food so much. One day, Lily's mom took her to the store to buy some candy. Lily was so excited to eat the candy, but her mom said no.\nLily started to worry, because she couldn't eat the candy anyway. Her mom tried her best to be saving and not get too spicy. Lily was upset because she didn't want to leave the candy anymore.\nLater "
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was very sad because he had no friends to play with. Everyone was so sad to see the mule and they all wanted to be friends.\nOne day, the mule decided to go for a walk in the forest. He ran and walked until he heard a voice calling out to him. \"Hello there!\" it said. The mule smiled and waved back.\nThe mule felt so happy and free. He smiled "
+    }
+  ]
+}

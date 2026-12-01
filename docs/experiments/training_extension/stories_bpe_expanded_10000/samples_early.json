@@ -1,0 +1,62 @@
+{
+  "step": 1000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her mum. One day, the market was walking in the market. Emma asked her mum what it was like. Her mum said it was a very important place where she could come and visit her. Emma was so excited and excited that she started to explore.\nBut then Emma spotted something strange. She looked around and saw that the market was a big pile of "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, she felt a little bit tired and wanted to play in the garden. Her mommy asked her if she could go outside and play with her.\nLily asked her mommy if she could go to the garden and buy a big ball. Her mommy smiled and said yes. They went outside and found a big, red butterfly. Lily wanted to show her mommy her mommy and said"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many trees and flowers. They were green and brown.\n\"Look, I found a big rock!\" Lily said.\n\"Wow, it's a shiny rock!\" Ben said.\n\"That rock!\" Lily said.\nThey started to touch the rock. They reached out the hole and saw a big, red rock on the rock. They were not careful.\n\"Help!\" Ben shouted. \"The rock was a stick on the rock and a rock."
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " He loved his drum around him and make noises. One day, Mike and Mike were playing in the park when they found a special bump. Mike wanted to play with it but Mike wanted to make him very close. He asked his mom if he could have a bump for him. \"No, Mike, what did you do with it? I can't get it all day and I don't want "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He was always looking for food to eat. One day he went for a walk in the woods. He saw a bright light and it was a big tree with a long branch. He wanted to find a way to find a way to climb the tree. So, he reached for a small hole in the top. He was so excited that he started to climb up it. The man couldn't reach the top he "
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " The box was very big and heavy. The box was very big and round and shiny. The little box was very tall and it had a shiny box on it. The box was very big. The box was very happy. The box was very happy. The box liked to help the box.\nEvery day, the store would play with the box with the toys. The store was happy to have lots of fun. Every day"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would drive fast and roll around. He would run and bounce it and have fun.\nOne day, he was playing with his toys. He wanted to have a new car with his big truck. He was very happy. He wanted to have the car to the park. He tried to drive the car and push his truck fast. He started to roll the road.\nBut then, he heard a loud noise. He stopped"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " He loved to play with his ball. One day, Spike met a little girl named Lily. She had a ball that she loved to play with.\nLily wanted to play with her ball, so she asked her mom, \"Can I play with the ball?\" Her mom said, \"Yes, you can bounce it.\"\nAs they were playing, Spike fell down the ground. Lily said, \"I win! I see what I"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys. One day, she felt very tired and tired. Her mommy asked her to have some money to play with.\nLily was very happy and excited. She ran to her mommy and said, \"Mommy, I'm sorry, mommy. I didn't need to go to the park today.\"\nHer mommy said, \"We're going to the park, but we'll get there.\" They sat down and "
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was very happy and loved to explore. One day he wandered into a garden and found some delicious rice on his table. He was so excited that he decided to take a walk in the garden. As he stumbled upon a big tree, he heard a voice calling out from under a tree. It was a big, beautiful butterfly! The butterfly flew up to him and said, \"Hello there, little bear."
+    }
+  ]
+}

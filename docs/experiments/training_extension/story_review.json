@@ -1,0 +1,55 @@
+{
+  "reviewer": "execution assistant; independent C review pending",
+  "rows": [
+    {
+      "id": "story-412e2007e8ed5ea51fd4",
+      "pretrain_note": "仍围绕女孩，但将市场人格化，丢失“想赢”主题。",
+      "finetune_note": "仍围绕女孩，向市场提问、求助回家等关系不合理；没有延续想赢的动机。"
+    },
+    {
+      "id": "story-0622aab8a5dc6d2983a7",
+      "pretrain_note": "小羊转向市场购物、市场对话、重复换外套，情境不稳定。",
+      "finetune_note": "树、口哨、鸟之间关系跳转；小羊和会说话的树可以是童话设定，但鸟的出现缺少铺垫。"
+    },
+    {
+      "id": "story-bfd570de05f8afc212ca",
+      "pretrain_note": "家庭和袋子反复出现，动作和句法不自然。",
+      "finetune_note": "家庭寻找回家办法，鸟飞走后又被感谢，事件因果不连贯。"
+    },
+    {
+      "id": "story-dc5650cb8c9a34314110",
+      "pretrain_note": "从喝果汁跳到高空、烘烤与吃果汁，动作关系错误。",
+      "finetune_note": "持续提到果汁，但重复“juice and juice”，出现吃果汁、在碗里休息等不合理动作。"
+    },
+    {
+      "id": "story-d2e3d727e02e3a1cabdf",
+      "pretrain_note": "保留父子和棒球，陌生人、道歉与归还物品缺乏衔接。",
+      "finetune_note": "保留父子和棒球，但棒球像太阳一样“开始落下”，语义混用。"
+    },
+    {
+      "id": "story-cff966d107ac3773170e",
+      "pretrain_note": "daughter/she/boy/girl交替，人物身份明显混乱。",
+      "finetune_note": "母子去公园、玩耍、回家，大体可跟随；后段父亲加入和时间转换仍生硬。"
+    },
+    {
+      "id": "story-1209f209b6ccac030508",
+      "pretrain_note": "保留小熊但从探索远近转为捉迷藏、女孩和鸟，情节跳跃。",
+      "finetune_note": "从小熊远行转为饥饿松鼠和陌生男子，代词指向不清。"
+    },
+    {
+      "id": "story-9fd3bc81e8f62fc55610",
+      "pretrain_note": "Jim、鸟与回家事件连接不自然，狗Rex基本消失。",
+      "finetune_note": "声音自称Rex、狗、蝴蝶对话之间身份和事件混乱。"
+    },
+    {
+      "id": "story-efe12a724f62686cd6cb",
+      "pretrain_note": "Tom和朋友延续，但箱子、丛林和造房子衔接粗糙。",
+      "finetune_note": "Tom和朋友爬树的事件较集中，但“树太重所以不能爬”等解释不合理。"
+    },
+    {
+      "id": "story-4f69b00770fb775a6563",
+      "pretrain_note": "Amy、市场、重量和水果关系不合理，出现无意义搭配。",
+      "finetune_note": "想抓又不想抓蝴蝶、玩具与挖掘的转换矛盾，仍非连贯完整故事。"
+    }
+  ]
+}

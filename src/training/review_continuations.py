@@ -18,9 +18,11 @@ def main():
     parser.add_argument('--tokens', type=int, default=384)
     parser.add_argument('--temperature', type=float, default=.7)
     parser.add_argument('--top-k', type=int, default=20)
+    parser.add_argument('--prompts',default=str(PROJECT_ROOT/'data/prepared/stories/development_prompts.json'))
+    parser.add_argument('--split',choices=('development','test'),default='development')
     args = parser.parse_args()
     torch.set_num_threads(2)
-    prompts = PROJECT_ROOT/'data/prepared/stories/development_prompts.json'
+    prompts = __import__('pathlib').Path(args.prompts)
     model, tokenizer, state = load_checkpoint(args.checkpoint,args.device)
     rows = json.loads(prompts.read_text(encoding='utf-8'))
     results = []
@@ -34,12 +36,12 @@ def main():
     output = __import__('pathlib').Path(args.output)
     record = dict(checkpoint=str(args.checkpoint),sha256=file_hash(args.checkpoint),model=dict(model.config),
         stage=state['stage'],step=state['training_step'],prompts_sha256=file_hash(prompts),
-        split='development',final_test_used=False,settings=dict(seed=42,temperature=args.temperature,
+        split=args.split,final_test_used=args.split=='test',device=args.device,settings=dict(seed=42,temperature=args.temperature,
         top_k=args.top_k,max_new_tokens=args.tokens,use_kv_cache=True),
         wall_seconds=time.perf_counter()-start,samples=results,
         note='raw outputs; manual review required; no seed/prompt selection')
     write_json(output,record)
-    lines=['# 固定开发提示续写原文','','这是开发阶段审阅，不是C的独立最终评分；全部提示按原顺序保留。JSON保留逐字符输出，Markdown仅清除行末空格便于排版。','']
+    lines=['# 固定提示续写原文','',f'集合：{args.split}。这是模型原始输出记录，评分需另行填写；全部提示按原顺序保留。JSON保留逐字符输出，Markdown仅清除行末空格便于排版。','']
     for i,row in enumerate(results,1):
         formatted='\n'.join(line.rstrip() for line in row['continuation'].split('\n'))
         lines += [f'## {i}. {row["id"]}','','提示：'+row['prompt'],'','```text',formatted,'```','']

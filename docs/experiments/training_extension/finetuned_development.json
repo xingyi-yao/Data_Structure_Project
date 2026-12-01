@@ -1,0 +1,79 @@
+{
+  "checkpoint": "checkpoints/stack_queue_joint_10000/finetune_best.pt",
+  "sha256": "962f6b85b59829c7c3e2ed53171d043d41c054bb43aa0e965d8656692b719db8",
+  "model": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "stage": "finetune",
+  "step": 10000,
+  "prompts_sha256": "002f40ecdcd0b4c0cd71814794beaea8af548efda4cb0e10e05d8490af4279cf",
+  "split": "development",
+  "final_test_used": false,
+  "device": "cuda",
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 192,
+    "use_kv_cache": true
+  },
+  "wall_seconds": 78.54149949993007,
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " She loved to play in the sunshine. One day, she felt a bit sad. She wanted to go outside, but she was curious and asked her mom if she could go inside. Her mom said yes and she was very excited.\nAt the kitchen, Emma was so excited. She grabbed her big bag and ran outside to play. When she got there, she saw a big tree. She climbed up the tree and started to climb it. She was so happy and tired. She climbed up the tree and "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys. One day, she felt very tired and wanted to make her bedroom. She started to cry and her mom heard her cry. \"Lily, what do you mean?\" asked her mom. \"I'm sorry, Lily. I'm sorry for you,\" her mom said. \"I forgive you. I love you so much.\" Lily thought about it for a moment and then said, \"Okay, mom. Just remember to be careful next time.\" Her mom gave her a hug and said, "
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw a big pile of grass. They wanted to pick them up, but they were too little. They ran after the leaves and made a loud noise.\n\"Hello, Lily!\" Ben said. \"What is your name?\"\n\"I don't know, Ben,\" Lily said. \"I don't know you like it. It's a bird in the garden. Do you want to play with me?\"\n\"Yes, please!\" Ben said.\nThey ran to the tree and picked it up. The bird looked at Ben and smiled."
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Mike loved to play with his toys all day long. One day he found a new toy gun in his room. It was shiny and had many buttons on it.\nMike was excited to see what was inside. He opened it and saw a big smile on his face. He knew that the gun was just his special gun. He ran over to the shore and put it in his pocket. Mike was so happy and thanked the shore for his help.\nThe next day, Mike was playing"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had a big house with many toys. One day he went to a big park with his mom. He saw a man walking by. The man said, \"Hello, I am a good dog. What are you doing?\" The man smiled and said, \"I'm going to help you. My house is ready.\" The man went to the park with his mom. He saw a lady with a big smile on his face. He wanted to help her. He walked down the street and got a new toy "
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was red and green. The box was very special to everyone. Every day it would make sure the box was in the box.\nOne day, a little girl came to the kitchen. She saw the box and was very angry. She asked the girl what was wrong and she said it was alright. The little girl was very sad.\nThe box was very sad. She wanted to show the box to her mom. Her mom told her that it was not safe to break something wrong. The little girl"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would run around the house and have fun with the toys.\nOne day, Tom was playing with his toy car. It was a little girl named Lily. She loved to play with her toy car when she played with it. Tom saw her and said, \"You can play with your toy car. It is fun!\"\nLily said, \"Okay, Tom. I will play with your car with you.\"\nTom and Lily played with the toy car together. They had a lot of fun. They played and had lots"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike was a very nice dog. He liked to play with his owner every day. One day, Spike saw his dog named Max. Max was very hungry, but his owner said it was time to go to the park. Max was sad and didn't want to leave. But his owner was happy to see him. They all sat down and ate the yummy food. The end. Max felt happy and full. He played with the dog all day long. The end. From that day on, Max"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys. One day, she felt sick and didn't want to play with her toys. She started to cry and wanted to help, but her mommy told her that she needed to be more careful.\nLily felt better and said, \"I love playing with my toys without asking. But you have to be careful and keep your toys.\" Her mommy hugged her and said, \"I love you, Lily. You are a good boy.\" Lily felt much better after playing until she was "
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was very sad because he had no friends to play with. Everyone was so sad and lonely. Then, a kind lady came to her and asked him why the mule was sad. The lady told him that he would be happy to have a friend to play with. She said he could join in and play his games with her. The mule felt happy and grateful. The lady and the mule played together for a while playing together. They had a great time together. The mule was no "
+    }
+  ],
+  "note": "raw outputs; manual review required; no seed/prompt selection"
+}

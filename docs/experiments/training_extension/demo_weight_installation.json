@@ -1,0 +1,19 @@
+{
+  "operations": [
+    {
+      "stage": "pretrain",
+      "source": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\data\\models\\member-B\\pretrain_model.pt",
+      "destination": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\pretrain_best.pt",
+      "sha256": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+      "backup": null
+    },
+    {
+      "stage": "finetune",
+      "source": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\data\\models\\member-B\\finetune_model.pt",
+      "destination": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\finetune_best.pt",
+      "sha256": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125",
+      "backup": null
+    }
+  ],
+  "ui_source_unchanged": true
+}

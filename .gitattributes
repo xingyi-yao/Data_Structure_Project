@@ -3,6 +3,7 @@
 # B 的字节级归档和已计算校验值的数据不做平台换行转换。
 archive/** -text
 data/prepared/** -text
+data/prepared/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/sources/tinystories/stories.metadata.json -text
 *.gz binary
 *.pt binary

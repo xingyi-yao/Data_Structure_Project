@@ -284,13 +284,13 @@ def render_report(report, directory):
     axes[0].set(ylabel='Retained token tensor storage (MiB)', yscale='log', title='Storage across window widths')
     axes[1].set(ylabel='Representation construction (milliseconds)', title='Build cost after common tokenization')
     for ax in axes:
-        ax.set_xlabel('Window width (characters)')
+        ax.set_xlabel('Window width (tokens)')
         ax.grid(alpha=.25); ax.legend(fontsize=8)
     fig.suptitle(f'Window width experiment | {focus["documents"]} fixed training documents, CPU, 1 thread')
     fig.tight_layout()
     fig.savefig(directory/'window_width_and_build.png', dpi=180)
     plt.close(fig)
-    lines = ['# 训练窗口存储选型实验', '', '只使用训练集；正式划分、词表和A/C代码未修改。没有启动正式长训练。', '',
+    lines = ['# 训练窗口存储选型实验', '', '本实验只使用训练集；不修改正式划分、词表或A/C代码。本命令只比较窗口表示，不执行模型训练。窗口宽度的单位为当前词表的token。', '',
         '## 协议与正确性', '',
         f'种子{report["protocol"]["seed"]}，固定选择最多{max(report["protocol"]["documents"])}篇训练故事，按文档规模{report["protocol"]["documents"]}取嵌套子集，窗口{report["protocol"]["widths"]}，batch{report["protocol"]["batch_size"]}。CPU单线程，{report["protocol"]["build_repeats"]}次构建、{report["protocol"]["warmup_batches"]}个预热batch、{report["protocol"]["rounds"]}轮计时，每轮{report["protocol"]["batches_per_round"]}个batch。原始每轮数据、环境、样本ID及输入哈希见 results.json。', '',
         f'两种方案均按完整文档取样，短文档输入用空格填充、标签用-100屏蔽。物化方案以unfold取视图后copy_到两块独立连续x/y张量，不保留窗口视图。每个场景比较所有文档首尾窗口、{report["protocol"]["rounds"]*report["protocol"]["batches_per_round"]*report["protocol"]["batch_size"]}对随机文档/起点，以及5个生产DocumentDataset batch。每轮使用不同的预生成随机计划，同轮两方案完全相同；顺序交替，预热不计时。数据正确性检查会触及存储，不能声称这些是冷缓存结果，也不能等同于全库随机访问性能。', '',

@@ -25,7 +25,10 @@ def export_model(source, target):
             raise AssertionError(f'导出权重不一致: {name}')
     manifest = dict(path=str(target),sha256=file_hash(target),bytes=target.stat().st_size,
         original_checkpoint_sha256=file_hash(source),model_config=artifact['config'],
-        stage=artifact['stage'],weights_exactly_equal=True,optimizer_included=False)
+        stage=artifact['stage'],training_step=artifact['training_step'],
+        validation_loss=artifact['validation_loss'],metadata=artifact.get('metadata',{}),
+        parent_checkpoint=artifact.get('parent_checkpoint'),
+        weights_exactly_equal=True,optimizer_included=False)
     write_json(target.with_suffix('.manifest.json'),manifest)
     return manifest
 

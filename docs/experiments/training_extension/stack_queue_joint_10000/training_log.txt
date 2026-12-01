@@ -1,0 +1,10 @@
+2026-12-01 18:25:03,209 step=1000 train=0.057443 val=0.056635 best=0.056635 retention_eligible=True
+2026-12-01 18:27:58,556 step=2000 train=0.023591 val=0.022469 best=0.022469 retention_eligible=True
+2026-12-01 18:30:53,749 step=3000 train=0.012823 val=0.023749 best=0.022469 retention_eligible=True
+2026-12-01 18:33:45,082 step=4000 train=0.004456 val=0.010275 best=0.010275 retention_eligible=True
+2026-12-01 18:37:38,434 step=5000 train=0.002691 val=0.005713 best=0.005713 retention_eligible=True
+2026-12-01 18:40:30,128 step=6000 train=0.001517 val=0.005720 best=0.005713 retention_eligible=True
+2026-12-01 18:43:21,492 step=7000 train=0.001403 val=0.006215 best=0.005713 retention_eligible=True
+2026-12-01 18:46:16,065 step=8000 train=0.000981 val=0.006676 best=0.005713 retention_eligible=True
+2026-12-01 18:49:10,456 step=9000 train=0.000665 val=0.004904 best=0.004904 retention_eligible=True
+2026-12-01 18:53:18,746 step=10000 train=0.000399 val=0.003664 best=0.003664 retention_eligible=True
