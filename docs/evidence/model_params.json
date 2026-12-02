@@ -1,0 +1,29 @@
+{
+  "config": {
+    "vocab_size": 30,
+    "context_length": 128,
+    "n_embd": 64,
+    "n_layer": 2,
+    "n_head": 4
+  },
+  "total_params": 112128,
+  "per_module": {
+    "token_embedding": 1920,
+    "position_embedding": 8192,
+    "blocks[0]": 49984,
+    "blocks[1]": 49984,
+    "final_norm": 128,
+    "lm_head": 1920
+  },
+  "per_block_detail": {
+    "ln1.weight": 64,
+    "ln1.bias": 64,
+    "attention.query": 4160,
+    "attention.key": 4160,
+    "attention.value": 4160,
+    "attention.proj": 4160,
+    "ln2.weight": 64,
+    "ln2.bias": 64,
+    "feedforward.net": 33088
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" role="img">
+  <title>greedy 一致性判据：token 一致为主，logits 误差为辅，不允许翻转</title>
+  <desc>用两个场景说明为什么浮点误差可接受、但 token 翻转不可接受</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="330" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">场景一（正常）：第一名和第二名差距大 → 允许</text>
+  <rect x="80" y="180" width="50" height="-0" fill="none"/>
+  <rect x="80" y="60" width="50" height="120" fill="#9FE1CB" stroke="#0F6E56" stroke-width="1"/>
+  <text x="105" y="50" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#085041">2.73</text>
+  <text x="105" y="200" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#085041">a（胜出）</text>
+  <rect x="160" y="150" width="50" height="30" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="185" y="140" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#085041">2.16</text>
+  <text x="185" y="200" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#085041">t</text>
+  <rect x="240" y="165" width="50" height="15" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="265" y="155" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#085041">1.02</text>
+  <text x="265" y="200" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#085041">k</text>
+  <path d="M240 56 L240 72" fill="none" stroke="#993C1D" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M290 56 L290 72" fill="none" stroke="#993C1D" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="265" y="44" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#993C1D">两种模式 logits 各差 1e-7（浮点舍入）</text>
+  <path d="M110 90 L155 130" fill="none" stroke="#5F5E5A" stroke-width="0.5" stroke-dasharray="3 2"/>
+  <text x="150" y="84" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#5F5E5A">差距 0.57 ≫ 误差</text>
+  <text x="80" y="228" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#085041">误差再怎么浮动，第一名仍是 a → greedy 选同一个 token，输出序列不变</text>
+  <text x="380" y="36" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#712B13">场景二（近并列）：差距小于误差 → 翻转，不允许</text>
+  <rect x="420" y="60" width="50" height="120" fill="#F5C4B3" stroke="#993C1D" stroke-width="1"/>
+  <text x="445" y="50" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#712B13">2.7312</text>
+  <text x="445" y="200" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#712B13">a</text>
+  <rect x="500" y="61" width="50" height="119" fill="#F5C4B3" stroke="#993C1D" stroke-width="1"/>
+  <text x="525" y="50" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#712B13">2.7311</text>
+  <text x="525" y="200" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#712B13">t</text>
+  <text x="472" y="228" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#712B13">差距 0.0001，比 1e-6 级误差还小 → 模式甲选 a、模式乙选 t</text>
+  <text x="472" y="248" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11" fill="#712B13">选错的 token 会成为下一步的输入 → 之后所有输出全部改变</text>
+  <text x="40" y="284" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2C2C2A">所以判据分两层：</text>
+  <text x="40" y="306" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">主判据 = 三种模式生成的 token 序列逐个相等（A.md 的原话要求）；辅判据 = logits 最大误差 ≤ 1e-6（证明不是巧合，数值确实对得上）</text>
+</svg>

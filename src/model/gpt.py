@@ -43,7 +43,7 @@ class GPT(nn.Module): #定义整个GPT模型
         # 特征向量 → 词表中每个 token 的预测分数
         self.lm_head = nn.Linear(n_embd, vocab_size, bias=False)
 
-    def forward(self, idx, targets=None, *, past_kv=None, use_cache=False):
+    def forward(self, idx, targets=None, *, past_kv=None, use_cache=False, cache=None):
         if idx.ndim != 2:
             raise ValueError("idx 的形状必须是 [B, T]")
 
@@ -55,8 +55,19 @@ class GPT(nn.Module): #定义整个GPT模型
             raise ValueError("past_kv 需要 use_cache=True")
         if use_cache and targets is not None:
             raise ValueError("缓存推理模式不接收训练 targets")
-        past_length = 0 if past_kv is None else validate_cache(
-            past_kv, batch_size=idx.size(0), expected_layers=len(self.blocks), device=idx.device)
+        if cache is not None and (past_kv is not None or use_cache):
+            raise ValueError("预分配缓存模式不能与 past_kv/use_cache 同时使用")
+        if cache is not None and targets is not None:
+            raise ValueError("预分配缓存模式不接收训练 targets")
+        if cache is not None:
+            # 预分配分支（A 新增）：begin_step 校验容量并给出本步写入起点，
+            # 位置编码与 mask 偏移由它驱动，语义与动态拼接一致。
+            past_length = cache.begin_step(T)
+        elif past_kv is not None:
+            past_length = validate_cache(
+                past_kv, batch_size=idx.size(0), expected_layers=len(self.blocks), device=idx.device)
+        else:
+            past_length = 0
         if past_length + T > self.context_length:
             raise ValueError("缓存与输入总长度超过 context_length")
         positions = torch.arange(past_length, past_length + T, device=idx.device)
@@ -66,7 +77,8 @@ class GPT(nn.Module): #定义整个GPT模型
 
         present = []
         for i, block in enumerate(self.blocks):
-            result = block(x, past_kv=None if past_kv is None else past_kv[i], use_cache=use_cache)
+            result = block(x, past_kv=None if past_kv is None else past_kv[i],
+                           use_cache=use_cache, cache=cache, layer_id=i)
             if use_cache:
                 x, layer_cache = result
                 present.append(layer_cache)
@@ -74,6 +86,11 @@ class GPT(nn.Module): #定义整个GPT模型
                 x = result
 
         logits = self.lm_head(self.final_norm(x)) #对下一个token预测分数
+
+        if cache is not None:
+            # 所有层都写完本步 K/V 后，一次性推进缓存长度。
+            cache.commit()
+            return logits, cache
 
         loss = None
         if targets is not None:

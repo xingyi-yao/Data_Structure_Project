@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img">
+  <title>ID 如何变成 64 维向量（查表取行）</title>
+  <desc>token ID 12 查 token_embedding 权重表取第 12 行，得到一个 64 维向量</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" fill="#FFFFFF"/>
+  <text x="40" y="40" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">token ID 12（字符 h）</text>
+  <text x="40" y="60" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">一个整数，本身没有含义</text>
+  <g>
+    <rect x="40" y="72" width="150" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="115" y="94" text-anchor="middle" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="500" fill="#0C447C">ID = 12</text>
+  </g>
+  <text x="300" y="40" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">token_embedding 权重表</text>
+  <text x="300" y="60" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">形状 [30 行 × 64 列]</text>
+  <rect x="300" y="72" width="150" height="232" rx="6" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.5"/>
+  <path d="M300 104h150 M300 136h150 M300 168h150 M300 232h150 M300 264h150" stroke="#D3D1C7" stroke-width="0.5"/>
+  <path d="M312.5 72v232 M325 72v232 M337.5 72v232 M350 72v232 M362.5 72v232 M375 72v232 M387.5 72v232 M400 72v232 M412.5 72v232 M425 72v232 M437.5 72v232" stroke="#D3D1C7" stroke-width="0.5"/>
+  <text x="285" y="92" text-anchor="end" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">⋮</text>
+  <text x="285" y="122" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5F5E5A">10</text>
+  <text x="285" y="152" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5F5E5A">11</text>
+  <text x="285" y="184" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="500" fill="#854F0B">12</text>
+  <text x="285" y="216" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5F5E5A">13</text>
+  <text x="285" y="248" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5F5E5A">14</text>
+  <text x="285" y="284" text-anchor="end" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">⋮</text>
+  <rect x="300" y="168" width="150" height="32" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+  <path d="M312.5 168v32 M325 168v32 M337.5 168v32 M350 168v32 M362.5 168v32 M375 168v32 M387.5 168v32 M400 168v32 M412.5 168v32 M425 168v32 M437.5 168v32" stroke="#EF9F27" stroke-width="0.5"/>
+  <path d="M190 94 L296 184" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="200" y="128" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">查表：直接取第 12 行</text>
+  <path d="M450 184 L476 184" fill="none" stroke="#0F6E56" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="480" y="148" width="160" height="76" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+    <text x="560" y="170" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#085041">一个 64 维向量</text>
+    <text x="560" y="190" text-anchor="middle" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#085041">0.031  −0.117  0.085  …</text>
+    <text x="560" y="208" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#085041">就是表里的第 12 行</text>
+  </g>
+  <text x="375" y="322" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">每行 64 个数字，一共 30 行（行号 = token ID）</text>
+  <text x="40" y="352" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#2C2C2A">三个关键点：</text>
+  <text x="40" y="374" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">1. 64 来自配置 n_embd —— 规定“一个 token 用多少个数字表示”，和词表大小 30 无关</text>
+  <text x="40" y="394" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">2. 转化没有任何计算：ID 是几，就取表中第几行（数学上等价于 one-hot 向量乘权重矩阵）</text>
+  <text x="40" y="414" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#5F5E5A">3. 表里的数字初始是随机小数，训练时由梯度不断调整 —— “字义”是学出来的，不是人填的</text>
+</svg>

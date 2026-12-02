@@ -1,0 +1,53 @@
+{
+  "environment": {
+    "python": "3.11.16",
+    "torch": "2.14.0+cpu",
+    "device": "cpu",
+    "dtype": "float32",
+    "seed": 42
+  },
+  "input": {
+    "shape": [
+      2,
+      16,
+      64
+    ],
+    "n_head": 4,
+    "head_dim": 16,
+    "dropout": 0.0
+  },
+  "shapes": {
+    "x": [
+      2,
+      16,
+      64
+    ],
+    "q_k_v_after_split": [
+      2,
+      4,
+      16,
+      16
+    ],
+    "attention_scores": [
+      2,
+      4,
+      16,
+      16
+    ],
+    "output_after_merge": [
+      2,
+      16,
+      64
+    ]
+  },
+  "test_1_sdpa": {
+    "metric": "max_abs_error(manual, sdpa)",
+    "value": 1.1920928955078125e-07,
+    "pass": true
+  },
+  "test_2_causality": {
+    "metric": "max_abs_change(y[:, :8]) after altering x[:, 8:]",
+    "value": 0.0,
+    "pass": true
+  }
+}
