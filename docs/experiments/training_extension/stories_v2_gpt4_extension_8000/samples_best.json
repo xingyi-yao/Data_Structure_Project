@@ -1,0 +1,62 @@
+{
+  "step": 8000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " Every morning they would go to the market and see the biggest animal. The animals were very excited to see the biggest animal and they decided to follow it.\nThe animal said: \"I can go to the market. Come here, and you will stay here until you will go home.\"\nThe animal said: \"Okay, of course. We'll go!\"\nThey ran around the market and soon they saw a big rock."
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had many friends in the cage. One day, a little bird came to the cage and said, \"Hello, fancy bird! Where are you going?\"\nThe bird said, \"I am going to play with you, but I have a new friend.\" The bird wanted to play with the bird, but he did not know how to play. The bird thought of a plan.\nThe bird said, \"Let's build a big"
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He loved his blocks and his cars. He had a big box of blocks that he used to draw all by himself. He was very happy.\nOne day, his mom said, \"Let's put our blocks into the kitchen and see who can add the blocks one on the top.\" The little boy was excited and said, \"Yes! I want to play!\"\nSo, they both put the blocks on the floor and added "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He wanted to make sure his mother was right. So he asked his mother to perform a shower. She said \"Let's make something special for us!\" She gave him a big pot and a big pot.\nThe pot was ready to work. Bonnie wanted to help his mother cook something. He put the pot in the pot and tried to cook something yummy. But when he put the pot away, he found"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Blossom would come to the garden and admire the flowers the sky. \nOne day Blossom was walking through the garden and saw a big, darkness on the ground. It was a very loud noise, but it was so curious. Blossom started to cry. Suddenly, a voice said, \"Do not touch the darkness, I will make you feel better.\" It was a magical fairy who had found"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw his mother. She asked him what he was doing and why he was singing too. \nJohn smiled and asked her mum what he was singing. Her mum said it was time to go home. John was sad but he knew the birds would come back and play somewhere else. \n\"Can I join you?\" asked her mum.\nJohn thought for a moment, then had an idea. He said he could "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " Every day he would go to the market with his toy soldiers, one day he would take the soldiers to the market to buy a new, shiny soldiers.\nOne sunny day, Timmy met a friendly dog named Spot. Spot asked Timmy if he could help him get the soldiers. Timmy said yes and took the soldiers to the store with Spot. They set the soldiers back "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a small house with a nice family. The family loved to take care of their food and food every day.\nOne day, the smelly king wanted to go to a party. He wanted to permit his fear to eat his food. He wanted to go there for his family. So, he went to get a big bag and put the food in the bag. He went to the party and found"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was always running around the forest. One day, they saw a big tree and decided to climb it. The monkey and the rabbit were very excited and wanted to see what was happening.\nThey started to climb the tree. At first, they heard a loud noise. They tried to think it was so scary that they didn't know what to do. Then, they heard a voice and the rabbit said, \"That"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy. He wanted to climb the tree and see what was inside.\nSam heard a voice say, \"Help! My nest!\" The voice said, \"I am stuck in the tree. I am stuck in the tree. What can I do?\" Sam said, \"I can help you get out.\"\nSam looked around and saw a tall tree. He climbed up the tree "
+    }
+  ]
+}

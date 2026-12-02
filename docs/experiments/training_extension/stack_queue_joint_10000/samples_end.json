@@ -1,0 +1,62 @@
+{
+  "step": 10000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her mommy and daddy. They would sit there and play games, but then they went to the market one with a big smile. They were so excited to see what would happen.\nAt the market, Emma saw lots of people walking by. There was no animals and other in the market. She thought she looked funny, but nothing seemed like the animals had to help"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, she felt a little bit tired and wanted to lay in her garden. But she was too tired to rest, so she decided to take a nap. When she was sleeping, she felt so cold and cold. \nBut then she heard her mom calling her name. \"Lily, where did you come inside? Be careful not to nap outside anymore.\" \nLily quickly woke up and"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many trees and flowers. They were green and green. They wanted to have fun.\n\"Can we do it?\" Lily asked.\n\"OK, but be careful,\" Ben said.\nThey pulled and tugged until they reached the garden. They saw a big, yellow stone. It had many colors and shapes. \"We can see it!\" Ben said.\n\"Yes, but be careful. It is not for you.\" Lily said.\nThey picked"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " He loved his gun and was so much fun he could barely contain all around the house. But one day, Mike noticed something very strange. The shore was a big red gun. Mike was so amazed! He quickly ran over to the shore and started to bare. He put it in a bag of popcorn and put it in the bag. The gun was so clean and shiny and smelled very "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had many things to look for. He was a very curious and he wanted to find out. He searched for a way to find a place. He looked, and he could not find anyone.\nHe looked everywhere, but could not find any. Then, he heard a voice calling out to him. \"Hello there,\" it said. \"I found me and I found a small mouse. I can help you find a home.\""
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was red and green. The box was very special to everyone. Every day it went to look at it, but it wasn't special.\nOne day a little boy wanted to play with the box. He asked his mom if he could, but the box said no. He had to keep playing. So he went up and started to pick up the box.\nThe box was difficult and the boy was very sad"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would throw them in his car and make loud noises that looked like a monster. The monster was loud and made his legs and sharp. The boy was angry and his car got stuck.\nOne day, the boy wanted to play with his truck. He took a big ball and threw it at the car. But the boy was faster. The boy felt very angry and ran away from the truck. Tom was very "
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike was a very nice dog. He liked to run and run and play all day. One day, Spike met a little girl named Lily. Lily wanted to play with her toys, so Spike said yes, but Lily didn't want to share her toys with her.\nLily told Spike that it's not nice to share and be kind to others. Spike felt sad and missed her. Lily felt"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, she felt sick and didn't want to play with her toys. She just wanted to stay in the sun, but her mommy told her to close her. Lily was very scared and didn't know what to do. She decided to go to the hospital store and went to the hospital. Her mommy said they needed to prepare some food for Lily to help"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was very sad because he had no friends to play with. Everyone was so sad and lonely. Then, a little girl came along. She said, \"Why are you sad, mule?\". The mule said, \"Don't worry, I'll help you.\" The little girl was happy to help the mule. She took the mule and gave it a big hug. The mule felt happy and grateful for the little girl"
+    }
+  ]
+}

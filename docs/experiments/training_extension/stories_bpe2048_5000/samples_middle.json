@@ -1,0 +1,62 @@
+{
+  "step": 2500,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every morning she would go to the market with a big smile and a big smile on her. Everywhere Emma was, Emma asked her mum if she could do it on her.\nJill was so excited she could go to the market. She wanted to go and explore the palace to go explore her. Suddenly she saw a bright pay and the pine with a yellow stripes. Daisy was so excited that "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, Lily's mom showed her a big shadal to do it. It was so heavy that she ate it, and even though.\nLily didn't know where she was, but she couldn't do the sof, so she decided to go to the garden. But her mom said it was okay. She told her they could return it again soon. Lily was very upset"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many trees and flowers. They were friends and having fun. But sometimes they were there is a big castle. It has big wings and many people on the station. They wanted to play with it.\n\"Look, Lily, Tom, can we see a big storm with the sword?\" Lily asked.\n\"OK, you can get some water,\" Ben said. He looked at the sky and saw a big hole in the "
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " He would always ask the store to use his favorite things to do. \nOne day, Mike had a big red ball that made of wood to set. Dike the ball on the floor. He used his banana to lift it. \nHe mixed the ball in a big bowl, red ball and a lot of leaves. He was so excited to show it to his friends. The boy put it back onto the ball "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He would always ask the man to stay. One day the man was a big man who had a big red ball. The boy was very excited. He ran around the carpet. He saw the box and wanted to have it. He grabbed the ball and took it home.\nThe boy was very happy and thanked the man. He took the toys and ate the box. From that day on, the boy always made sure"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " Every morning the girl would go to the park and pick all of the toys. One day she was playing in the park, it was a small boy named Lily. She wanted to do something. She asked her mom if she could help her. Lily said yes, but she was too big and didn't have any money.\nLily said yes, so she started to cry. She kept practicing until her mom came back "
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would watch the toy car around. He would run to the car and the carpet and play with his car.\nOne day, Tom heard a loud noise coming from the park. He saw a big slide with many cars. He had fallen on the slide. He saw a man walking down the slide. He was running towards the boy. He was scared and angry. He picked up his car. He said, \"Hey"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Bor loved to play with his toys all day. One day, Spike was playing with his toys all day long. He asked his friend, if she could play a game. \nMr. Sike was very hungry. \"What are you doing?\", Mr. \n\"I want to play with me,\" said Mr. \"We can be friends. But next time we play together.\" \nElike was happy. He played together every day and he "
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, Lily's mommy showed her a big shad. It was a bright light and had a shiny shadal of spirit. Lily was so happy.\nLater that day, Lily's mommy gave her a big smile and said, \"Look at this sight!\" Lily felt sad that she lost her. She started to cry and said, \"Don't worry, Lily. You can help"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " Every morning the girl would go to the park and pick all of the animals. One day she was walking in the park, it was a small boy named Lily. She wanted to do something. She asked her mom if she could help her. Lily said yes, but she was too big and didn't know what it was. So she started to cry.\nThe boy looked up and said, \"Don't worry, he "
+    }
+  ]
+}

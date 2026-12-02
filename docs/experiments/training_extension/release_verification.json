@@ -1,0 +1,23 @@
+{
+  "frozen_hashes_unchanged": true,
+  "checked_sha256": {
+    "data/models/member-B/pretrain_model.pt": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+    "data/models/member-B/finetune_model.pt": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125",
+    "data/prepared/tokenizer_bpe2048.json": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+    "data/prepared/stories/acceptance_prompts_unseen.json": "b2e942f7345d1aada31a5aa036d9b276da4cc320729b94cb6973703b8cede8b6",
+    "data/prepared/stack_queue/test.jsonl": "8448cbcea2a4e83251082b5e0a9fcdd7d55579235a6a2cb4497cc3e2f750cef1",
+    "data/prepared/stories/train_expanded_100k.jsonl.gz": "765b5ed5f46046f37c6d7191095e478447063f9bf94e5dd130a6d913801b899d",
+    "data/prepared/stories/val.jsonl": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07",
+    "data/prepared/stories/test.jsonl": "278802c98bc4e99c71e9f85ccc3aaeeff273a882ca727cae7cd51a660dc06b2d",
+    "data/prepared/stack_queue/train.jsonl": "e9b197979f600f52776699b64bd84fcdb8b702956de6e8e82ef9dc1093afb5ad",
+    "data/prepared/stack_queue/val.jsonl": "3bbb210da1cf4375ec6466a15ad3e0d3938428f074881b19c1466a25580f00a3"
+  },
+  "same_finetuned_model_used_for_both_capabilities": true,
+  "final_task_score": "49/50",
+  "story_quality": "basic sentence formation; coherent story goal not fully met",
+  "full_capacity_projection_independently_matches_length_histogram": true,
+  "window_cases": 12,
+  "protected_source_diff_against_main": [],
+  "new_document_links_valid": true,
+  "scope": "Local audit before commit; remote branches verified separately after publication"
+}

@@ -1,0 +1,62 @@
+{
+  "step": 1000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " Every day they would go to the market to buy some yummy treats. The animals were very excited to buy some treats.\nAt the market, the animals gathered some candy. They were so excited to have a picnic.\nThe animals were so excited to buy a big treat. They took out a big bowl and went to the market. They bought some candy and ate candy. They ate the cookie and ate it"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " Every day the bird would go to the cage and the bird would bring her home with her little bird. One day, the bird was playing in the cage when she saw a big tree. She wanted to climb it, but it was too high for her nest. She looked around for a long time, but she couldn't reach the top.\nSuddenly, a big storm came and the bird flew away. The bird was "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He would throw them around and throw them. One day the little boy was playing with his toys. He saw another one and asked his friend what it was. His friend said \"It's a game that I'm going to have a ball now!\" \nThe little boy was really happy. He took the ball and started his playful game with it. He kicked the ball around the room and kicked it around the corner"
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He hopped around the house and started to hop around the garden. Suddenly, he heard a loud noise. It was a big, scary noise. Bonnie quickly ran away!\nThe bunny hopped down to hide and seek. He hopped over to the edge of the hole and looked around. Finally, he found a big piece of jam. It was a big red pen. Bonnie was so excited! He hopped over to"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Bloss liked to eat the flowers and pick them up into her garden. The flowers were soft, and bright and it was very tasty.\nOne day, Bloss decided to take a bite of the flower. But when it was too cold, Bloom had forgotten to go to the garden and refused to get it all. Bloom looked around and saw that the sun was still getting cold.\nIt "
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a group of birds flying around him. He wanted to catch them and play with them.\nJohn and his friends decided to race around, and even catch a fish. They were so happy! John was having so much fun that he jumped on the ground, feeling the wind blowing hard that his friends were so excited to see him having so much fun.\nJohn and his friends ran off to "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw it around and throw the automobile from his toy soldiers. One day, Timmy's mom took him to a store. Timmy was so excited to buy it. He ran to his room and started to pick up the tomobile. \nBut then, his friend Sarah came over to play. Timmy was sad and didn't want to share with Sarah. Sarah said it was okay to share with "
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a big castle with lots of other kingdoms. Every day, the kings would play together in the garden.\nOne day, the king was very hungry. The king wanted to eat the food so he decided to try some yummy food. He took a big bite and it was delicious!\nThe king was very happy and ate the food. He ate it all up and forth until he did a very "
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was always very busy because the monkey was the fastest monkey. The monkey was a very brave monkey who liked to help others and always be kind to others.\nOne day, the monkey wanted to help the monkey. He had a plan to help and they worked together to make the monkey happy. But the monkey knew it was okay and knew that the monkey was right. He asked the rabbit how to help"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw many trees and flowers. Sam was very happy to see the trees and the birds. He wanted to climb on the tree and see what could do.\nAs he climbed the tree, Sam met a small bird named Luke. He had a big smile on his face. Luke asked Luke what they were doing. Sam said, \"I don't know, Luke. Let's go to the store and "
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "purpose": "independent pretraining pilot, not final experiment",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "deterministic_algorithms": true,
+  "steps": 1000,
+  "initialization": "small_normal",
+  "model": {
+    "vocab_size": 96,
+    "context_length": 1024,
+    "n_embd": 128,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "parameters": 948992,
+  "batch_size": 16,
+  "wall_seconds_including_data_evaluation_samples_and_plotting": 508.443746099947,
+  "peak_memory_allocated_bytes": 3448355840,
+  "best_step": 1000,
+  "best_val_loss": 2.208105657734004,
+  "first_evaluation": {
+    "step": 100,
+    "learning_rate": 0.0003,
+    "eligible": true,
+    "train": 2.6272868802050233,
+    "val": 2.6234548360893206
+  },
+  "last_evaluation": {
+    "step": 1000,
+    "learning_rate": 3e-05,
+    "eligible": true,
+    "train": 2.205446811412608,
+    "val": 2.208105657734004
+  },
+  "checkpoint_path": "C:\\Users\\coco_\\Documents\\Codex\\2026-11-30\\https-github-com-xingyi-yao-data\\work\\repo\\checkpoints\\pilot_stories_1024_small_init_rng42_1000\\pretrain_best.pt",
+  "checkpoint_sha256": "ec77a535ffad02529c0ef4f4d45bf79b9d530a8c5eb886d26573080a8e30e520",
+  "training_data_sha256": "d368584906afa60c8cc28f23ab7f8ebfd159a05c7fb3387ea622c4bb06634b56",
+  "validation_data_sha256": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07",
+  "tokenizer_sha256": "efe2f40528e12f31b4fde98cd93b8c98140f053d19e4e5b423c8e98ee77811d1",
+  "development_prompts_sha256": "002f40ecdcd0b4c0cd71814794beaea8af548efda4cb0e10e05d8490af4279cf",
+  "checkpoint_uploaded_to_git": false,
+  "final_test_used": false,
+  "note": "total timing is not step throughput; no claim of coherent stories until actual samples reviewed"
+}

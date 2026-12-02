@@ -1,0 +1,5 @@
+Command: ../venv-cuda/Scripts/python.exe -m pytest tests/test_b_story_generation.py -q
+Observed output:
+.... [100%]
+4 passed in 17.54s
+No skipped tests. No A/C code changed.

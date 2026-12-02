@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "data\\models\\member-B\\pretrain_model.pt",
+    "sha256": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+    "training_step": 10000,
+    "mode": "depth_expansion_identity_residual_initialization; untrained extra layers"
+  },
+  "target": "checkpoints\\story_v2_depth8_initialization\\pretrain_identity.pt",
+  "target_sha256": "8829043e7c0721a8856cc4eab94c80726847d7d5df092713dd016d7755ca6157",
+  "source_config": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "target_config": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 8,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "source_parameters": 4339200,
+  "target_parameters": 7498240,
+  "cpu_equivalence": [
+    {
+      "tokens": 1,
+      "logits_exactly_identical": true
+    },
+    {
+      "tokens": 16,
+      "logits_exactly_identical": true
+    },
+    {
+      "tokens": 128,
+      "logits_exactly_identical": true
+    },
+    {
+      "tokens": 512,
+      "logits_exactly_identical": true
+    }
+  ],
+  "method": "Copy embeddings, head, normalization and each old block; insert pre-norm residual blocks with zero attention/FFN output projection weights and biases. Extra blocks initially add zero.",
+  "scope": "B initialization utility only, A/C source unchanged",
+  "reference": "https://arxiv.org/abs/1511.05641",
+  "reference_scope": "Function-preserving network expansion is a general idea; this residual implementation is verified here, not a claim of exact reproduction of that paper."
+}

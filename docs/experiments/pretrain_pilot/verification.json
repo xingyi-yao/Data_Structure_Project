@@ -1,0 +1,15 @@
+{
+  "completed_runs": 2,
+  "steps_per_run": 1000,
+  "checkpoint_hashes_match": true,
+  "training_validation_tokenizer_unchanged": true,
+  "sampling_streams_equal": true,
+  "suspect_ending_count": 119,
+  "tests_passed": 68,
+  "subtests_passed": 38,
+  "tests_skipped": 0,
+  "formal_training_started": false,
+  "finetuning_started": false,
+  "story_generation_ready": false,
+  "aborted_run_excluded": true
+}

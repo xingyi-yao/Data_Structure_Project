@@ -1,0 +1,62 @@
+{
+  "step": 10000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every morning she would go to the market with her mum. One day, the market was full of yummy treats! Emma asked her mum what she was doing, but her mum said it was time to come to the market. \nAt first Emma was so excited. She was so excited! She ran out of the market and took a closer look. She saw a big, juicy apple tree. Emma was so happy"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, she felt very bored and started to cry. Her mom came in and asked her what happened. Lily told her about the rain and then she wanted to help her mom.\nHer mom said, \"Maybe we can fix the rain, Lily and her mom will be ready to get a special surprise.\" They looked around and found a huge pot of spicy soup. Lily smiled "
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many trees and flowers. They were green and green. They liked to look at the flowers and the flowers.\n\"Look, Lily, a flower!\" Ben said, pointing to the flower. \"It has a flower!\"\n\"What is it?\" Lily asked.\n\"It is a flower in the flower.\" Ben thought it looked like a flower. \"It is a flower. The flower has yellow feathers and a red feather. It has"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Mike loved to play with his toys all day long. One day he found a new toy gun in his yard. It was so shiny that he wanted to play with his new gun. Mike wanted to play with it.\nMike decided to throw the gun around the yard and play with it. He rolled it up and down, but it was too high for him! Mike was sad and started to cry.\nM"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had many things to look so much. One day he went to a park and he saw a big, shiny tree. He wanted to pick it up, but it was too heavy. He asked his friends if they could get it. \nThe man said yes and they started looking around. He found a big tree and tried it on the tree. He looked at it with his paw and he couldn't see what it"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was a beautiful house with many toys. One day it went to a big garden with many flowers. It was very pretty. The box had many colours and toys.\nThe box was very busy. It was very messy. It had lots of toys and clothes. It was very sad to go to bed. It wanted to make the vase look nice.\nOne day, a little girl named Lily came to see what was"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would throw them in his car and make loud noises that looked like a lion. The lion was soft and cozy, and it made Tom feel nice and warm.\nOne day, Tom went to the park with his mom. He saw a big truck driving down a tree. He wanted to buy it for himself. His mom said, \"No, Tom. It is going to get for your car. It belongs to you"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike was a very nice dog. He liked to run and run and jump around every day. One day, Spike found a special place in the park. He wanted to play with it, but he was very careful.\nSpike found a big tree in the tree. He found a big tree with a hole in it. He climbed on the tree and climbed up the tree. He looked for someone to come "
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys and eat yummy food all day long. One day, she went to the park to play and saw a boy playing with a ball. The boy was very happy and said hello. Lily said hello and the boy asked if he could have a ball. The boy was happy and said yes.\nThey played together with the ball for a while. The boy said he wanted to play with "
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was very lonely and lonely. He had been looking for fun and he could find someone to play with. Suddenly, he heard a voice behind him. The voice said, \"Why are you so sad?\" The voice was an old man who had a very nice face. He said, \"I am looking for an old man. Do you like to repair the mule?\" The old man smiled and said, \"Yes, I"
+    }
+  ]
+}

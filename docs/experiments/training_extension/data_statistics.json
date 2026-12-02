@@ -1,0 +1,76 @@
+{
+  "vocabulary_type": "bpe",
+  "vocabulary_size": 2048,
+  "tokenizer_sha256": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+  "story_data_version": "6c257a2be2a2c3dc131d651d657e43f21d8658c132f676c3842dd3882794c3a1",
+  "original_story_validation_test_unchanged": true,
+  "cross_split_story_fingerprint_duplicates": 0,
+  "task_sequence_split_unchanged": true,
+  "test_predictions_generated": false,
+  "statistics": [
+    {
+      "dataset": "stories",
+      "split": "train",
+      "documents": 97434,
+      "characters": 83519431,
+      "tokens": 38044841,
+      "path": "data/prepared/stories/train_expanded_100k.jsonl.gz",
+      "sha256": "765b5ed5f46046f37c6d7191095e478447063f9bf94e5dd130a6d913801b899d"
+    },
+    {
+      "dataset": "stories",
+      "split": "val",
+      "documents": 1000,
+      "characters": 864938,
+      "tokens": 394693,
+      "min_tokens": 149,
+      "max_tokens": 1132,
+      "path": "data/prepared/stories/val.jsonl",
+      "sha256": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07"
+    },
+    {
+      "dataset": "stories",
+      "split": "test",
+      "documents": 1000,
+      "characters": 871095,
+      "tokens": 397982,
+      "min_tokens": 163,
+      "max_tokens": 1104,
+      "path": "data/prepared/stories/test.jsonl",
+      "sha256": "278802c98bc4e99c71e9f85ccc3aaeeff273a882ca727cae7cd51a660dc06b2d"
+    },
+    {
+      "dataset": "stack_queue",
+      "split": "train",
+      "documents": 5000,
+      "characters": 419705,
+      "tokens": 260140,
+      "min_tokens": 26,
+      "max_tokens": 95,
+      "path": "data/prepared/stack_queue/train.jsonl",
+      "sha256": "e9b197979f600f52776699b64bd84fcdb8b702956de6e8e82ef9dc1093afb5ad"
+    },
+    {
+      "dataset": "stack_queue",
+      "split": "val",
+      "documents": 500,
+      "characters": 42566,
+      "tokens": 26440,
+      "min_tokens": 26,
+      "max_tokens": 95,
+      "path": "data/prepared/stack_queue/val.jsonl",
+      "sha256": "3bbb210da1cf4375ec6466a15ad3e0d3938428f074881b19c1466a25580f00a3"
+    },
+    {
+      "dataset": "stack_queue",
+      "split": "test",
+      "documents": 50,
+      "characters": 3955,
+      "tokens": 2414,
+      "min_tokens": 26,
+      "max_tokens": 86,
+      "path": "data/prepared/stack_queue/test.jsonl",
+      "sha256": "8448cbcea2a4e83251082b5e0a9fcdd7d55579235a6a2cb4497cc3e2f750cef1"
+    }
+  ]
+}

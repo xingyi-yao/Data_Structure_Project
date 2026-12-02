@@ -1,0 +1,17 @@
+{
+  "pilots_completed": 2,
+  "steps_per_pilot": 1000,
+  "context_length": 1024,
+  "parameters": 948992,
+  "batch_size": 16,
+  "default_best_val_loss": 2.269755814764054,
+  "small_normal_best_val_loss": 2.208105657734004,
+  "story_generation_ready": false,
+  "formal_training_started": false,
+  "finetuning_started": false,
+  "configuration_status": "1024 and small_normal are candidate choices; generation acceptance not passed",
+  "unique_training_stories_seen": 10609,
+  "sampling_counts_verified": true,
+  "final_test_used": false,
+  "issue": "continued spelling fragments and repetitions under sampling/greedy; initialization alone insufficient"
+}

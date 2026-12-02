@@ -1,0 +1,166 @@
+{
+  "archived_files_verified": 21,
+  "archive_bytes": 10900858,
+  "archive_original_commit": "86aa6b83a9cb377b01dfcd97cf1a395ff1b67570",
+  "protected_main_files_unchanged": [
+    "config.py",
+    "scripts/finetune.ps1",
+    "scripts/finetune.sh",
+    "scripts/generate.ps1",
+    "scripts/generate.sh",
+    "scripts/run_ui.ps1",
+    "scripts/run_ui.sh",
+    "scripts/train.ps1",
+    "scripts/train.sh",
+    "src/inference/__init__.py",
+    "src/inference/generate.py",
+    "src/inference/kv_cache.py",
+    "src/inference/sampling.py",
+    "src/model/__init__.py",
+    "src/model/attention.py",
+    "src/model/block.py",
+    "src/model/feedforward.py",
+    "src/model/gpt.py",
+    "src/optimization/__init__.py",
+    "src/optimization/attention_benchmark.py",
+    "src/optimization/benchmark.py",
+    "src/optimization/kv_cache_benchmark.py",
+    "src/tokenizer/__init__.py",
+    "src/tokenizer/bpe_tokenizer.py",
+    "src/tokenizer/char_tokenizer.py",
+    "src/utils/__init__.py",
+    "src/utils/device.py",
+    "src/utils/logger.py",
+    "src/utils/seed.py",
+    "ui/__init__.py",
+    "ui/app.py",
+    "ui/assets/.gitkeep",
+    "ui/config.py",
+    "ui/model_service.py",
+    "ui/pages/__init__.py",
+    "ui/pages/benchmark.py",
+    "ui/pages/controls.py",
+    "ui/pages/finetune_demo.py",
+    "ui/pages/generation.py"
+  ],
+  "offline_regeneration_byte_identical": true,
+  "data_version": "9773bdcf9d1e58e56c72e00c628fc401a400c736ce3a0f26e84da66e10d03239",
+  "all_task_labels_checked": 5550,
+  "abstract_sequence_grouping_across_stack_queue": true,
+  "data_coverage": {
+    "seed": 42,
+    "tokenizer": "fixed ASCII char; one character = one token",
+    "datasets": {
+      "stories": {
+        "cross_split_duplicates": {
+          "train/val": 0,
+          "train/test": 0,
+          "val/test": 0
+        },
+        "splits": {
+          "train": {
+            "documents": 18000,
+            "characters": 15621663,
+            "tokens": 15621663,
+            "min_characters": 301,
+            "max_characters": 2400,
+            "sha256": "d368584906afa60c8cc28f23ab7f8ebfd159a05c7fb3387ea622c4bb06634b56"
+          },
+          "val": {
+            "documents": 1000,
+            "characters": 864938,
+            "tokens": 864938,
+            "min_characters": 345,
+            "max_characters": 2400,
+            "sha256": "f4ac2667a5ddf9522a57f301a25b2489bd5c39a07c65a2c204498f60ad487d07"
+          },
+          "test": {
+            "documents": 1000,
+            "characters": 871095,
+            "tokens": 871095,
+            "min_characters": 345,
+            "max_characters": 2371,
+            "sha256": "278802c98bc4e99c71e9f85ccc3aaeeff273a882ca727cae7cd51a660dc06b2d"
+          }
+        }
+      },
+      "stack_queue": {
+        "cross_split_duplicates": {
+          "train/val": 0,
+          "train/test": 0,
+          "val/test": 0
+        },
+        "splits": {
+          "train": {
+            "documents": 5000,
+            "characters": 419705,
+            "tokens": 419705,
+            "min_characters": 42,
+            "max_characters": 143,
+            "sha256": "e9b197979f600f52776699b64bd84fcdb8b702956de6e8e82ef9dc1093afb5ad",
+            "by_kind": {
+              "stack": 2500,
+              "queue": 2500
+            },
+            "operation_lengths": {
+              "6": 672,
+              "8": 732,
+              "9": 818,
+              "4": 478,
+              "7": 708,
+              "10": 798,
+              "5": 664,
+              "3": 130
+            }
+          },
+          "val": {
+            "documents": 500,
+            "characters": 42566,
+            "tokens": 42566,
+            "min_characters": 42,
+            "max_characters": 143,
+            "sha256": "3bbb210da1cf4375ec6466a15ad3e0d3938428f074881b19c1466a25580f00a3",
+            "by_kind": {
+              "stack": 250,
+              "queue": 250
+            },
+            "operation_lengths": {
+              "7": 72,
+              "9": 96,
+              "5": 56,
+              "6": 78,
+              "4": 46,
+              "3": 8,
+              "8": 68,
+              "10": 76
+            }
+          },
+          "test": {
+            "documents": 50,
+            "characters": 3955,
+            "tokens": 3955,
+            "min_characters": 42,
+            "max_characters": 130,
+            "sha256": "8448cbcea2a4e83251082b5e0a9fcdd7d55579235a6a2cb4497cc3e2f750cef1",
+            "by_kind": {
+              "stack": 25,
+              "queue": 25
+            },
+            "operation_lengths": {
+              "6": 8,
+              "7": 4,
+              "8": 4,
+              "9": 14,
+              "5": 8,
+              "10": 4,
+              "3": 2,
+              "4": 6
+            }
+          }
+        }
+      }
+    },
+    "vocab_size": 96,
+    "data_version": "9773bdcf9d1e58e56c72e00c628fc401a400c736ce3a0f26e84da66e10d03239"
+  }
+}

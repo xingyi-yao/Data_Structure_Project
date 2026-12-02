@@ -1,0 +1,22 @@
+{
+  "checkpoint_unchanged": true,
+  "v1_models_and_six_datasets_unchanged": true,
+  "prepared_holdout_hashes_unchanged": true,
+  "protected_source_diff": [],
+  "input_sha256": {
+    "data/prepared/story_v2/train_gpt4_reviewed.jsonl.gz": "b413254e53480d6c59e33146ba33a80004d75b230c1d2f2213290e62e0229724",
+    "data/prepared/tokenizer_bpe2048.json": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7"
+  },
+  "evidence_sha256": {
+    "budget_snapshot.json": "c06b442b76e09bfcf1f8ad13232b613c75ac648cc97fc64abdbb14c8fd05b86d",
+    "holdout.jsonl": "3ebf6230b402462129734452e9f0d649f8bacf603f6a1cbdbe608e9b7e204597",
+    "holdout_manifest.json": "79c090ebf7917ed0a2c84700f710de0af89b6c9e2958e4ef7f7487c9364b84d3",
+    "matched_training_32.jsonl": "93145fec0be0ca24c89fabb3e31a1a1d11ddf7773af3db4ef72add5a3a36a868",
+    "raw_continuations.md": "a8df05a9795a95a9ed55d6bdb454735f1b144318635afae5fa001461f8a46bbb",
+    "REPORT.md": "409b951b3aea08fab980cfd5389af0f4ff931df7ccb3bac81ba9fe51abb203e9",
+    "reserved_prompt_audit.json": "7c06a08f401cb515276e862f49646ccec7c60488599f02eca2dc10a1e0390d9f",
+    "results.json": "e9b34da20ce2d2668481534d88eb688dbbf37449af0c4413fdbdf48439ff07d4"
+  },
+  "training_performed": false,
+  "new_final_acceptance_performed": false
+}

@@ -1,0 +1,78 @@
+{
+  "checkpoint": "checkpoints/stories_bpe2048_5000/pretrain_best.pt",
+  "sha256": "0c9952f93a2873bb661953f3dc6f19605f1f8ac4b61b2e78c30d2b34d703748f",
+  "model": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "stage": "pretrain",
+  "step": 5000,
+  "prompts_sha256": "002f40ecdcd0b4c0cd71814794beaea8af548efda4cb0e10e05d8490af4279cf",
+  "split": "development",
+  "final_test_used": false,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 192,
+    "use_kv_cache": true
+  },
+  "wall_seconds": 51.853990499977954,
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her family. One day, Emma went to the market with her mom. While she was looking for something to the market, she saw a big box in the living room. Emma had never seen the box before. She looked around and saw a big box of buttons. Emma said \"I want to lock it!\" The box was very high and round and round. Emma was very curious and asked, \"What are you doing?\"\nEmma replied, \"I want "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, she felt a bit sad. She went to the park to find a beautiful butterfly. She found a butterfly and wanted to catch it.\nLily asked her mommy if she could catch it, but she couldn't catch it. She took a small bite and made it up. It was her mommy and gave her a big hug.\nLily was so happy to see the butterfly. She wanted to catch it, but she did not know how to catch it. She"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many things in the sky. They liked to look at it. They saw a big hill with many animals. It was blue and had many colors. Some were green, the animals. They were very hungry.\n\"Wow, a big bird, there is a dog!\" Lily said. \"We can go inside and eat them.\"\nThey ran to the top of the hill. The dog was brown and fluffy. It was very hungry and hungry. It was yummy. It did not like the dog. It was hungry"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Mike loved to play with his toys all day long. One day he was playing outside when he noticed a big tree with a big shadow. He ran towards it and said to his friend, a little girl named Lily.\n\"What's that?\" said Lily.\n\"I don't know what it is!\" replied Mike smiled.\n\"I'm so hungry,\" said Mike.\n\"That's a great idea,\" said Lily.\nLike replied with a smile. \"That's a good idea!\"\nMike and Lily went back"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had many things in his room. He was a very special toy and the man was very happy. He wanted to help people with him. \nOne day, he saw a big truck in the room. He wanted to have it for himself, but the truck would not move. He was sad because he wanted to be friends. \nHe took a small bowl of wood and put the ice in his box. He used it to make lots of water from the truck. He made a big mess and the truck"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was so tall and it made the box come out of the box. The box was very big and shiny and had lots of colourful things. Every day, the box would open the box and see the box of paper.\nOne day, a little boy came to the box. He saw the box and it was very nice. The boy smiled and said, \"Why are you so hungry?\" The little boy smiled and said, \"I like the box too.\" The little boy smiled and said, \"I love"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would watch the big dog and the dog would run around the park. One day, Tom went to the park to play. He saw a big dog on the ground. The dog was angry and angry. Tom was very angry. He wanted to help the dog, but he had no dog to share his toys. He went to the park with his toys and they both had fun in the park. Tom was very happy and proud of himself. He played with his toy dog and the dog was happy"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike loved to play with his friends. One day, Spike saw a big red ball and wanted it for it. But it was too high for him, but he didn't know what to do. So, he went to the ball and asked his friends for help.\nSpike told his friends about it. His friends were sad and told him that he shouldn't repair his ball. His friends thought for a moment and then said, \"Don't worry, Spike it's okay. We"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys and eat yummy cookies. One day, her mom asked her to help clean up her toys. Lily was very happy and ate the cookies on the floor.\nAs they were playing, Lily's mom came in and saw that Lily had an idea. She told Lily to be careful with her toys and her friends had fun playing with it. Lily was happy and said, \"Thank you, Mom! You are very helpful to make a new cookies today!\" Her mom and dad helped"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was always looking for food so much. One day he went for a walk in the woods. It was an old man. He was very brave and he wanted to explore the river. He quickly stepped closer and saw a small frog. The frog said to the frog, \"I'm looking for something to do. I can see the frog with you!\"\nThe frog stopped and said, \"I can help you!\" The frog replied, \"Yes, I know you can. I'll stay here and enjoy the sun"
+    }
+  ],
+  "note": "raw outputs; manual review required; no seed/prompt selection"
+}

@@ -1,0 +1,50 @@
+{
+  "purpose": "integration smoke test only; not formal training or final acceptance",
+  "device": "cpu",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "pretrain": {
+    "steps": 6,
+    "first_train_loss": 4.718096494674683,
+    "last_train_loss": 4.682865142822266
+  },
+  "resume": {
+    "interrupted_after_step": 2,
+    "resumed_through_step": 6,
+    "max_parameter_difference": 0.0,
+    "history_identical": true
+  },
+  "ui_service": {
+    "pretrain": {
+      "loaded": true,
+      "generated_tokens": 4,
+      "vocab_size": 96
+    },
+    "finetune": {
+      "loaded": true,
+      "generated_tokens": 4,
+      "vocab_size": 96
+    }
+  },
+  "finetune": {
+    "steps": 6,
+    "parent_hash_verified": true,
+    "same_vocabulary": true,
+    "story_validation_recorded": true,
+    "story_replay_examples_per_batch": 1
+  },
+  "task_evaluator": {
+    "validation_examples_scored": 4,
+    "final_test_used": false
+  },
+  "stage_samples": {
+    "early": true,
+    "middle": true,
+    "end": true,
+    "settings_identical": true
+  }
+}

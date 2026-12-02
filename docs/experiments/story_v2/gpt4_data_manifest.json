@@ -1,0 +1,28 @@
+{
+  "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStoriesV2-GPT4-train.txt",
+  "source_metadata": "data/sources/tinystories/stories_gpt4_30k.metadata.json",
+  "official_card": "https://huggingface.co/datasets/roneneldan/TinyStories/blob/main/README.md",
+  "rationale": "Official card describes GPT4-only version as higher quality than original GPT3.5/GPT4 mixture; this is a hypothesis for this project, not guaranteed model improvement.",
+  "candidate_only": true,
+  "source_accepted_documents": 30000,
+  "selected_documents": 26477,
+  "tokens": 8726335,
+  "minimum_tokens": 140,
+  "maximum_tokens": 513,
+  "median_tokens": 322,
+  "excluded_counts": {
+    "outside_128_513_bpe_tokens": 2646,
+    "heldout_or_old_development_opening_match": 611,
+    "quote_sentence_structure": 245,
+    "old_validation_or_test_full_duplicate": 8,
+    "ending_without_terminal_marker": 13
+  },
+  "training_overlap_with_previous_training": 403,
+  "normalized_full_overlap_with_old_val_test": 0,
+  "heldout_opening_overlap": 0,
+  "tokenizer_sha256": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+  "output": "data/prepared/story_v2/train_gpt4_complete.jsonl.gz",
+  "output_sha256": "6f1fd15cc61788a677addf6dcfd8eda080ca37b46f0f52b9709553a164306baf",
+  "license": "CDLA-Sharing-1.0",
+  "note": "Complete selected stories fit512 inputs plus right-shift target; no external pretrained weights; no final model predictions used. Selection is a source prefix, not uniformly random whole dataset."
+}

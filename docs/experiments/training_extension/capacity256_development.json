@@ -1,0 +1,78 @@
+{
+  "checkpoint": "checkpoints/stories_capacity256_5000/pretrain_best.pt",
+  "sha256": "5658f30390b17b4df17a1df6524d7b5e11636f6141eadfbaced38f6f8983fdfe",
+  "model": {
+    "vocab_size": 96,
+    "context_length": 1024,
+    "n_embd": 256,
+    "n_layer": 4,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "stage": "pretrain",
+  "step": 5000,
+  "prompts_sha256": "002f40ecdcd0b4c0cd71814794beaea8af548efda4cb0e10e05d8490af4279cf",
+  "split": "development",
+  "final_test_used": false,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 384,
+    "use_kv_cache": true
+  },
+  "wall_seconds": 96.96329169999808,
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Emma was very excited to go to the park with her mom and dad, but her mom always because it was very excited and had lots of fun. Emma was so excited to that she wouldn't wait for a lot of the beautiful things new things were too clever. \nEmma was so excited to go to the park with her mom and dad became good friends. So, Emma sat down in the park with her mom and dad played togeth"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to run and dance around shiny and something special. One day, Lily went to the park to play with her toys and seek a special picture of medicine. She picked up the picture of medicine and put it on it in a big park.\nLily looked around and saw a big bird in a big branch. \"Hi Mama! I love you a big bird in a big box in a big blanket.\" Lily smiled and said, \"Thank you, Lily"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw the red boat and wanted to play in the sky. They saw a cat and a big tree. Lily looked at each other.\nOne day, they found an idea. They saw a big screen that was a sign that they were both pictures and the trees. They wanted to play in the boat. They wanted to stay in the sky and swimming. They were so happy.\nThey said, \"Mom, Lily, swim, what are you doing?\" They asked th"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Mike was very excited to go to the park with his mommy. His mommy hopped on the most and gave him a big hug. Mike was so excited! Mike he felt so excited that he wouldn't go inside the clean gun and take his fancy gun and sight. Then, Mike was so excited and wanted to go inside the boy. She had an idea to be so excited to go inside the hug. Mike felt so excited and continued to ge"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He was so excited to go on a special coin from the sky. He was always so excited to take a big street that he had never been a special power.\nOne day, he was so excited to go. He packed it up and saw a strong tail of places. He wanted to go on a big string in the sky. He thought it would have done to come outside and so he had been coming outside.\nSuddenly, he heard a noise. It wa"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " He was very creative and he wanted to be a special special special special special special, but he was always having an adventure to be a funny worries and children to explore.\nOne day, he went to the special special special special special special special - a big chain there. He wanted to worry about it to the special trees and people he made a funny special special special speci"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " One day, they decided to go to the mix in the water. They were all walking around the water and had a lot of fun. Tom was scared and burning all of it. He saw the corner and wanted to explore the boy the house.\nTom was curious and looked at the water. He said, \"Don't worry, Tom. It is so hungry.\" Tom and Tom said, \"I love this boy to mix this boy.\" Tom came to the store and saw th"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike loved to play with his toys and ride all day. One day, Spike was playing with his toys in the sky. Spike was very happy. Spike because he was very happy.\nSpike was very happy to have a happy toy and thanked Spike a new friend. Spike were so happy to his friends to play. Spike but he didn't know how to do it in a strong time. Spike rode and took the toy and began to stay some"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to run and dance around some but she ran over to play with her. One day, she was playing with her toys and her toys. She tried to run and it fell down in her mouth and the dress. \nLily's toys stopped and went away. She saw a big bear flying over to the stove. But her mom said she was too difficult. She said sorry, \"I am sorry, Lily. I'm just a bear than I can have a spec"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was so excited to go on a special coin from the sky. He was always so excited to take a big street that he had never been a special power.\nOne day, he was so excited to go. He packed it up and saw a street piece. He could buy an every special coin from his eyes. He saw that were but he shouldn't find it was a silly other piece of things with a big smile on his coin!\nHe was so e"
+    }
+  ],
+  "note": "raw outputs; manual review required; no seed/prompt selection"
+}

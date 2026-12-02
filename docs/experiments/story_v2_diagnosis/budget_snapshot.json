@@ -1,0 +1,14 @@
+{
+  "limit_percentage_points": 20,
+  "start": {
+    "short_remaining_percent": 96,
+    "weekly_remaining_percent": 69
+  },
+  "before_publication": {
+    "short_remaining_percent": 84,
+    "weekly_remaining_percent": 67
+  },
+  "used_short_percentage_points": 12,
+  "used_weekly_percentage_points": 2,
+  "note": "Snapshot before publication; final account reading reported to user. No training performed."
+}

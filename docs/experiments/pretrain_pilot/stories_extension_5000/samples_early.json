@@ -1,0 +1,62 @@
+{
+  "step": 500,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Ona day, to bry. Eve dabinea d hoy an neda sirorthind ane h ar d hiour. Shay t fo the way sheier ine t angs way llwiely bom d s penondere andser ommind athe ts"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " Ona ly, he lory. Eve day, wa shad san nida sirorthe shane h ar d hinto t. He t fo n ay ay sheier ine te aploune llidely tom d sco monde thands aw me he athache"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " Ona s. He home wad a dabe wand hoys caned foororthins. Tone ar d he ar. Shay t fo nday ay sheiey ine ten pe to tlawerey tom d. Sunnond he anose w me an athe to"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " One day, te way. Eve dabe wa s hoy an neda sirorthe shane h ar d a war. Sotout fo the way sheier ine t angs wa tll toun bom d sco mond he andser ome as athe to"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He we hante wal. Eve dabe was fad sallyid foororthins. He h hay ca war. Hey to fo nd ay ald wiery he ten ploune llitely bom d sco mond he andse. She he athe he"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " He we. He home wad as loveda d hoysalaned foororthind ane h ared hinto. Onay, d lone ay, fone hay he te aploune llwishe bom d sco nond he anoser ome as athe ts"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " One lom hee way. Eve dabe wa d hoys caneda sirorthing ane h ar d hinto t. He t fo thas ay so iery he ten pm way lawiely bom d sco monde thands aw me he athache"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Ona ly, Squlory. Eve day, wa shed san neda sirorthe sh se hero d a war. Sot to fo the way sheier ine t angs to tllitely tom d sco monde theroser ome he athe to"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " One lox ove try. Eve day, wa shedas plieday irorthe s. Tone hay, he ar. Shay t fo lithe ay, wiey ine te aply ay llidely bomad s penond heind ser ome an athe to"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He we binte wal. He ay be wand hoy alanidd sirorthins ane h ared hint bo. He t fo nday ay d wie ande ten ploune llidely bom d. He nond he anos aw me he athachi"
+    }
+  ]
+}

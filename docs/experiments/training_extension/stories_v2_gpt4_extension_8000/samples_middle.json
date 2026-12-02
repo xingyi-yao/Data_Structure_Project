@@ -1,0 +1,62 @@
+{
+  "step": 4000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were looking for food to eat. One day, they looked for food. They saw a big bag of food on the ground. They were so happy to find their food.\nAs they walked, they saw a little bird. The bird had a long tail. The bird said, \"I think the food is good for us. We can use it to make the food nice.\" The animals were happy and said, \"Yes"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had a big plane that could fly high in the sky. The bird loved to fly high in the sky and play with its friends.\nOne day, the bird wanted to fly down the cage. It flew high in the sky and met a small bird. The bird had a small nest in her cage. The bird wanted to help the bird, so it flew up to the nest and helped it get back "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He had many toys and his favorite toy. He was having fun with his toy and having a lot of fun.\nThe little boy was playing with his toy when he accidentally broke a big toy. He started to cry, but he did not know how to fix it. His mommy saw him crying and said, \"Don't worry, I will help you, but you must be reliable and try to fix your toy.\""
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He wanted to make sure his mother was right. So he asked his mother to perform a show. She was very excited and asked him to help.\nThe bunny hopped on the finish line. He asked his mother if he could help her. His mother was very happy. She said yes, and they made a show together.\nThe next day, Bonnie ran to his garden. He put his mother in a pot "
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Blossom would come to the garden and admire the flowers the sky. \nOne day Blossom was walking through the garden and saw a big, darkness on the ground. Blossom started to rain, because it had fallen from the rain. \nBut then a kind fox saw the garden and said it was time to help the fox. The fox stopped trembling and said the fox was very kind"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a little girl. John wanted to join her, so he asked her what she was doing. She said she was taking a walk on the trail. John nodded and said yes.\nJohn was so excited. He followed her around the garden, looking for a place to rest. He walked and walked, until he came across a big, friendly bear. The bear had been looking at John and he said"
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " Every day he would go to the market with his mom and dad. They all had a big bag of candy.\nOne day, Timmy and his mom went to the market to buy a cheap toy. They bought a cheap toy car and went to buy a cheap toy. This was a big car that would be the best toy ever. Timmy was very happy and said thank you to his mom and dad."
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a small house with a nice family. The family loved to play and have fun.\nOne day, the smelly king had a quarrel. His mom said, \"You will eat me, but be careful.\" The smelly king was sad. He wanted to eat a big plate of pasta.\nThe next day, he went to the park with his mom. He saw the pasta and said, \"Mom, look"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was always together and liked to play together. One day, the rabbit was running and jumping over a tree. The monkey wanted to play with the rabbit, but he was too small. He wanted to make him very nice.\nThe squirrel said, \"Let's play a game of hide and seek!\" The rabbit agreed, and the rabbit agreed. They started to count the tree, and then set the rabbit to count. "
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy. He wanted to climb the tree and see what was inside.\nSam heard a voice say, \"Hey, come down!\" The voice said, \"Hello, Sam! I am a squirrel. I want to climb the tree.\" Sam was very happy to find a new friend.\nSam climbed the tree and found a nice, happy tree. He climbed up and down very "
+    }
+  ]
+}

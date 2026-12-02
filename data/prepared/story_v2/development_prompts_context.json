@@ -1,0 +1,62 @@
+[
+  {
+    "id": "story-c79ebb2e07c9fe2174d7",
+    "prompt": "Once upon a time, two small animals were walking through the forest. The rabbit was called Ben, and the bird was called Lily. They were looking for a quiet place to rest.",
+    "original_prompt": "Once upon a time, two small animals were walking through the forest.",
+    "added_context": "The rabbit was called Ben, and the bird was called Lily. They were looking for a quiet place to rest."
+  },
+  {
+    "id": "story-ded7cb2d2ec82d84ee0b",
+    "prompt": "Once upon a time, there was a fancy bird who lived in a cage. His name was Pip. The cage door was open. Pip wanted to fly into the garden and meet another bird.",
+    "original_prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+    "added_context": "His name was Pip. The cage door was open. Pip wanted to fly into the garden and meet another bird."
+  },
+  {
+    "id": "story-d5c3a232c62fc94f6261",
+    "prompt": "Once there was a little boy who was playing with his toys. His name was Tim. He was building a house with blocks. When the tower fell down, Tim felt sad.",
+    "original_prompt": "Once there was a little boy who was playing with his toys.",
+    "added_context": "His name was Tim. He was building a house with blocks. When the tower fell down, Tim felt sad."
+  },
+  {
+    "id": "story-d4d574c3519473ba97af",
+    "prompt": "One day, Bonnie the bunny was very impatient. Her friend Lily was making a carrot cake. Bonnie wanted to eat it before it was ready. Lily asked Bonnie to wait.",
+    "original_prompt": "One day, Bonnie the bunny was very impatient.",
+    "added_context": "Her friend Lily was making a carrot cake. Bonnie wanted to eat it before it was ready. Lily asked Bonnie to wait."
+  },
+  {
+    "id": "story-fb403863139f1e925fe1",
+    "prompt": "Once upon a time there was a beautiful flower called Blossom. Blossom grew in a small pot in Lily's garden. The soil was dry, and Blossom needed water. Lily saw the drooping leaves.",
+    "original_prompt": "Once upon a time there was a beautiful flower called Blossom.",
+    "added_context": "Blossom grew in a small pot in Lily's garden. The soil was dry, and Blossom needed water. Lily saw the drooping leaves."
+  },
+  {
+    "id": "story-88280495c9c881c63315",
+    "prompt": "John was playing in the garden when he heard the birds singing. A little bird was sitting on the ground beside a tree. Its wing was hurt, so it could not fly. John called his mother for help.",
+    "original_prompt": "John was playing in the garden when he heard the birds singing.",
+    "added_context": "A little bird was sitting on the ground beside a tree. Its wing was hurt, so it could not fly. John called his mother for help."
+  },
+  {
+    "id": "story-f14e929901f2e5cfadb7",
+    "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers. He kept the little soldiers in a blue box. One soldier was missing. Timmy and his sister looked under the bed.",
+    "original_prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+    "added_context": "He kept the little soldiers in a blue box. One soldier was missing. Timmy and his sister looked under the bed."
+  },
+  {
+    "id": "story-3ea171e017d704caf8d1",
+    "prompt": "Once upon a time, there was a big, smelly king. The king had played outside all day and his clothes were dirty. His friend offered him soap and a clean shirt. The king did not want to take a bath.",
+    "original_prompt": "Once upon a time, there was a big, smelly king.",
+    "added_context": "The king had played outside all day and his clothes were dirty. His friend offered him soap and a clean shirt. The king did not want to take a bath."
+  },
+  {
+    "id": "story-bfda199ec2ec20640059",
+    "prompt": "Once upon a time, there were two friends, a monkey and a rabbit. The monkey was called Tom and the rabbit was called Ben. They both wanted the same red ball. They started to argue about whose turn it was.",
+    "original_prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+    "added_context": "The monkey was called Tom and the rabbit was called Ben. They both wanted the same red ball. They started to argue about whose turn it was."
+  },
+  {
+    "id": "story-d9d55f868f819687e9ae",
+    "prompt": "One day, a little dog named Sam went for a walk. Sam saw a small puppy near the gate. The puppy was lost and crying. Sam wanted to help it find its home.",
+    "original_prompt": "One day, a little dog named Sam went for a walk.",
+    "added_context": "Sam saw a small puppy near the gate. The puppy was lost and crying. Sam wanted to help it find its home."
+  }
+]

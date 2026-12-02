@@ -1,0 +1,21 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "source_file": "TinyStories-train.txt",
+  "source_url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-train.txt",
+  "selection": "first eligible complete stories in official train file; not a uniform sample of the full corpus",
+  "official_validation_used": false,
+  "requested_stories": 100000,
+  "source_stories_scanned": 102088,
+  "downloaded_prefix_bytes": 92274688,
+  "downloaded_prefix_sha256": "709a850d7b293c55261be8c7b4d7420e5350bad834a8ae107c0472efbe023736",
+  "complete_source_file_downloaded": false,
+  "rejection_counts": {
+    "outside_300_2400_characters": 1087,
+    "outside_frozen_ascii": 5,
+    "normalized_duplicate": 996
+  },
+  "redirect_host": "us.aws.cdn.hf.co",
+  "license": "CDLA-Sharing-1.0",
+  "source_cache_sha256": "8500a516dc3e20df42395ff09522e27cb925583ac588a34267796b71d632d019"
+}

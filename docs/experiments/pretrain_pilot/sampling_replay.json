@@ -1,0 +1,13 @@
+{
+  "method": "replay seed, identical constructor and per-step document/start randint; compare final CPU RNG state to saved checkpoints",
+  "matches_default_checkpoint_rng": true,
+  "matches_small_init_checkpoint_rng": true,
+  "data_sampling_streams_equal": true,
+  "reconstructed_draws": 16000,
+  "reconstructed_unique_training_stories": 10609,
+  "training_stories": 18000,
+  "reconstructed_story_fraction": 0.5893888888888889,
+  "reconstructed_valid_next_token_targets": 12615618,
+  "counts_verified": true,
+  "final_test_used": false
+}

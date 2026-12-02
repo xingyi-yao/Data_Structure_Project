@@ -1,0 +1,62 @@
+{
+  "step": 800,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " Suddenly, they saw a big bear. The bear said, \"I'm hungry, the bear!\" The bear said, \"Yes, I found a little girl named Lily. She loved to eat a carrot. She wanted to eat it, but it was too high for her to reach the carrot.\nLily told the bear to be careful, so the bear climbed up the tree and they both climbed the tree. The bear saw a little "
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird was sad because she could not find the best friend.\nOne day, the bird saw a bird in the cage. The bird asked the bird, \"Do you want to be friends?\" The bird asked, \"Yes, please! I want to play with me.\"\nThe bird and the bird played together all day. They laughed and had so much fun. After the butterfly finally, they had lots of fun together. The bird "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He would throw them in his car and his car was very strong. \nOne day, he was playing with his car. It was so heavy that he couldn't reach it. He tried to put one of his car out, but it was too heavy. He pushed and tried and tried, but it was no longer. \nThen, he heard a voice. It looked around and saw a huge bird. The bird said: \"It'"
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He hopped around the forest and he saw a big tree that looked very tall. He hopped up and down, and started to jump back. Suddenly, he heard a loud noise. He saw a big tree with colorful leaves and a big tree. He stopped and looked for something to eat. He felt a bit scared. He went back to the tree and looked for a closer look. He saw a big fish flying in "
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Blossy would come around the garden and explore new places. One day, Bloom was walking in the garden when she noticed a beautiful flower. She wanted to know what was inside the flower, so she picked it up and started picking it again. She looked around for a long time, but she couldn't find her.\nSuddenly, a friendly rabbit came along. The squirrel said \"Don't worry, that'"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He watched the birds flying around him. He watched a big tree and a rabbit singing a song. It was so bright and bright.\nJohn watched the birds fly, and flying high. He watched the birds higher and higher, until he felt like a bird's singing. He looked around for a long time, but he couldn't see the bird.\nJohn thought of a plan, then he decided to fly higher and higher. "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw it around and around. One day, Timmy's mom showed her how to make him a big castle. She said, \"Wow, Timmy! I think the dig is a pretty toy one that I want to use.\"\nTimmy was so happy to see the castle. He tried to use the toy soldiers, but the dig started to rot the box. Timmy was upset and said, \"Mommy, can I"
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a small house with lots of other kingdoms. Every day, he would go on a long journey to find new places.\nOne day, while the kingdom arrived, he found a big boat. He wanted to try to climb the boat so he climbed up the boat and down. He felt the wind in his arms.\nWhen he reached the bottom, he felt the wind and his feet on his"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " They loved to play together and have lots of fun. One day, they were playing in the park when suddenly, the monkey accidentally knocked over a leaf on the ground. The rabbit was very sad because it didn't know what to do. So, they heard a voice calling for help. It was an old man who helped the monkey fix the leaf.\nThe rabbit and the turkey looked for the leaf and"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy and wanted to play with the tree.\nSam started to climb the tree to escape. He saw a big tree with many branches. Sam wanted to climb the tree, so he climbed up the tree. He tried to climb the tree, but he could not reach the tree.\nSam looked for help. He saw many other animals to climb up the "
+    }
+  ]
+}

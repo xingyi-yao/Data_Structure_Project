@@ -1,0 +1,62 @@
+{
+  "step": 5000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her mum. One day, the market was setting to a very special market. Emma had never seen an exit before, so she ran to the market.\nOn the market, she saw a big bag of marriage that she really wanted. \"Can I see what it is?\" she asked.\nHer Mummy said, \"That's a great marriage to buy that "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, Lily felt very bored and started to cry. Her mom came in and asked her what happened. Lily told her about the rain and she said to her mom, \"I don't know, mommy. I want to play a game.\" Her mom replied, \"Don't worry, Lily. I want to play with you.\"\nLily was happy to help her mom and they played "
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They liked to play in the sunshine. They liked to run and run and jump and slide. They had fun and had fun.\nOne day, they saw a big dog on the ground. The dog wanted to pet him, but he did not want to pet him. He barked at her and hid under a tree.\n\"Hey, you are not nice!\" Lily said. \"Why are you ruined my dog?\"\nThe dog bar"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " He loved his gun and always tried to make sure the gun looked beautiful. One day, Mike was playing in the park when he noticed a big tree on the ground. He stopped looking at the tree and didn't understand what it was. He knew he had to be careful and keep it safe. He searched high and searched, but he couldn't find it.\nSuddenly, a big storm came and Mike fell to"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had many things to look so much. One day he went to a new place to play. He saw a bright light and it was so pretty! His heart was so excited! He wanted to see it again. He tried to reach, but the old man couldn't help. He tried to grab it, but it was too big. His mommy told him they could remove the light and make it a better."
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " It was a tall house with many toys. One day it went to a big park with a big bag. The box was full of toys. \nThe box opened the box and found a big box. It was very heavy. It wanted to climb the ladder so much. It was so big that it could hardly. \nThe box started to climb the ladder, but it was too far away. The box was stuck on the"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would run fast and jump around. He liked to run around and have fun.\nOne day, Tom saw a big truck and wanted to play with it. He tried to pull it out, but it was too fast. He asked his mom to help him carry the truck and the truck hit the truck.\nTom tried to get the truck, but it was too high. He tried to pull the truck away from the "
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " He loved to play in the yard. One day, Spike saw a big tree and wanted to play with it. Spike wanted to play with the tree, but he didn't want to share his apples.\n\"Please, don't go, Spike!\" said the tree. Spike thought about it for a moment and went to her mom.\n\"No, Spike! I don't know how to get the apples for"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play in the sunshine. One day, Lily's mom showed her how to make a big hole in the garden. Lily was very happy to see the hole in the hole.\nAs she was building, she stumbled down her room and said, \"Oh no, my hole is broken. I want it to clean it up.\" Her mom replied, \"Don't worry, Lily. You will clean up your hole and"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was always looking for food to eat. One day he went to a big park with his mom. He saw a man and wanted to get some honey from the cone. \nHis mom said, \"Let's buy some food.\"\nThe man said, \"Okay, but be careful. I'm hungry and I want it.\"\nHis mom helped her pick out a sweet fruit and put it in the basket. As they walked back "
+    }
+  ]
+}

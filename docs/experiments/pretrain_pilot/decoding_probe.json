@@ -1,0 +1,34 @@
+{
+  "checkpoint_sha256": "ec77a535ffad02529c0ef4f4d45bf79b9d530a8c5eb886d26573080a8e30e520",
+  "step": 1000,
+  "seed": 42,
+  "max_new_characters": 96,
+  "use_kv_cache": false,
+  "final_test_used": false,
+  "results": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "mode": "greedy",
+      "continuation": " Ond lo love way ay way the the to to to to to to the to to to the the the the the the the the t"
+    },
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "mode": "sample_t0.5",
+      "continuation": " Ona ly love way. d ay tove a d hay an tida sororthe s ane he ay, a war to tout fo the way s win"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "mode": "greedy",
+      "continuation": " She was was was was as as as as as as and and and and and and and a and a a and a a a a a to a "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "mode": "sample_t0.5",
+      "continuation": " Ona ly lo boy. She ay lo to the the laneday sowathe s ane he ay ca wan t. He t fo the way she e"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "reviewed": 20,
+  "reviewer": "Execution assistant, not independent C assessment",
+  "selection_seed": 20261202,
+  "source_documents": 26477,
+  "training_documents": 26476,
+  "excluded": 1,
+  "source_manifest": "gpt4_data_manifest.json",
+  "output": "data/prepared/story_v2/train_gpt4_reviewed.jsonl.gz",
+  "output_sha256": "b413254e53480d6c59e33146ba33a80004d75b230c1d2f2213290e62e0229724",
+  "annotations": [
+    {
+      "index": 1,
+      "id": "story-4d2faf0112757959723b",
+      "decision": "retain_with_observation",
+      "note": "狗找朋友、树后发现猫、玩耍回家，目的与结果一致；hand in hand按拟人处理。"
+    },
+    {
+      "index": 2,
+      "id": "story-b69148c60e4eae48e4f0",
+      "decision": "retain_with_observation",
+      "note": "熊与鸟采蓝莓并带回分享，角色、物品和事件明确。"
+    },
+    {
+      "index": 3,
+      "id": "story-897cd5803f45beb39bce",
+      "decision": "retain_with_observation",
+      "note": "男孩帮母亲送矿石给奶奶，动机与结果一致。"
+    },
+    {
+      "index": 4,
+      "id": "story-87bd032b54dbbfc5b8a1",
+      "decision": "retain_with_observation",
+      "note": "蟋蟀帮助蚂蚁工作后一起玩，问题和处理清楚。"
+    },
+    {
+      "index": 5,
+      "id": "story-2f2916f74d555d2e5f18",
+      "decision": "retain_with_observation",
+      "note": "饥饿男孩上屋顶找食物被鸟啄、受困，屋顶食物来源突兀但事件链与悲剧结果可辨。"
+    },
+    {
+      "index": 6,
+      "id": "story-f22bc58825a56dcc1064",
+      "decision": "retain_with_observation",
+      "note": "蜘蛛捕获老鼠后成为朋友，转变较快，童话拟人关系仍可跟随。"
+    },
+    {
+      "index": 7,
+      "id": "story-06de9ac21e9baf6b30e4",
+      "decision": "retain_with_observation",
+      "note": "男孩追蜥蜴失败后用杯子捉到再放生，目标与方法变化明确。"
+    },
+    {
+      "index": 8,
+      "id": "story-5e286f2d9028f508a7c0",
+      "decision": "retain_with_observation",
+      "note": "狐狸取蛋糕不分享、鸟喷水、道歉分享，冲突和处理对应。"
+    },
+    {
+      "index": 9,
+      "id": "story-4aa238daf7f1dceda4ca",
+      "decision": "retain_with_observation",
+      "note": "玩具掉舞台打断歌唱后邀请合唱，人物及事件因果清楚。"
+    },
+    {
+      "index": 10,
+      "id": "story-c70832f79e23a0df25c8",
+      "decision": "exclude_from_gpt4_refinement",
+      "note": "开着的门被当作玩具礼物与诚实回报的征兆，来源和因果缺少支撑。"
+    },
+    {
+      "index": 11,
+      "id": "story-b07cdbb85c65fcfd031d",
+      "decision": "retain_with_observation",
+      "note": "鱼撞破气泡后继续玩其他泡，角色与事件稳定。"
+    },
+    {
+      "index": 12,
+      "id": "story-fbdfba03558898448fe1",
+      "decision": "retain_with_observation",
+      "note": "孩子们共同搭积木塔后庆祝，协作结果清楚。"
+    },
+    {
+      "index": 13,
+      "id": "story-ead6961fdb077710a309",
+      "decision": "retain_with_observation",
+      "note": "女孩做牛油果饭后吃饱睡觉，事件稳定；a two及Aqualooked为语法/拼写缺点。"
+    },
+    {
+      "index": 14,
+      "id": "story-64665227f186b7ff392d",
+      "decision": "retain_with_observation",
+      "note": "男孩与女孩玩玩具被狗抢走，悲剧结果不自动剔除，物品状态一致。"
+    },
+    {
+      "index": 15,
+      "id": "story-b1507f321f28f078fd5c",
+      "decision": "retain_with_observation",
+      "note": "老树、风与男孩摔落，事件链清楚，拟人部分按童话理解。"
+    },
+    {
+      "index": 16,
+      "id": "story-6654c4b7b2cce3d51b6d",
+      "decision": "retain_with_observation",
+      "note": "树洞暗门与滑梯进入糖果房，结尾明确魔法树设定，超现实不自动判错。"
+    },
+    {
+      "index": 17,
+      "id": "story-d39cd83a6493853dd770",
+      "decision": "retain_with_observation",
+      "note": "狗玩水后担心迷路，等鸟帮助回家，忧虑略突兀但处理链存在。"
+    },
+    {
+      "index": 18,
+      "id": "story-c5b9ea4d39d4c8eefb3e",
+      "decision": "retain_with_observation",
+      "note": "猫先后帮助女孩与狗，动作和结果明确，角色均有引入。"
+    },
+    {
+      "index": 19,
+      "id": "story-03dd7705fa826078608d",
+      "decision": "retain_with_observation",
+      "note": "狗拿女孩的球，母亲取回后狗独处，事件和结果一致。"
+    },
+    {
+      "index": 20,
+      "id": "story-0418f32f6e2175d51035",
+      "decision": "retain_with_observation",
+      "note": "孩子找不到轮胎，母亲承诺寻找，次日找回兑现承诺，伏笔与结果清楚。"
+    }
+  ],
+  "caution": "Twenty-story audit and structural filtering do not certify all semantics. Do not compare its raw defect fraction to the earlier stratified100 as if a controlled quality estimate."
+}

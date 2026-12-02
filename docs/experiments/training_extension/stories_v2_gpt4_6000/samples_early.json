@@ -1,0 +1,62 @@
+{
+  "step": 600,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were sad because they could not find the best friend.\nSuddenly, one of them heard a loud whisper. The noise was coming from a nearby tree with a long stick. The animals were scared and didn't know what to do.\nThe animals were afraid of the noise, but they didn't know it. Then, a kind farmer appeared and said, \"Hello, two friends. I can help you find a new "
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had a big plane that could fly high in the sky. The bird loved to fly high in the sky, and it was very happy.\nOne day, the bird met a big bird. The bird told the bird to come with his friend, the dog, \"Do you want to play with me?\" The bird was happy and said, \"Yes, I would love to play with you.\"\nThe bird and the dog "
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He would throw them in his yard. He was a very happy boy and always kept going to the beach.\nOne day, the little boy found a shiny rock, and he was very excited. He wanted to show his mom the shiny rock, but the rock was too big for him. He asked his mom for help, but his mom said no.\nThen the little boy's mom said no. The little boy was very"
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He hopped around the house and started to hop around the garden. Suddenly, he saw a big puddle of water in the park. He was very excited that he wanted to jump in it. He quickly hopped closer to the bucket and started to splash the water in the water.\nSuddenly, he saw something funny. He was very surprised! He had never seen a splash like it before. He couldn't believe it! He jumped"
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day he would go to the market with his family.\nOne day, the flower said to his dad, \"Look, I have a surprise for you - a special present!\"\nHis dad then said, \"I have a surprise for you, and now you're one a secret coin!\"\nBloss smiled and said, \"Yes, it is. We'll repeat this coin.\"\nSo they went for a walk and soon they found"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He was so excited and decided to go out and pick up the flowers. He looked around to see the flowers growing and it was a bit worried - he knew he had to stay away from the garden!\nJohn quickly ran over to his mom and said, \"Mom, I'm so sorry. I didn't like there. It's so hard and I want it.\"\nHis mom said, \"You can take a look "
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " Every day he would go to the market with his toy soldiers and have fun. Timmy was always curious about his soldiers.\nOne day, Timmy wanted to buy a big red ball to his friend, Sam, because he had a big red ball in his hand. He asked Sam if he could have one of it. Sam said yes, but he said no, he had to leave the market alone.\nTimmy"
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " The king was sad because he could not find the best friend. He looked for a friend to help him.\nOne day, the king's friend wanted to teach him how to give him a new friend. The king said, \"I can teach you how to learn a big word, but you must be careful.\" The king was happy and said, \"Thank you, king! I will teach you how to learn how to help"
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was always running around the jungle and the other monkey was always running around the jungle.\nOne day, the monkey and the monkey were playing near the jungle. They were having so much fun! The monkey asked the monkey, \"Why did you run with me?\"\nThe monkey smiled and said, \"I don't want to play anymore.\"\nThe two friends both stopped running and watched the rabbit from the j"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw many trees and flowers. Sam saw a big tree with a big tree. He wanted to climb it, but his legs was too small.\nSam pushed the tree to the tree. He used his legs to climb. He felt the wind in his legs. He was happy that he started to climb. As he climbed, he saw a big, red ball. The ball had an idea.\nAs Sam climbed up "
+    }
+  ]
+}

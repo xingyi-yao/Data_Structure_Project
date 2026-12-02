@@ -1,0 +1,131 @@
+{
+  "source_commit": "86aa6b83a9cb377b01dfcd97cf1a395ff1b67570",
+  "files": [
+    {
+      "original": "README.md",
+      "archived": "archive/member-B-2026-10/README.md",
+      "bytes": 4961,
+      "sha256": "5649ef5b8e0fa715a14635aa9df062094248c99ac5834d9b615a47bc3d257b21"
+    },
+    {
+      "original": "checkpoints/tokenizer.json",
+      "archived": "archive/member-B-2026-10/checkpoints/tokenizer.json",
+      "bytes": 981,
+      "sha256": "91c36e99afb52e7e131bdb752825c629188687b507c1093bd65b546210c0a23b"
+    },
+    {
+      "original": "configs/finetune.json",
+      "archived": "archive/member-B-2026-10/configs/finetune.json",
+      "bytes": 801,
+      "sha256": "a67772c2a134f3fa9e269d6c4bac56c1e9a01f156999be4c4d48f0e3e0a83acf"
+    },
+    {
+      "original": "configs/pretrain.json",
+      "archived": "archive/member-B-2026-10/configs/pretrain.json",
+      "bytes": 776,
+      "sha256": "e30e62db20746c95879360f7b6aec76b5677ad103d99bf14539bfd9415e1dbc7"
+    },
+    {
+      "original": "data/README.md",
+      "archived": "archive/member-B-2026-10/data/README.md",
+      "bytes": 3088,
+      "sha256": "bdf6a7c3934bcccd1ed98d9893442aa384ed21b5002b5a4b359cd78ecb514b00"
+    },
+    {
+      "original": "data/processed/finetune/test.txt",
+      "archived": "archive/member-B-2026-10/data/processed/finetune/test.txt",
+      "bytes": 5659,
+      "sha256": "0288e20a6a393d234cac03ad4dfc7e45410081f0279cb26c75947a8a0560efef"
+    },
+    {
+      "original": "data/processed/finetune/train.txt",
+      "archived": "archive/member-B-2026-10/data/processed/finetune/train.txt",
+      "bytes": 87277,
+      "sha256": "ada9fc1f85d528bd93609cb55b24c09f5d48f71332ac086383a985a1e454670b"
+    },
+    {
+      "original": "data/processed/finetune/val.txt",
+      "archived": "archive/member-B-2026-10/data/processed/finetune/val.txt",
+      "bytes": 4363,
+      "sha256": "f9784b8bb2f46d50fd8134f02aaa8e85a9640e64564191dcd3c8ae9eb1b31012"
+    },
+    {
+      "original": "data/processed/pretrain/test.txt",
+      "archived": "archive/member-B-2026-10/data/processed/pretrain/test.txt",
+      "bytes": 267053,
+      "sha256": "d7cb29308c5774fb9bf5d8b0aaf2985bdd01b0b694343d2320465228ffc76d77"
+    },
+    {
+      "original": "data/processed/pretrain/train.txt",
+      "archived": "archive/member-B-2026-10/data/processed/pretrain/train.txt",
+      "bytes": 4788193,
+      "sha256": "7fcb9fdb508cd8e07c4c7897432b4875888e52f18d0de222ef4c821ea36c712c"
+    },
+    {
+      "original": "data/processed/pretrain/val.txt",
+      "archived": "archive/member-B-2026-10/data/processed/pretrain/val.txt",
+      "bytes": 266837,
+      "sha256": "a6c5ec4b2a025f4c2c0e9bbbb7f811377406c297a0fc114c47cb51cca7579f9b"
+    },
+    {
+      "original": "data/raw/finetune.txt",
+      "archived": "archive/member-B-2026-10/data/raw/finetune.txt",
+      "bytes": 97306,
+      "sha256": "ca475c7e6d9d5fb12943cc75093c840d69fd20294cd5d253dea136a9a4db038c"
+    },
+    {
+      "original": "data/raw/pretrain.txt",
+      "archived": "archive/member-B-2026-10/data/raw/pretrain.txt",
+      "bytes": 5322083,
+      "sha256": "d1a5f578ed961ee0402e75c8b4eaaf7efac4ae7eb440c11c7d782763ede28e26"
+    },
+    {
+      "original": "docs/training.md",
+      "archived": "archive/member-B-2026-10/docs/training.md",
+      "bytes": 4511,
+      "sha256": "be5ddb3d1ce8df15998901fb8fd0e06f64d19b8f134a5cc4fed92eccb656b6a3"
+    },
+    {
+      "original": "src/training/__init__.py",
+      "archived": "archive/member-B-2026-10/src/training/__init__.py",
+      "bytes": 84,
+      "sha256": "09daa90a3c3cd52128d8f55be0137bffad852457f41c1c08e26de75f8f41678e"
+    },
+    {
+      "original": "src/training/checkpoint.py",
+      "archived": "archive/member-B-2026-10/src/training/checkpoint.py",
+      "bytes": 10312,
+      "sha256": "de3c9cb194d20eded694d238fc05d6bf4ef04ffd75ac6d485450938a75be3af7"
+    },
+    {
+      "original": "src/training/dataset.py",
+      "archived": "archive/member-B-2026-10/src/training/dataset.py",
+      "bytes": 8285,
+      "sha256": "83021534e07c69f8ee27835560dc7129cf6420bcdc8acc732ee71b62893f9ff8"
+    },
+    {
+      "original": "src/training/evaluate.py",
+      "archived": "archive/member-B-2026-10/src/training/evaluate.py",
+      "bytes": 4586,
+      "sha256": "cda5585722d2733fdf55f8e2877f0880f278a14faf32829cd77105444d21f340"
+    },
+    {
+      "original": "src/training/finetune.py",
+      "archived": "archive/member-B-2026-10/src/training/finetune.py",
+      "bytes": 7484,
+      "sha256": "c0ac28d3a4e74f3baf5391f90d6e8ea6100e0ea550e5f0d288a1ce4f5e36abf1"
+    },
+    {
+      "original": "src/training/train.py",
+      "archived": "archive/member-B-2026-10/src/training/train.py",
+      "bytes": 12497,
+      "sha256": "9f863bd573f1352c9ec2c48f75c3f20be03e7ec34883409dd171a41ef34c076c"
+    },
+    {
+      "original": "tests/test_dataset.py",
+      "archived": "archive/member-B-2026-10/tests/test_dataset.py",
+      "bytes": 3721,
+      "sha256": "b48622ba1712639535483de0deae015d7e14cae9ebb531366b69031d8da6732a"
+    }
+  ]
+}

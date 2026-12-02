@@ -1,0 +1,1387 @@
+{
+  "created_at": "2026-12-01T14:52:50.845888+08:00",
+  "protocol": {
+    "seed": 42,
+    "documents": [
+      8,
+      32,
+      64
+    ],
+    "widths": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "batch_size": 16,
+    "build_repeats": 3,
+    "warmup_batches": 5,
+    "rounds": 9,
+    "batches_per_round": 32,
+    "torch_threads": 1,
+    "device": "cpu",
+    "memory_budget_bytes": 268435456,
+    "timing": "CPU perf_counter_ns; JSON parsing/tokenization/random-plan generation/I/O/plotting outside measured intervals",
+    "build_timing": "representation construction from shared immutable pre-tokenized documents; common corpus encoding excluded",
+    "storage": "unique retained token tensor storage only; excludes Python metadata, process RSS, and temporary batches",
+    "materialized": "separate independent int64 x and y copies; no views retained as windows",
+    "sampling": "uniform document then uniform valid start, matching production; each round has a fresh precomputed plan shared by both stores"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.7.1+cu128",
+    "system": "Windows",
+    "release": "11",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD"
+  },
+  "inputs": {
+    "train_path": "data\\prepared\\stories\\train.jsonl",
+    "hashes": {
+      "train": "d368584906afa60c8cc28f23ab7f8ebfd159a05c7fb3387ea622c4bb06634b56",
+      "tokenizer": "efe2f40528e12f31b4fde98cd93b8c98140f053d19e4e5b423c8e98ee77811d1"
+    },
+    "selected": [
+      {
+        "id": "story-4ac680da88f87f4de9b1",
+        "characters": 765
+      },
+      {
+        "id": "story-1775f14d4c228e583516",
+        "characters": 761
+      },
+      {
+        "id": "story-6ff89f335ec6cc3a82f3",
+        "characters": 835
+      },
+      {
+        "id": "story-3601082bdcc1d2b50a39",
+        "characters": 599
+      },
+      {
+        "id": "story-442a69b1aac571ff1f9d",
+        "characters": 966
+      },
+      {
+        "id": "story-a842e8c92b9c7c4f285d",
+        "characters": 617
+      },
+      {
+        "id": "story-0ff1aebb407b4828fa9a",
+        "characters": 589
+      },
+      {
+        "id": "story-7ad082b2135aeebf22c8",
+        "characters": 837
+      },
+      {
+        "id": "story-10cd878186a7b86042f2",
+        "characters": 782
+      },
+      {
+        "id": "story-77b92aa6d1b475b1104f",
+        "characters": 938
+      },
+      {
+        "id": "story-3539d7577927e95bb4ef",
+        "characters": 632
+      },
+      {
+        "id": "story-db0e9f57051f432751d7",
+        "characters": 381
+      },
+      {
+        "id": "story-c366647368467d86a569",
+        "characters": 922
+      },
+      {
+        "id": "story-55341585eb112facc128",
+        "characters": 830
+      },
+      {
+        "id": "story-8b54c361437cf86ff45a",
+        "characters": 1134
+      },
+      {
+        "id": "story-b711732de4aeffd92570",
+        "characters": 602
+      },
+      {
+        "id": "story-0765c6f95bb92631e71e",
+        "characters": 647
+      },
+      {
+        "id": "story-b12388680f499d3c5388",
+        "characters": 815
+      },
+      {
+        "id": "story-677038eca7b679dcedd6",
+        "characters": 1072
+      },
+      {
+        "id": "story-bc6447088491773bfe08",
+        "characters": 1058
+      },
+      {
+        "id": "story-901470b857d1cb235404",
+        "characters": 782
+      },
+      {
+        "id": "story-c23aef78d8d12dc078de",
+        "characters": 472
+      },
+      {
+        "id": "story-9018d6d460a9c036856a",
+        "characters": 524
+      },
+      {
+        "id": "story-1122fa7a4342df0b8721",
+        "characters": 379
+      },
+      {
+        "id": "story-968231ea709530357f64",
+        "characters": 708
+      },
+      {
+        "id": "story-a243d5d4102000dbc5e0",
+        "characters": 904
+      },
+      {
+        "id": "story-b6253a786f809e62893d",
+        "characters": 880
+      },
+      {
+        "id": "story-9bc0873ce7e9b34e1df4",
+        "characters": 562
+      },
+      {
+        "id": "story-24d5fe811e08bc45d8fc",
+        "characters": 716
+      },
+      {
+        "id": "story-bc2b1a1dd75f04da5829",
+        "characters": 646
+      },
+      {
+        "id": "story-54208564a34c0d733060",
+        "characters": 504
+      },
+      {
+        "id": "story-2ee2e5978816bc4500ea",
+        "characters": 566
+      },
+      {
+        "id": "story-0239ea29b4d9bd0aa7f7",
+        "characters": 809
+      },
+      {
+        "id": "story-4b97519d25ba71f79978",
+        "characters": 2303
+      },
+      {
+        "id": "story-f6b42173f933fe72056e",
+        "characters": 856
+      },
+      {
+        "id": "story-2060ad33931271c9f6ef",
+        "characters": 1139
+      },
+      {
+        "id": "story-5e9b2f208357f47c9f0a",
+        "characters": 702
+      },
+      {
+        "id": "story-4a9576173f6c9f2d4da4",
+        "characters": 680
+      },
+      {
+        "id": "story-aea8d5a54afffe4fd448",
+        "characters": 890
+      },
+      {
+        "id": "story-b64194319370c85936be",
+        "characters": 960
+      },
+      {
+        "id": "story-2c6035e84dfde2ef0355",
+        "characters": 763
+      },
+      {
+        "id": "story-0b8894fe52d4dcd026aa",
+        "characters": 667
+      },
+      {
+        "id": "story-a6a0ccb5f0f2f035d374",
+        "characters": 612
+      },
+      {
+        "id": "story-0a230ac057e867d6567a",
+        "characters": 685
+      },
+      {
+        "id": "story-137d0fe0ab9e3f519735",
+        "characters": 910
+      },
+      {
+        "id": "story-795bb33509bfee119501",
+        "characters": 893
+      },
+      {
+        "id": "story-073ad6a0fdde1885d5d6",
+        "characters": 930
+      },
+      {
+        "id": "story-e47209031904889f481a",
+        "characters": 820
+      },
+      {
+        "id": "story-f748a01b4e25e953c136",
+        "characters": 1221
+      },
+      {
+        "id": "story-842f018fdd000c7447ff",
+        "characters": 2112
+      },
+      {
+        "id": "story-b946ed2ee500e0824b7c",
+        "characters": 1184
+      },
+      {
+        "id": "story-fa7887dd6fcc2dd28f10",
+        "characters": 1594
+      },
+      {
+        "id": "story-9a6844f29eca9c22fbc5",
+        "characters": 798
+      },
+      {
+        "id": "story-8745b66628bb767ddded",
+        "characters": 738
+      },
+      {
+        "id": "story-509c295ce67a1dcec2b7",
+        "characters": 609
+      },
+      {
+        "id": "story-4d91adab0f70b349f017",
+        "characters": 956
+      },
+      {
+        "id": "story-fb9419e59df0fd2ce40d",
+        "characters": 1382
+      },
+      {
+        "id": "story-65a95918a3ded409d184",
+        "characters": 537
+      },
+      {
+        "id": "story-01a15aa6b352b6bae5f2",
+        "characters": 617
+      },
+      {
+        "id": "story-e18beeb2deca6d94b9ad",
+        "characters": 863
+      },
+      {
+        "id": "story-d8e03ed6488fe789bed6",
+        "characters": 1316
+      },
+      {
+        "id": "story-eb836c139883870c104f",
+        "characters": 627
+      },
+      {
+        "id": "story-5ba45524e19c51095f60",
+        "characters": 691
+      },
+      {
+        "id": "story-3a071c706e25f21cb6db",
+        "characters": 715
+      }
+    ]
+  },
+  "common_encoding_seconds": 0.009700500057078898,
+  "script_sha256": "738b9af1c62c12c68aed94dd963a31e3bc469fb319dfc00f752047f2a2cd72cb",
+  "cases": [
+    {
+      "documents": 8,
+      "width": 64,
+      "corpus_tokens": 5969,
+      "windows": 5457,
+      "materialized_estimate_bytes": 5587968,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 47752,
+        "materialized": 5587968
+      },
+      "batch_transient_token_bytes": 16384,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            8.78e-05,
+            0.0001147,
+            0.0001323
+          ],
+          "median_seconds": 0.0001147,
+          "min_seconds": 8.78e-05,
+          "max_seconds": 0.0001323,
+          "p25_seconds": 0.00010125,
+          "p75_seconds": 0.0001235
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0023774,
+            0.0011164,
+            0.002179
+          ],
+          "median_seconds": 0.002179,
+          "min_seconds": 0.0011164,
+          "max_seconds": 0.0023774,
+          "p25_seconds": 0.0016477,
+          "p75_seconds": 0.0022782
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000581784375,
+            0.000577484375,
+            0.000572925,
+            0.00057680625,
+            0.000572928125,
+            0.000588140625,
+            0.000574490625,
+            0.000570353125,
+            0.000587509375
+          ],
+          "median_seconds": 0.00057680625,
+          "min_seconds": 0.000570353125,
+          "max_seconds": 0.000588140625,
+          "p25_seconds": 0.000572928125,
+          "p75_seconds": 0.000581784375
+        },
+        "materialized": {
+          "raw_seconds": [
+            4.225625e-05,
+            3.7825e-05,
+            4.5446875e-05,
+            3.7546875e-05,
+            4.0096875e-05,
+            3.899375e-05,
+            4.3834375e-05,
+            4.106875e-05,
+            4.3509375e-05
+          ],
+          "median_seconds": 4.106875e-05,
+          "min_seconds": 3.7546875e-05,
+          "max_seconds": 4.5446875e-05,
+          "p25_seconds": 3.899375e-05,
+          "p75_seconds": 4.3509375e-05
+        }
+      },
+      "sampling_plan_sha256": "bcd0b738c288d214d23c4c74da2059f4206ff0682c99abff64252922ac85f9c4",
+      "correctness": {
+        "boundary_pairs": 16,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 117.02060646674485,
+      "batch_ratio_lazy_over_materialized": 14.044894232232537
+    },
+    {
+      "documents": 8,
+      "width": 128,
+      "corpus_tokens": 5969,
+      "windows": 4945,
+      "materialized_estimate_bytes": 10127360,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 47752,
+        "materialized": 10127360
+      },
+      "batch_transient_token_bytes": 32768,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            6.65e-05,
+            0.0001172,
+            9.8e-05
+          ],
+          "median_seconds": 9.8e-05,
+          "min_seconds": 6.65e-05,
+          "max_seconds": 0.0001172,
+          "p25_seconds": 8.225e-05,
+          "p75_seconds": 0.0001076
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0043584,
+            0.0017455,
+            0.0029844
+          ],
+          "median_seconds": 0.0029844,
+          "min_seconds": 0.0017455,
+          "max_seconds": 0.0043584,
+          "p25_seconds": 0.00236495,
+          "p75_seconds": 0.0036714
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000738840625,
+            0.00059949375,
+            0.000612765625,
+            0.0006061375,
+            0.00059119375,
+            0.000605571875,
+            0.000608034375,
+            0.000604209375,
+            0.000600453125
+          ],
+          "median_seconds": 0.000605571875,
+          "min_seconds": 0.00059119375,
+          "max_seconds": 0.000738840625,
+          "p25_seconds": 0.000600453125,
+          "p75_seconds": 0.000608034375
+        },
+        "materialized": {
+          "raw_seconds": [
+            4.8609375e-05,
+            4.8053125e-05,
+            5.2265625e-05,
+            4.49e-05,
+            5.824375e-05,
+            6.4096875e-05,
+            5.1571875e-05,
+            4.9090625e-05,
+            5.108125e-05
+          ],
+          "median_seconds": 5.108125e-05,
+          "min_seconds": 4.49e-05,
+          "max_seconds": 6.4096875e-05,
+          "p25_seconds": 4.8609375e-05,
+          "p75_seconds": 5.2265625e-05
+        }
+      },
+      "sampling_plan_sha256": "12d7951c5dfb602187ceb402c0934d9b4024bdedf1c0c047b3ce9d5b3a299201",
+      "correctness": {
+        "boundary_pairs": 16,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 212.0824258669794,
+      "batch_ratio_lazy_over_materialized": 11.855071577144257
+    },
+    {
+      "documents": 8,
+      "width": 256,
+      "corpus_tokens": 5969,
+      "windows": 3921,
+      "materialized_estimate_bytes": 16060416,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 47752,
+        "materialized": 16060416
+      },
+      "batch_transient_token_bytes": 65536,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            7.31e-05,
+            0.0001305,
+            9.98e-05
+          ],
+          "median_seconds": 9.98e-05,
+          "min_seconds": 7.31e-05,
+          "max_seconds": 0.0001305,
+          "p25_seconds": 8.645e-05,
+          "p75_seconds": 0.00011515000000000001
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0037267,
+            0.0020766,
+            0.0039182
+          ],
+          "median_seconds": 0.0037267,
+          "min_seconds": 0.0020766,
+          "max_seconds": 0.0039182,
+          "p25_seconds": 0.00290165,
+          "p75_seconds": 0.00382245
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000585390625,
+            0.0005715625,
+            0.00058064375,
+            0.00058438125,
+            0.000579321875,
+            0.000571278125,
+            0.000577575,
+            0.000574109375,
+            0.000580821875
+          ],
+          "median_seconds": 0.000579321875,
+          "min_seconds": 0.000571278125,
+          "max_seconds": 0.000585390625,
+          "p25_seconds": 0.000574109375,
+          "p75_seconds": 0.000580821875
+        },
+        "materialized": {
+          "raw_seconds": [
+            5.188125e-05,
+            5.1578125e-05,
+            5.2084375e-05,
+            4.898125e-05,
+            5.1125e-05,
+            4.7459375e-05,
+            5.1153125e-05,
+            4.8859375e-05,
+            5.2265625e-05
+          ],
+          "median_seconds": 5.1153125e-05,
+          "min_seconds": 4.7459375e-05,
+          "max_seconds": 5.2265625e-05,
+          "p25_seconds": 4.898125e-05,
+          "p75_seconds": 5.188125e-05
+        }
+      },
+      "sampling_plan_sha256": "a81d3744a215a358ed81264dab7626a5bda401444f30760a62f6baf4ed9ecabe",
+      "correctness": {
+        "boundary_pairs": 16,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 336.32970346791757,
+      "batch_ratio_lazy_over_materialized": 11.325248946178753
+    },
+    {
+      "documents": 8,
+      "width": 512,
+      "corpus_tokens": 5969,
+      "windows": 1873,
+      "materialized_estimate_bytes": 15343616,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 47752,
+        "materialized": 15343616
+      },
+      "batch_transient_token_bytes": 131072,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            7.09e-05,
+            0.0001282,
+            0.0001562
+          ],
+          "median_seconds": 0.0001282,
+          "min_seconds": 7.09e-05,
+          "max_seconds": 0.0001562,
+          "p25_seconds": 9.955000000000001e-05,
+          "p75_seconds": 0.0001422
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0038598,
+            0.0020531,
+            0.0039071
+          ],
+          "median_seconds": 0.0038598,
+          "min_seconds": 0.0020531,
+          "max_seconds": 0.0039071,
+          "p25_seconds": 0.0029564500000000002,
+          "p75_seconds": 0.00388345
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.0006202375,
+            0.00061696875,
+            0.000639265625,
+            0.000620809375,
+            0.000612365625,
+            0.000611,
+            0.00060518125,
+            0.000614359375,
+            0.000606221875
+          ],
+          "median_seconds": 0.000614359375,
+          "min_seconds": 0.00060518125,
+          "max_seconds": 0.000639265625,
+          "p25_seconds": 0.000611,
+          "p75_seconds": 0.0006202375
+        },
+        "materialized": {
+          "raw_seconds": [
+            7.0765625e-05,
+            6.5309375e-05,
+            7.1421875e-05,
+            6.349375e-05,
+            6.6003125e-05,
+            6.1453125e-05,
+            7.1590625e-05,
+            6.2496875e-05,
+            6.9278125e-05
+          ],
+          "median_seconds": 6.6003125e-05,
+          "min_seconds": 6.1453125e-05,
+          "max_seconds": 7.1590625e-05,
+          "p25_seconds": 6.349375e-05,
+          "p75_seconds": 7.0765625e-05
+        }
+      },
+      "sampling_plan_sha256": "3d63e7cb8b17a69ebfd70c1b3d7e3269f0d6b1436a8ea18130d46368614f3c2f",
+      "correctness": {
+        "boundary_pairs": 16,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 321.3188138716703,
+      "batch_ratio_lazy_over_materialized": 9.308034657449932
+    },
+    {
+      "documents": 32,
+      "width": 64,
+      "corpus_tokens": 23425,
+      "windows": 21377,
+      "materialized_estimate_bytes": 21890048,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 187400,
+        "materialized": 21890048
+      },
+      "batch_transient_token_bytes": 16384,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.000122,
+            0.0001704,
+            0.0001823
+          ],
+          "median_seconds": 0.0001704,
+          "min_seconds": 0.000122,
+          "max_seconds": 0.0001823,
+          "p25_seconds": 0.0001462,
+          "p75_seconds": 0.00017635
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0050323,
+            0.0036128,
+            0.0060809
+          ],
+          "median_seconds": 0.0050323,
+          "min_seconds": 0.0036128,
+          "max_seconds": 0.0060809,
+          "p25_seconds": 0.00432255,
+          "p75_seconds": 0.0055566
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000571721875,
+            0.000567290625,
+            0.00057765,
+            0.0005724,
+            0.00057194375,
+            0.00057531875,
+            0.000574615625,
+            0.00058374375,
+            0.000576634375
+          ],
+          "median_seconds": 0.000574615625,
+          "min_seconds": 0.000567290625,
+          "max_seconds": 0.00058374375,
+          "p25_seconds": 0.00057194375,
+          "p75_seconds": 0.000576634375
+        },
+        "materialized": {
+          "raw_seconds": [
+            4.000625e-05,
+            3.9725e-05,
+            4.26625e-05,
+            3.9746875e-05,
+            3.9146875e-05,
+            4.041875e-05,
+            4.2359375e-05,
+            3.999375e-05,
+            4.0221875e-05
+          ],
+          "median_seconds": 4.000625e-05,
+          "min_seconds": 3.9146875e-05,
+          "max_seconds": 4.26625e-05,
+          "p25_seconds": 3.9746875e-05,
+          "p75_seconds": 4.041875e-05
+        }
+      },
+      "sampling_plan_sha256": "0ce99bdf4e28b0062055fcbe094ec7c5cd4ddc8df0bba6ed56830d107162a80e",
+      "correctness": {
+        "boundary_pairs": 64,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 116.80922091782284,
+      "batch_ratio_lazy_over_materialized": 14.363146383377597
+    },
+    {
+      "documents": 32,
+      "width": 128,
+      "corpus_tokens": 23425,
+      "windows": 19329,
+      "materialized_estimate_bytes": 39585792,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 187400,
+        "materialized": 39585792
+      },
+      "batch_transient_token_bytes": 32768,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0001248,
+            0.0001933,
+            0.0002228
+          ],
+          "median_seconds": 0.0001933,
+          "min_seconds": 0.0001248,
+          "max_seconds": 0.0002228,
+          "p25_seconds": 0.00015905,
+          "p75_seconds": 0.00020805
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0195222,
+            0.0058961,
+            0.010965
+          ],
+          "median_seconds": 0.010965,
+          "min_seconds": 0.0058961,
+          "max_seconds": 0.0195222,
+          "p25_seconds": 0.00843055,
+          "p75_seconds": 0.0152436
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000627415625,
+            0.000638959375,
+            0.000607246875,
+            0.00062261875,
+            0.00061186875,
+            0.000644109375,
+            0.000617028125,
+            0.00060508125,
+            0.001357803125
+          ],
+          "median_seconds": 0.00062261875,
+          "min_seconds": 0.00060508125,
+          "max_seconds": 0.001357803125,
+          "p25_seconds": 0.00061186875,
+          "p75_seconds": 0.000638959375
+        },
+        "materialized": {
+          "raw_seconds": [
+            5.545625e-05,
+            5.0175e-05,
+            4.905e-05,
+            4.9546875e-05,
+            5.134375e-05,
+            5.0053125e-05,
+            5.209375e-05,
+            5.0384375e-05,
+            0.000154684375
+          ],
+          "median_seconds": 5.0384375e-05,
+          "min_seconds": 4.905e-05,
+          "max_seconds": 0.000154684375,
+          "p25_seconds": 5.0053125e-05,
+          "p75_seconds": 5.209375e-05
+        }
+      },
+      "sampling_plan_sha256": "e2818982570b100fe0c81c0786e43698c5f3ee8583733819775500a34601fea9",
+      "correctness": {
+        "boundary_pairs": 64,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 211.23688367129137,
+      "batch_ratio_lazy_over_materialized": 12.357377659244555
+    },
+    {
+      "documents": 32,
+      "width": 256,
+      "corpus_tokens": 23425,
+      "windows": 15233,
+      "materialized_estimate_bytes": 62394368,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 187400,
+        "materialized": 62394368
+      },
+      "batch_transient_token_bytes": 65536,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0001261,
+            0.0001682,
+            0.0001827
+          ],
+          "median_seconds": 0.0001682,
+          "min_seconds": 0.0001261,
+          "max_seconds": 0.0001827,
+          "p25_seconds": 0.00014715,
+          "p75_seconds": 0.00017545
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0355268,
+            0.0082546,
+            0.0132983
+          ],
+          "median_seconds": 0.0132983,
+          "min_seconds": 0.0082546,
+          "max_seconds": 0.0355268,
+          "p25_seconds": 0.01077645,
+          "p75_seconds": 0.024412549999999998
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000589846875,
+            0.00060381875,
+            0.00058585,
+            0.00057050625,
+            0.000573771875,
+            0.00061115625,
+            0.0005924,
+            0.00059181875,
+            0.000606415625
+          ],
+          "median_seconds": 0.00059181875,
+          "min_seconds": 0.00057050625,
+          "max_seconds": 0.00061115625,
+          "p25_seconds": 0.00058585,
+          "p75_seconds": 0.00060381875
+        },
+        "materialized": {
+          "raw_seconds": [
+            5.694375e-05,
+            5.4815625e-05,
+            5.37875e-05,
+            5.1171875e-05,
+            5.58e-05,
+            5.5390625e-05,
+            5.920625e-05,
+            5.7190625e-05,
+            5.76e-05
+          ],
+          "median_seconds": 5.58e-05,
+          "min_seconds": 5.1171875e-05,
+          "max_seconds": 5.920625e-05,
+          "p25_seconds": 5.4815625e-05,
+          "p75_seconds": 5.7190625e-05
+        }
+      },
+      "sampling_plan_sha256": "68c2039b82681e504b51ac5472eb052eaa7e98b6499d947307c500b9feaa0d09",
+      "correctness": {
+        "boundary_pairs": 64,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 332.9475346851654,
+      "batch_ratio_lazy_over_materialized": 10.606070788530465
+    },
+    {
+      "documents": 32,
+      "width": 512,
+      "corpus_tokens": 23425,
+      "windows": 7357,
+      "materialized_estimate_bytes": 60268544,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 187400,
+        "materialized": 60268544
+      },
+      "batch_transient_token_bytes": 131072,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0001247,
+            0.0002108,
+            0.0002224
+          ],
+          "median_seconds": 0.0002108,
+          "min_seconds": 0.0001247,
+          "max_seconds": 0.0002224,
+          "p25_seconds": 0.00016774999999999998,
+          "p75_seconds": 0.0002166
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0141062,
+            0.0081544,
+            0.0140865
+          ],
+          "median_seconds": 0.0140865,
+          "min_seconds": 0.0081544,
+          "max_seconds": 0.0141062,
+          "p25_seconds": 0.01112045,
+          "p75_seconds": 0.01409635
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000575059375,
+            0.000573559375,
+            0.00058574375,
+            0.0005634375,
+            0.0005619125,
+            0.000565146875,
+            0.000559009375,
+            0.000567540625,
+            0.000559809375
+          ],
+          "median_seconds": 0.000565146875,
+          "min_seconds": 0.000559009375,
+          "max_seconds": 0.00058574375,
+          "p25_seconds": 0.0005619125,
+          "p75_seconds": 0.000573559375
+        },
+        "materialized": {
+          "raw_seconds": [
+            6.1421875e-05,
+            6.3046875e-05,
+            6.735625e-05,
+            6.0975e-05,
+            6.3059375e-05,
+            6.0321875e-05,
+            6.3796875e-05,
+            6.0653125e-05,
+            6.4728125e-05
+          ],
+          "median_seconds": 6.3046875e-05,
+          "min_seconds": 6.0321875e-05,
+          "max_seconds": 6.735625e-05,
+          "p25_seconds": 6.0975e-05,
+          "p75_seconds": 6.3796875e-05
+        }
+      },
+      "sampling_plan_sha256": "f83b6fe30507c7d0c0ffc43ff58d14c35f24d5cc8e4c0e3b5e122499233fb3ef",
+      "correctness": {
+        "boundary_pairs": 60,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 321.60375667022413,
+      "batch_ratio_lazy_over_materialized": 8.963915737298635
+    },
+    {
+      "documents": 64,
+      "width": 64,
+      "corpus_tokens": 54004,
+      "windows": 49908,
+      "materialized_estimate_bytes": 51105792,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 432032,
+        "materialized": 51105792
+      },
+      "batch_transient_token_bytes": 16384,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0002567,
+            0.0002838,
+            0.0002806
+          ],
+          "median_seconds": 0.0002806,
+          "min_seconds": 0.0002567,
+          "max_seconds": 0.0002838,
+          "p25_seconds": 0.00026865,
+          "p75_seconds": 0.00028220000000000003
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0119696,
+            0.0088256,
+            0.011861
+          ],
+          "median_seconds": 0.011861,
+          "min_seconds": 0.0088256,
+          "max_seconds": 0.0119696,
+          "p25_seconds": 0.0103433,
+          "p75_seconds": 0.0119153
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.000578278125,
+            0.000573834375,
+            0.00057923125,
+            0.000590709375,
+            0.000562240625,
+            0.00055906875,
+            0.000571515625,
+            0.00061278125,
+            0.00061406875
+          ],
+          "median_seconds": 0.000578278125,
+          "min_seconds": 0.00055906875,
+          "max_seconds": 0.00061406875,
+          "p25_seconds": 0.000571515625,
+          "p75_seconds": 0.000590709375
+        },
+        "materialized": {
+          "raw_seconds": [
+            4.219375e-05,
+            4.1596875e-05,
+            4.4271875e-05,
+            4.275e-05,
+            4.3134375e-05,
+            4.231875e-05,
+            4.2915625e-05,
+            4.2903125e-05,
+            4.45875e-05
+          ],
+          "median_seconds": 4.2903125e-05,
+          "min_seconds": 4.1596875e-05,
+          "max_seconds": 4.45875e-05,
+          "p25_seconds": 4.231875e-05,
+          "p75_seconds": 4.3134375e-05
+        }
+      },
+      "sampling_plan_sha256": "7eb10fb89b743afeddff65432f6ef309b94531f6defbae896a194ae6b559d808",
+      "correctness": {
+        "boundary_pairs": 128,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 118.2916820976224,
+      "batch_ratio_lazy_over_materialized": 13.478694733775221
+    },
+    {
+      "documents": 64,
+      "width": 128,
+      "corpus_tokens": 54004,
+      "windows": 45812,
+      "materialized_estimate_bytes": 93822976,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 432032,
+        "materialized": 93822976
+      },
+      "batch_transient_token_bytes": 32768,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0002639,
+            0.0002689,
+            0.0002679
+          ],
+          "median_seconds": 0.0002679,
+          "min_seconds": 0.0002639,
+          "max_seconds": 0.0002689,
+          "p25_seconds": 0.0002659,
+          "p75_seconds": 0.0002684
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0339695,
+            0.0138053,
+            0.0209885
+          ],
+          "median_seconds": 0.0209885,
+          "min_seconds": 0.0138053,
+          "max_seconds": 0.0339695,
+          "p25_seconds": 0.0173969,
+          "p75_seconds": 0.027479
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.00058420625,
+            0.0005860125,
+            0.00058461875,
+            0.000584034375,
+            0.000595896875,
+            0.000587334375,
+            0.0005857625,
+            0.000588746875,
+            0.0005863375
+          ],
+          "median_seconds": 0.0005860125,
+          "min_seconds": 0.000584034375,
+          "max_seconds": 0.000595896875,
+          "p25_seconds": 0.00058461875,
+          "p75_seconds": 0.000587334375
+        },
+        "materialized": {
+          "raw_seconds": [
+            5.114375e-05,
+            4.88625e-05,
+            5.1134375e-05,
+            4.8065625e-05,
+            5.376875e-05,
+            5.0021875e-05,
+            5.248125e-05,
+            4.8421875e-05,
+            5.1346875e-05
+          ],
+          "median_seconds": 5.1134375e-05,
+          "min_seconds": 4.8065625e-05,
+          "max_seconds": 5.376875e-05,
+          "p25_seconds": 4.88625e-05,
+          "p75_seconds": 5.1346875e-05
+        }
+      },
+      "sampling_plan_sha256": "5c61ba997f00bf718a1b3ca5aff25b2159cacb47c9578b55d610110ea5913276",
+      "correctness": {
+        "boundary_pairs": 128,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 217.1667283904896,
+      "batch_ratio_lazy_over_materialized": 11.46024567622074
+    },
+    {
+      "documents": 64,
+      "width": 256,
+      "corpus_tokens": 54004,
+      "windows": 37620,
+      "materialized_estimate_bytes": 154091520,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 432032,
+        "materialized": 154091520
+      },
+      "batch_transient_token_bytes": 65536,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0002167,
+            0.0003331,
+            0.0003094
+          ],
+          "median_seconds": 0.0003094,
+          "min_seconds": 0.0002167,
+          "max_seconds": 0.0003331,
+          "p25_seconds": 0.00026305,
+          "p75_seconds": 0.00032125000000000003
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0769473,
+            0.0321375,
+            0.0322475
+          ],
+          "median_seconds": 0.0322475,
+          "min_seconds": 0.0321375,
+          "max_seconds": 0.0769473,
+          "p25_seconds": 0.0321925,
+          "p75_seconds": 0.0545974
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.00060628125,
+            0.000612878125,
+            0.000610990625,
+            0.00062894375,
+            0.000633803125,
+            0.000654178125,
+            0.00060364375,
+            0.000952365625,
+            0.000598996875
+          ],
+          "median_seconds": 0.000612878125,
+          "min_seconds": 0.000598996875,
+          "max_seconds": 0.000952365625,
+          "p25_seconds": 0.00060628125,
+          "p75_seconds": 0.000633803125
+        },
+        "materialized": {
+          "raw_seconds": [
+            5.7934375e-05,
+            5.8753125e-05,
+            6.1584375e-05,
+            6.0484375e-05,
+            8.9725e-05,
+            8.179375e-05,
+            6.38875e-05,
+            8.1309375e-05,
+            5.6459375e-05
+          ],
+          "median_seconds": 6.1584375e-05,
+          "min_seconds": 5.6459375e-05,
+          "max_seconds": 8.9725e-05,
+          "p25_seconds": 5.8753125e-05,
+          "p75_seconds": 8.1309375e-05
+        }
+      },
+      "sampling_plan_sha256": "05591c880a18707e929b0e15a80c45fe13a8ab04086a14d7ac786d05a9b7cb16",
+      "correctness": {
+        "boundary_pairs": 128,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 356.6669135619584,
+      "batch_ratio_lazy_over_materialized": 9.951844522250976
+    },
+    {
+      "documents": 64,
+      "width": 512,
+      "corpus_tokens": 54004,
+      "windows": 21552,
+      "materialized_estimate_bytes": 176553984,
+      "status": "measured",
+      "token_storage_bytes": {
+        "lazy": 432032,
+        "materialized": 176553984
+      },
+      "batch_transient_token_bytes": 131072,
+      "build": {
+        "lazy": {
+          "raw_seconds": [
+            0.0002128,
+            0.0002498,
+            0.0002607
+          ],
+          "median_seconds": 0.0002498,
+          "min_seconds": 0.0002128,
+          "max_seconds": 0.0002607,
+          "p25_seconds": 0.00023129999999999998,
+          "p75_seconds": 0.00025525
+        },
+        "materialized": {
+          "raw_seconds": [
+            0.0536108,
+            0.0362263,
+            0.0419421
+          ],
+          "median_seconds": 0.0419421,
+          "min_seconds": 0.0362263,
+          "max_seconds": 0.0536108,
+          "p25_seconds": 0.0390842,
+          "p75_seconds": 0.04777645
+        }
+      },
+      "batch": {
+        "lazy": {
+          "raw_seconds": [
+            0.00056475,
+            0.000562759375,
+            0.00056083125,
+            0.000570115625,
+            0.00056239375,
+            0.000563025,
+            0.000562421875,
+            0.000565378125,
+            0.000566290625
+          ],
+          "median_seconds": 0.000563025,
+          "min_seconds": 0.00056083125,
+          "max_seconds": 0.000570115625,
+          "p25_seconds": 0.000562421875,
+          "p75_seconds": 0.000565378125
+        },
+        "materialized": {
+          "raw_seconds": [
+            6.63875e-05,
+            6.673125e-05,
+            6.96125e-05,
+            7.6984375e-05,
+            6.711875e-05,
+            6.4096875e-05,
+            7.151875e-05,
+            7.86375e-05,
+            6.684375e-05
+          ],
+          "median_seconds": 6.711875e-05,
+          "min_seconds": 6.4096875e-05,
+          "max_seconds": 7.86375e-05,
+          "p25_seconds": 6.673125e-05,
+          "p75_seconds": 7.151875e-05
+        }
+      },
+      "sampling_plan_sha256": "d3c50476be81286821dea1ae58cc4198c85c97587c3dc7bfa8882d280c8b90f8",
+      "correctness": {
+        "boundary_pairs": 124,
+        "random_pairs": 4608,
+        "production_batches": 5,
+        "integer_equality": true,
+        "document_crossing": false
+      },
+      "storage_ratio_materialized_over_lazy": 408.65950670320717,
+      "batch_ratio_lazy_over_materialized": 8.3884905484682
+    }
+  ],
+  "full_train_projection": [
+    {
+      "width": 64,
+      "windows": 14469663,
+      "lazy_token_bytes": 124973304,
+      "materialized_xy_bytes": 14816934912,
+      "compact_shared_xy_window_bytes": 7524224760,
+      "measured": false
+    },
+    {
+      "width": 128,
+      "windows": 13317663,
+      "lazy_token_bytes": 124973304,
+      "materialized_xy_bytes": 27274573824,
+      "compact_shared_xy_window_bytes": 13743828216,
+      "measured": false
+    },
+    {
+      "width": 256,
+      "windows": 11013663,
+      "lazy_token_bytes": 124973304,
+      "materialized_xy_bytes": 45111963648,
+      "compact_shared_xy_window_bytes": 22644091128,
+      "measured": false
+    },
+    {
+      "width": 512,
+      "windows": 6449538,
+      "lazy_token_bytes": 124973304,
+      "materialized_xy_bytes": 52834615296,
+      "compact_shared_xy_window_bytes": 26468903952,
+      "measured": false
+    }
+  ],
+  "input_hashes_unchanged": true,
+  "final_test_used": false,
+  "gpu_training_run": false
+}

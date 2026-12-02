@@ -1,0 +1,62 @@
+{
+  "step": 5000,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Every day she would go to the market with her family. One day, the package was almost full of fun things and she was very excited. But when she wanted to go on a trip, she noticed a beautiful spot in the sunshine. \nEmma was so excited and she ran to it. \"Look at the stars!\" she said. Her parents thought the market was very pretty for her. \nAs they walked back "
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " Every day she would go to the market with her mommy and daddy. One day, Lily's mommy asked her to buy a new trip. \nLily was very excited to see what it was. She asked her mommy if she could buy the new trip to the beach. She grabbed her big bag and started to play games. \nWhen they got home, Lily ran around with her mommy and daddy. They saw a big "
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " They saw many things in the sky. They liked to look at it. They saw a big hill with many animals. It was blue. Lily said, \"Look, Ben, I can use it to find a way to make a path. It is so fun!\"\nBen and Lily decided to go to the mountain. But the tree was too big. It fell down and broke. It fell down and dropped them away. The leaves"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Mike loved to play with his toys all day long. One day he had a new friend who lived in a garden. Mike was very excited because he wanted to play with his friends.\nHe wanted to make his friend a game with his friends, but one day he decided to go to the garden. But his friend said it was okay. He told Mike that if he was okay to share his friends with "
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He had many things in his room. He was a very special mission. He drove around in the room, looking for something to eat. Suddenly, he heard a loud noise. He saw a big box in the living room. He had never seen before. It was an old man's hand and he said it was an intelligent. The man thought the man had never seen anything like it. He said that the"
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " Every day the box would go to the box and the box. Everyone was so excited to see the box. \nOne day the box was in the box with lots of colorful colors. It was so beautiful! It was so beautiful and exciting! \nThe box was so happy that it had found its own perfect thing. It was so big and special that it looked like it was for. Every day it would come a very "
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " He would watch the toy cars and trucks. One day, he was a new boy who had a big red ball. He asked his friend to play with his toys.\nThe boy said, \"Hi, can't you have a ball too?\" Tom was very excited and said, \"Yes, I want to play with it too.\"\nTom nodded and started to play with the ball. He had fun playing the ball and having fun"
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " Spike was a very wealthy. He loved to play with his toy dog and share things. One day, Spike and his dog were playing with his toy dog when Timmy got home. He accidentally broke his toy back in his car. His friend was sad because he had to keep his toy car. \nThe doctor went to the store with him, but the store was broken and his friend saw what happened. He"
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to play with her toys. One day, she felt very tired and tired. She wanted to help her mom get out of her toys.\nLily's mom saw her looking sad and asked her what was wrong. Lily said no, but she couldn't find it under the floor. So, she went to the doctor and helped her pick it up.\nLily was very happy that her mom helped her get a new "
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " Every day he would go to the market. He would take lots of things to sit there and play games. One day, he was playing in the woods when he saw something different - a big blueberry! He wanted to open it, but the captain couldn't help. He tried to open it but he was too careful not to get the safari.\nBefore he was all left, he had an idea"
+    }
+  ]
+}

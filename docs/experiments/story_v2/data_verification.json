@@ -1,0 +1,14 @@
+{
+  "all_preparation_hashes_match": true,
+  "original_v1_models_data_tokenizer_unchanged": true,
+  "training_documents": 23996,
+  "train_subset_of_original_train": true,
+  "review_rejections_absent": true,
+  "task_gold_labels_correct": true,
+  "task_groups_overlap_old_splits": 0,
+  "new_final_tasks": 50,
+  "development_final_story_id_overlap": 0,
+  "story_holdout_id_overlap_training": 0,
+  "final_model_predictions_generated": false,
+  "note": "Opening-prefix independence is audited by preparation; full semantics are not automatically certified. This verification does not execute or grade final holdout models."
+}

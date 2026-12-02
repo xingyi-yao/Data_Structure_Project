@@ -1,0 +1,62 @@
+{
+  "step": 2500,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-15b36858e3974e7416ac",
+      "prompt": "Once upon a time there was a little girl named Emma.",
+      "continuation": " Emma was very excited to go to the park with her mom and dad, but her mom and dad was tired. She saw that she had worked so dance too big and laughed.\nAs her m"
+    },
+    {
+      "id": "story-5f12c6ffabbc1f1695da",
+      "prompt": "Once there was a little girl named Lily.",
+      "continuation": " One day, she went to the park with her mom and dad. They were going to the park with her mom inside. It was very hungry and dad.\nLily was very happy and dad to"
+    },
+    {
+      "id": "story-6e4f15e6478121024397",
+      "prompt": "Lily and Ben were playing in the garden.",
+      "continuation": " The big house was sad because they were so sitting in the sky. The bird was so fast. They decided to get the bird with them down. Tom was very happy and the bi"
+    },
+    {
+      "id": "story-c76dd7483e71b55e09c0",
+      "prompt": "Once upon a time there was a really clean gun owned by a little boy named Mike.",
+      "continuation": " Mike was very happy and saw a big smile. Mike was with her friend, wanted to take Tim.\nMike was very excited and her mom said, \"Let's go inside. We can both th"
+    },
+    {
+      "id": "story-eba5f90c8298db9d858c",
+      "prompt": "Once there was a very old man.",
+      "continuation": " He was so excited to go on a special coin, so he had been something to go to the store. \nHe wanted help him to keep him to join the coin, but the many flowers."
+    },
+    {
+      "id": "story-802ca20a4254b37720ec",
+      "prompt": "Once upon a time there was a box.",
+      "continuation": " He was an elephant a dabe wanted to climb from the wind. The girl wanted to take the store, but he was always happy and bought something if he wanted to take s"
+    },
+    {
+      "id": "story-af4e51590e1218367420",
+      "prompt": "Tom was a big boy who liked to play with cars and trucks.",
+      "continuation": " One day, they were all beautiful cars of buckross with her friends. Tom was very happy and said, \"Yes, and you know why don't work on, but I see you help your "
+    },
+    {
+      "id": "story-2d60a65ca2159ffbdae4",
+      "prompt": "Once upon a time, there was a dog named Spike.",
+      "continuation": " He was an elder. Every day, Spiked to tead something bane would children. He thought a big, and a big bane sun with a nap.\nHe saw a nap big box. Spike flowers "
+    },
+    {
+      "id": "story-894fcca6ed375b658945",
+      "prompt": "Once upon a time, there was a little girl named Lily.",
+      "continuation": " She loved to run and dance and have fun. One day, Lily went to the park with her friends. She was very happy and had an idea. They only wanted to make fun a bi"
+    },
+    {
+      "id": "story-999f8ea3d35c8a14ee18",
+      "prompt": "Once there was a mule.",
+      "continuation": " He was an elephant and bear. He was very brave and he had a lot of walking out for his family. One day, he saw a little boy named Tom, a little boy named Tom. "
+    }
+  ]
+}

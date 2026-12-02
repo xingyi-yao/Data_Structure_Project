@@ -2,6 +2,8 @@ from pathlib import Path
 import os
 import tempfile
 import torch
+import hashlib
+import json
 from config import normalize_model_config
 from src.model.gpt import GPT
 from src.tokenizer import tokenizer_from_dict
@@ -9,7 +11,8 @@ from src.tokenizer import tokenizer_from_dict
 
 def save_checkpoint(path, model, tokenizer, optimizer=None, *, training_step=0,
                     validation_loss=float("inf"), best_validation_loss=None,
-                    history=None, training_config=None, data_signature=None):
+                    history=None, training_config=None, data_signature=None,
+                    stage='pretrain', parent_checkpoint=None, metadata=None):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     state = dict(model_state_dict=model.state_dict(), config=dict(model.config),
@@ -18,6 +21,8 @@ def save_checkpoint(path, model, tokenizer, optimizer=None, *, training_step=0,
                  best_validation_loss=validation_loss if best_validation_loss is None else best_validation_loss,
                  history=history or [], training_config=training_config or {},
                  data_signature=data_signature, torch_rng_state=torch.get_rng_state())
+    state.update(stage=stage, parent_checkpoint=parent_checkpoint, metadata=metadata or {},
+                 tokenizer_hash=hashlib.sha256(json.dumps(tokenizer.to_dict(), sort_keys=True).encode()).hexdigest())
     if torch.cuda.is_available():
         state["cuda_rng_states"] = torch.cuda.get_rng_state_all()
     if optimizer is not None:
