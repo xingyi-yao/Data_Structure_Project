@@ -1,0 +1,25 @@
+{
+  "role": "Supplementary post-release review, not the original frozen final acceptance.",
+  "selection": "First50 eligible original test documents, complete first sentence10..160characters; exclude all recorded/reserved prompt words and all97,434 training-document openings. No model outputs used for selection.",
+  "count": 50,
+  "training_documents": 97434,
+  "test_documents": 1000,
+  "candidate_count": 998,
+  "training_opening_overlap": 0,
+  "training_full_document_overlap": 0,
+  "previous_or_reserved_prompt_overlap": 0,
+  "prompts_sha256": "8ed6248d81e812521f8d4b37f3bbe9735ab1d48c30ee191a12e2d7bdecaa2584",
+  "model_predictions_generated": false,
+  "source_test_sha256": "278802c98bc4e99c71e9f85ccc3aaeeff273a882ca727cae7cd51a660dc06b2d",
+  "training_sha256": "765b5ed5f46046f37c6d7191095e478447063f9bf94e5dd130a6d913801b899d",
+  "checkpoint_sha256": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125",
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "base_tokens": 192,
+    "hard_tokens": 256,
+    "use_kv_cache": true
+  },
+  "caveat": "No training-document opening match does not mean every phrase is novel; sampled generation is one seed only."
+}

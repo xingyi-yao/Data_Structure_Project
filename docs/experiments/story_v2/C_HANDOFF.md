@@ -1,6 +1,6 @@
 # V2句末展示入口与C接入约定
 
-新增代码仅在B的src/training/story_generation.py。C的generate、ModelService、UI和性能入口均未修改。当前正式可用模型仍为V1；8层候选正在实验，不能提前声称升级成功。
+新增代码仅在B的src/training/story_generation.py。C的generate、ModelService、UI和性能入口均未修改。2026年12月2日用户已明确本次展示采用V1；8层候选实验已结束，未显示稳定故事改善，保留记录但不替换V1。本文件中的句末包装同样适用于V1，并非只能用于V2。
 
 ## B侧直接运行
 
