@@ -1,0 +1,62 @@
+{
+  "step": 800,
+  "settings": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 160,
+    "use_kv_cache": false
+  },
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were sad because they had no friends. They decided to have a new home.\nThe two animals saw a big tree and decided to climb it. They began to climb the tree. They were very happy.\nBut then, something unexpected happened. A big bird came and took the bird away. The animals were sad and started to cry. They did not know what to do.\nThe squirrel saw how sad the"
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had many friends and they all liked to play together. They would fly and have fun.\nOne day, the fancy bird went to the cage to find a better place. He looked all around the cage, but he could not find his friends. The fancy bird was very sad. He asked his friends to help him. They all went to the cage together.\nThe fancy bird was very happy. He said, \"Thank"
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He loved his blocks and his cars. He would make them look like a big sandcastle and play with his blocks. It was so much fun that he didn't care his mom and then he wanted to make them strike.\nAt first, the little boy got his blocks and started to strike his hands. His mom was so mad that she told him they needed to go for a bath. The little boy "
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He wanted to find something to eat. He asked his friend, Doggy, to come with him. Doggy was very patient.\n\"Doggy, can I have a carrot for you?\" asked Bony. \"Yes, let's eat it,\" said Bonnie. They went to the middle of the bunny's house and started to eat. Bonnie jumped in the cup and ate his carrot. But then, he "
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Bloss would go to the flowers and pick flowers. Everyone was happy and excited to see the flowers grow.\nOne day, something happened. A tiny mouse flew by and started to tremble. \"Hello,\" said the mouse. \"Why are you tremble?\"\nThe mouse said, \"I didn't know why. I don't know how to make flowers feel better.\"\nThe mouse felt sad and asked, \"Why are you"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw his mother. She asked him what she was doing the song. \nJohn asked his mother, \"What's it?\"\nHis mother smiled and said, \"It's a special song. It can make you happy.\" \nJohn wanted to try it. He took a deep breath and tried to spread his hands and tried it on the ground. He felt very lucky.\nBut when he tried to turn it off, his"
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " Every day he would go to the market with his toy soldiers, and his toy soldiers would drive in the park and tell jokes to Tim, and even his friends.\nOne sunny day, while playing with his toy soldiers, the soldiers started to speak to Tim. Tim tried to be brave, but he couldn't speak to the market. The soldiers kept getting mad and said"
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a small house with a nice family. The family loved to study and make him happy.\nOne day, the smelly king found a small, smelly toy car. He was very happy and wanted to show it to his mom. So, he took the toy car to her mom. She said, \"Look, Mr. Cmri, I want to buy a toy car. Can you help me find a new "
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The rabbit was always running around the forest. One day, they saw a big tree and decided to climb it. The monkey and the rabbit were very excited.\n\"Let's go up!\" said the rabbit, \"Let's go!\" So they followed, and the monkey started to climb. They both held hands and tried to climb, but the rabbit was too tired. They tried and tried, but they were still too small.\nSuddenly,"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy and wanted to sit there. He saw a little bird and wanted to play with him. \"Hello, little bird. Can I play with you?\" asked Sam. The bird looked at Sam and said, \"Yes, let's play together. I will be friends.\"\nSam and the bird played all day. They rolled around the tree and had lots of fun. Sam"
+    }
+  ]
+}

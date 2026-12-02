@@ -1,0 +1,16 @@
+{
+  "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStoriesV2-GPT4-train.txt",
+  "range_start": 25165824,
+  "range_end": 26214399,
+  "content_range": "bytes 25165824-26214399/2227753162",
+  "downloaded_bytes": 1048576,
+  "downloaded_sha256": "ad5b779590b44af4627f16ba2a6d4193fbf325cad99ca4b205156670aa7d6f76",
+  "selection": "First32 complete structurally eligible stories after old downloaded prefix, excluding all ancestral training and old val/test full fingerprints, and any ancestral training-document opening match. No model outputs used.",
+  "documents": 32,
+  "sha256": "3ebf6230b402462129734452e9f0d649f8bacf603f6a1cbdbe608e9b7e204597",
+  "training_overlap": 0,
+  "old_validation_test_overlap": 0,
+  "training_opening_overlap": 0,
+  "role": "Diagnostic holdout only, never training and not the previously frozen final acceptance set.",
+  "license": "CDLA-Sharing-1.0"
+}

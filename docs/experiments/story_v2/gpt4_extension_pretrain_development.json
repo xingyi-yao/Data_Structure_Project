@@ -1,0 +1,79 @@
+{
+  "checkpoint": "checkpoints/stories_v2_gpt4_extension_8000/pretrain_best.pt",
+  "sha256": "b236ac9ec9e0d60da3dcbb716bf6c253b11aa21eb6d954b7b5c27ad97dbd167a",
+  "model": {
+    "vocab_size": 2048,
+    "context_length": 512,
+    "n_embd": 256,
+    "n_layer": 8,
+    "dropout": 0.1,
+    "n_head": 4
+  },
+  "stage": "pretrain",
+  "step": 8000,
+  "prompts_sha256": "3bbe320e7914d9539e0abf7c7f1217b40a485f528289191a054868f4c36a5622",
+  "split": "development",
+  "final_test_used": false,
+  "device": "cuda",
+  "settings": {
+    "seed": 42,
+    "temperature": 0.7,
+    "top_k": 20,
+    "max_new_tokens": 192,
+    "use_kv_cache": true
+  },
+  "wall_seconds": 87.27498120011296,
+  "samples": [
+    {
+      "id": "story-c79ebb2e07c9fe2174d7",
+      "prompt": "Once upon a time, two small animals were walking through the forest.",
+      "continuation": " The animals were sad because they had no friends. They decided to have a new home.\nThe two animals went for a walk and saw a small, scary animal. The animal was very scary, so the animals wanted to find a home. They looked and looked, but they could not find a home.\nThen, a big bear came and said, \"I will help you find your home.\" The two animals looked around and found the big bear near a big tree. The bear was very scared and ran away."
+    },
+    {
+      "id": "story-ded7cb2d2ec82d84ee0b",
+      "prompt": "Once upon a time, there was a fancy bird who lived in a cage.",
+      "continuation": " The bird had many friends in the cage. One day, a little bird came to the cage and said, \"Hello, fancy bird! Where are you going?\"\nThe bird said, \"I am going to play with you, but I have to stay here to my cage.\" The bird said, \"My cage is too big and weak.\"\nThe pink bird wanted to help the bird, so it flew high and low. The bird flew high in the sky and got the bird's cage. The bird and the bird"
+    },
+    {
+      "id": "story-d5c3a232c62fc94f6261",
+      "prompt": "Once there was a little boy who was playing with his toys.",
+      "continuation": " He loved his toys very much. His mom said he was very proud of him. He wanted to play with them again and again soon. But then his mom said he had to do something. He asked his mom if he could teach him how to play with them.\nHis mom said yes and they started to play. They played all day long. After a while, it was time for bed. As they were playing, they heard a loud noise. It was the noise coming from the sky!\nThe noise"
+    },
+    {
+      "id": "story-d4d574c3519473ba97af",
+      "prompt": "One day, Bonnie the bunny was very impatient.",
+      "continuation": " He wanted to make sure his friend was not good at all. So, he hopped over to the garden and started to fill it with dirt. \nThe bunny was so excited that he hopped and hopped around the garden. He noticed he had found a big tree and a big tree. He hopped down to the tree and tried to climb it. But the tree was too high for him to jump. Bonnie was very sad and he started to cry. \nSuddenly, a kind squirrel flew down and said, "
+    },
+    {
+      "id": "story-fb403863139f1e925fe1",
+      "prompt": "Once upon a time there was a beautiful flower called Blossom.",
+      "continuation": " Every day Blossom would come to the garden and admire the flowers the sky. \nOne day Blossom was walking through the garden when he spotted something shiny in the garden. It was a big, colorful flower! He asked it \"What is this?\" Blossom looked and said \"I don't know, but I don't know. I want to explore it.\"\nSo Blossom went into the garden and found some shiny stones. He was so excited to see what was inside and see what"
+    },
+    {
+      "id": "story-88280495c9c881c63315",
+      "prompt": "John was playing in the garden when he heard the birds singing.",
+      "continuation": " He looked around and saw a little girl. John wanted to join her, so he asked the little girl, \"Can I join you?\"\nThe girl smiled and said, \"Yes, of course! But don't stay here. It's too late.\" \nJohn was very excited, so he said, \"I will join you and play with you includuce you.\"\nThe little girl smiled and said, \"OK, I will stay here for you\". John went around the garden for a moment and watched the birds play. \n"
+    },
+    {
+      "id": "story-f14e929901f2e5cfadb7",
+      "prompt": "Once upon a time, there was a boy named Timmy who loved playing with his toy soldiers.",
+      "continuation": " He would throw them in his yard and make them laugh all day long. Timmy loved to throw the soldiers in the yard and make funny noises with his tail.\nOne day, Timmy's mom asked him to throw a ball to the park. Timmy was very happy and took the ball down to play. He threw it high in the sky and pretended to be a reliable boy. Timmy was so proud that he could help his mom.\nBut then, something unexpected happened. A big wind"
+    },
+    {
+      "id": "story-3ea171e017d704caf8d1",
+      "prompt": "Once upon a time, there was a big, smelly king.",
+      "continuation": " He lived in a small house with a nice family. The family loved to play and have fun.\nOne day, the smelly king had a quarrel. His mom said, \"You must eat me, but you must share your food with your friends.\" The smelly king was sad, but he understood his head.\nAs the smelly king ate his food, he saw a big, red ball. He wanted to play with it, but he knew he had to eat it. So, he tried and tried, "
+    },
+    {
+      "id": "story-bfda199ec2ec20640059",
+      "prompt": "Once upon a time, there were two friends, a monkey and a rabbit.",
+      "continuation": " The monkey was always together and they were always together in their home. \nOne day, the rabbit and the rabbit wanted to go to the park. The rabbit said, \"Let's go!\" So they both got into the car. \nThe rabbit said, \"Let's go!\" They started looking around and saw a big car. The monkey said, \"We want to go to the car!\"\nThe rabbit said, \"No, I don't want to delay going on the car for a little while.\"\nThe other friends said,"
+    },
+    {
+      "id": "story-d9d55f868f819687e9ae",
+      "prompt": "One day, a little dog named Sam went for a walk.",
+      "continuation": " He saw a big tree with many branches. Sam was very happy. He wanted to climb the tree and see what was inside.\nSam heard a voice say, \"Help me, please!\" The voice said, \"I am stuck in the tree. I am stuck in the tree. What can I do?\" Sam said, \"I can help you get out.\"\nSam looked around and saw a little bird named Chirpy. Chirpy was stuck in the tree. Sam asked, \"What is wrong?\" Chirpy said"
+    }
+  ],
+  "note": "raw outputs; manual review required; no seed/prompt selection"
+}
