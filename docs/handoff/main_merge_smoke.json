@@ -1,0 +1,21 @@
+{
+  "merge_commit": "278903114c89318e21d6babbabe8f25558b74a36",
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.7.1+cu128",
+  "models": [
+    {
+      "stage": "pretrain",
+      "sha256": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+      "generated_tokens": 8,
+      "text": " They were very excited"
+    },
+    {
+      "stage": "finetune",
+      "sha256": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125",
+      "generated_tokens": 8,
+      "text": " They were very excited"
+    }
+  ],
+  "protected_A_C_source_unchanged": true,
+  "note": "Loading and8-token smoke only, not new story/task acceptance or performance measurement."
+}
