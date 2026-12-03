@@ -29,9 +29,11 @@ class CausalSelfAttention(nn.Module):
         )
         self.register_buffer("causal_mask", mask)
 
-    def forward(self, x, past_kv=None, use_cache=False):
+    def forward(self, x, past_kv=None, use_cache=False, cache=None, layer_id=0):
         if past_kv is not None and not use_cache:
             raise ValueError("past_kv 需要 use_cache=True")
+        if cache is not None and (past_kv is not None or use_cache):
+            raise ValueError("预分配缓存模式不能与 past_kv/use_cache 同时使用")
         B, T, D = x.shape
         if not 1 <= T <= self.context_length:
             raise ValueError("序列长度必须在 1 和 context_length 之间")
@@ -44,7 +46,14 @@ class CausalSelfAttention(nn.Module):
         k = k.transpose(1, 2)
         v = v.transpose(1, 2)
 
-        k, v = append_layer_kv(past_kv, k, v)
+        if cache is not None:
+            # 预分配分支（A 新增）：只把本步新 token 的 K/V 原位写入缓冲区，
+            # 再读回完整有效视图；不做 torch.cat，不复制旧数据。
+            cache.write(layer_id, k, v)
+            k, v = cache.read(layer_id)
+        else:
+            # 动态拼接分支（仓库基线）：沿序列维 cat 出完整 K/V。
+            k, v = append_layer_kv(past_kv, k, v)
         past_length = k.size(-2) - T
         if k.size(-2) > self.context_length:
             raise ValueError("缓存与输入总长度超过 context_length")

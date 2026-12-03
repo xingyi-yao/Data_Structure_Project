@@ -7,7 +7,10 @@ Gradio API 参考：https://www.gradio.app/docs/gradio/blocks
 from .pages.generation import build_generation_page
 from .pages.finetune_demo import build_finetune_page
 from .pages.benchmark import build_benchmark_page
+import json
 from functools import wraps
+from pathlib import Path
+from .pages.studio import build_studio_pages
 import gradio as gr
 from .model_service import (ModelService, MODEL_SPECS, PROJECT_ROOT,
                             compare_finetuning, save_generation_samples)
@@ -21,11 +24,16 @@ def user_error(fn):
         try:
             return fn(*args, **kwargs)
         except Exception as exc:
-            raise gr.Error(str(exc)) from exc
+            message = str(exc)
+            if isinstance(exc, FileNotFoundError):
+                message = "Model files are missing. Run the V1 weight installer first."
+            elif not message.isascii():
+                message = "Unable to complete this request. Check the input and model settings."
+            raise gr.Error(message) from exc
     return wrapped
 
 
-def create_app():
+def create_app(output_dir=None, device=None):
     # 本地课程展示服务；所有按钮共用同一并发组，避免显存竞争干扰 benchmark。
     services = {}
 
@@ -33,7 +41,7 @@ def create_app():
         if name not in MODEL_SPECS:
             raise ValueError("请选择 pretrain 或 finetune")
         if name not in services:
-            service = ModelService()
+            service = ModelService(device=device)
             spec = MODEL_SPECS[name]
             service.load_model(spec["checkpoint"], spec["tokenizer"])
             services[name] = service
@@ -64,9 +72,11 @@ def create_app():
     @user_error
     def do_benchmark(name, prompt, length_text, repeats):
         # 输入多个长度就运行完整曲线；默认是文档的 50/100/200/500。
+        if not all(value.strip().isdigit() for value in length_text.replace("，", ",").split(",")):
+            raise ValueError("Enter positive token counts separated by commas.")
         lengths = [int(value.strip()) for value in length_text.replace("，", ",").split(",")]
         if not lengths or any(n <= 0 for n in lengths):
-            raise ValueError("长度请填写正整数，用逗号分隔")
+            raise ValueError("Enter positive token counts separated by commas.")
         service = get_service(name)
         comparisons = [service.benchmark(prompt, n, repeats=int(repeats)) for n in lengths]
         rows = [r[key] for r in comparisons for key in ("no_cache", "with_cache")]
@@ -79,11 +89,30 @@ def create_app():
                   r["with_cache"]["tokens_per_second"], r["speedup"]] for r in comparisons]
         return table, figure, comparisons
 
-    with gr.Blocks(title="Small Language Model") as demo:
-        gr.Markdown("# Small Language Model\n文本生成 · 微调对比 · KV Cache 性能测试")
-        build_generation_page(do_generate)
-        build_finetune_page(do_compare)
-        build_benchmark_page(do_benchmark)
+    theme = gr.themes.Soft(primary_hue="orange", neutral_hue="stone", font=["Segoe UI", "Arial", "sans-serif"],
+                           font_mono=["Consolas", "monospace"]).set(
+        body_background_fill="#efefeb", block_background_fill="#ffffff",
+        button_primary_background_fill="#b74b22", button_primary_background_fill_hover="#993c19",
+        button_primary_text_color="#ffffff")
+    css = (Path(__file__).parent / "assets/studio.css").read_text(encoding="utf-8-sig")
+    tasks = PROJECT_ROOT / "data/prepared/stack_queue/test.jsonl"
+    with tasks.open(encoding="utf-8") as f:
+        question = json.loads(next(f))["prompt"]
+    with gr.Blocks(title="Small GPT Studio", theme=theme, css=css, fill_width=True) as demo:
+        gr.HTML('<div class="brand"><span class="brand-dot" aria-hidden="true"></span>Small GPT</div>')
+        sections = ["Story studio", "Cache comparison", "Text Generation",
+                    "Fine-Tuning Comparison", "Performance Benchmark"]
+        with gr.Row(elem_id="shell"):
+            with gr.Column(scale=1, min_width=172, elem_id="rail"):
+                navigation = gr.Radio(sections, value=sections[0], label="Workspace", elem_id="navigation")
+            with gr.Column(scale=6, min_width=310):
+                with gr.Tabs(elem_id="workspace", selected=sections[0]) as pages:
+                    build_studio_pages(get_service, output_dir or PROJECT_ROOT / "outputs/demo", question, user_error)
+                    build_generation_page(do_generate)
+                    build_finetune_page(do_compare)
+                    build_benchmark_page(do_benchmark)
+        navigation.change(lambda section: gr.Tabs(selected=section), navigation, pages, queue=False,
+                          show_progress="hidden", api_name=False)
     return demo.queue(default_concurrency_limit=1)
 
 

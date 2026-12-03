@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="860" fill="#ffffff"/>
+
+  <text x="40" y="46" font-size="20" font-weight="500" fill="#2C2C2A">手写 Transformer 结构图</text>
+  <text x="40" y="74" font-size="13" fill="#5F5E5A">示例：B=2，T=16，D=64，H=4，每头 16 维；主路径为手写计算，SDPA 只用于数值对照</text>
+
+  <rect x="40" y="105" width="210" height="56" rx="8" fill="#EAF3DE" stroke="#3B6D11" stroke-width="0.5"/>
+  <text x="145" y="126" font-size="13" font-weight="500" fill="#27500A" text-anchor="middle">输入 token / 位置 ID</text>
+  <text x="145" y="146" font-size="12" fill="#3B6D11" text-anchor="middle">[2, 16]</text>
+
+  <rect x="290" y="105" width="230" height="56" rx="8" fill="#EAF3DE" stroke="#3B6D11" stroke-width="0.5"/>
+  <text x="405" y="126" font-size="13" font-weight="500" fill="#27500A" text-anchor="middle">Token + 位置嵌入相加</text>
+  <text x="405" y="146" font-size="12" fill="#3B6D11" text-anchor="middle">Dropout → [2, 16, 64]</text>
+
+  <rect x="560" y="105" width="230" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="675" y="126" font-size="13" font-weight="500" fill="#0C447C" text-anchor="middle">Transformer Block × 2</text>
+  <text x="675" y="146" font-size="12" fill="#185FA5" text-anchor="middle">下方展开一个 block</text>
+
+  <rect x="830" y="105" width="240" height="56" rx="8" fill="#EAF3DE" stroke="#3B6D11" stroke-width="0.5"/>
+  <text x="950" y="126" font-size="13" font-weight="500" fill="#27500A" text-anchor="middle">最终 LayerNorm → lm_head</text>
+  <text x="950" y="146" font-size="12" fill="#3B6D11" text-anchor="middle">logits [2, 16, V]</text>
+
+  <line x1="250" y1="133" x2="286" y2="133" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="520" y1="133" x2="556" y2="133" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="790" y1="133" x2="826" y2="133" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="195" width="1120" height="360" rx="16" fill="#F7F9FC" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text x="60" y="224" font-size="14" font-weight="500" fill="#2C2C2A">Transformer Block（Pre-LN：先归一化，再子层，最后残差相加）</text>
+
+  <text x="60" y="254" font-size="12" fill="#5F5E5A">① 注意力支路</text>
+  <rect x="60" y="266" width="80" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="100" y="298" font-size="13" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">LN1</text>
+  <rect x="165" y="266" width="125" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="227" y="288" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle">Q / K / V Linear</text>
+  <text x="227" y="308" font-size="12" fill="#534AB7" text-anchor="middle">[2,16,64] ×3</text>
+  <rect x="315" y="266" width="125" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="377" y="288" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle">reshape 拆头</text>
+  <text x="377" y="308" font-size="12" fill="#534AB7" text-anchor="middle">[2,16,4,16]</text>
+  <rect x="465" y="266" width="125" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="527" y="288" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle">transpose</text>
+  <text x="527" y="308" font-size="12" fill="#534AB7" text-anchor="middle">[2,4,16,16]</text>
+  <rect x="615" y="266" width="105" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="667" y="288" font-size="13" font-weight="500" fill="#0C447C" text-anchor="middle">QKᵀ / √16</text>
+  <text x="667" y="308" font-size="12" fill="#185FA5" text-anchor="middle">[2,4,16,16]</text>
+  <rect x="745" y="266" width="150" height="56" rx="8" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.5"/>
+  <text x="820" y="288" font-size="13" font-weight="500" fill="#791F1F" text-anchor="middle">因果 mask → softmax</text>
+  <text x="820" y="308" font-size="12" fill="#A32D2D" text-anchor="middle">未来位置 → 0</text>
+  <rect x="920" y="266" width="200" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="1020" y="288" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle">× V → 合头 → proj</text>
+  <text x="1020" y="308" font-size="12" fill="#534AB7" text-anchor="middle">[2,4,16,16] → [2,16,64]</text>
+
+  <line x1="140" y1="294" x2="161" y2="294" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="290" y1="294" x2="311" y2="294" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="440" y1="294" x2="461" y2="294" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="590" y1="294" x2="611" y2="294" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="720" y1="294" x2="741" y2="294" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="895" y1="294" x2="916" y2="294" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="60" y="349" font-size="12" fill="#444441">残差①：x ← x + Dropout(Attention(LN1(x)))</text>
+
+  <text x="60" y="389" font-size="12" fill="#5F5E5A">② 前馈支路（逐 token，D → 4D → D）</text>
+  <rect x="60" y="401" width="80" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="100" y="433" font-size="13" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">LN2</text>
+  <rect x="165" y="401" width="125" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="227" y="423" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">Linear 64→256</text>
+  <text x="227" y="443" font-size="12" fill="#0F6E56" text-anchor="middle">扩展到 4D</text>
+  <rect x="315" y="401" width="125" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="377" y="433" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">GELU</text>
+  <rect x="465" y="401" width="140" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="535" y="423" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">Linear 256→64</text>
+  <text x="535" y="443" font-size="12" fill="#0F6E56" text-anchor="middle">压回 D</text>
+  <rect x="630" y="401" width="100" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="680" y="433" font-size="13" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Dropout</text>
+  <rect x="755" y="401" width="140" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="825" y="433" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">输出 [2,16,64]</text>
+  <text x="920" y="430" font-size="12" fill="#444441">残差②：x ← x + FFN(LN2(x))</text>
+
+  <line x1="140" y1="429" x2="161" y2="429" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="290" y1="429" x2="311" y2="429" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="440" y1="429" x2="461" y2="429" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="605" y1="429" x2="626" y2="429" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="730" y1="429" x2="751" y2="429" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="585" width="350" height="245" rx="12" fill="#F7F9FC" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text x="60" y="614" font-size="14" font-weight="500" fill="#2C2C2A">Q / K / V 形状走查</text>
+  <text x="60" y="642" font-size="12" fill="#444441">x                         [2, 16, 64]</text>
+  <text x="60" y="666" font-size="12" fill="#444441">Q/K/V = Linear(x)         [2, 16, 64]</text>
+  <text x="60" y="690" font-size="12" fill="#444441">reshape（拆 4 头）        [2, 16, 4, 16]</text>
+  <text x="60" y="714" font-size="12" fill="#444441">transpose                [2, 4, 16, 16]</text>
+  <text x="60" y="738" font-size="12" fill="#444441">scores = QKᵀ / √16       [2, 4, 16, 16]</text>
+  <text x="60" y="762" font-size="12" fill="#444441">weights @ V              [2, 4, 16, 16]</text>
+  <text x="60" y="786" font-size="12" fill="#444441">合头 + proj              [2, 16, 64]</text>
+  <text x="60" y="812" font-size="11" fill="#5F5E5A">D = H × d_head = 4 × 16 = 64</text>
+
+  <rect x="410" y="585" width="320" height="245" rx="12" fill="#F7F9FC" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text x="430" y="614" font-size="14" font-weight="500" fill="#2C2C2A">因果掩码（6×6 示意）</text>
+  <rect x="440" y="635" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="464" y="635" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="488" y="635" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="512" y="635" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="536" y="635" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="560" y="635" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="440" y="659" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="464" y="659" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="488" y="659" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="512" y="659" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="536" y="659" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="560" y="659" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="440" y="683" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="464" y="683" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="488" y="683" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="512" y="683" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="536" y="683" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="560" y="683" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="440" y="707" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="464" y="707" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="488" y="707" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="512" y="707" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="536" y="707" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="560" y="707" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="440" y="731" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="464" y="731" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="488" y="731" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="512" y="731" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="536" y="731" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="560" y="731" width="24" height="24" fill="#ffffff" stroke="#D3D1C7"/>
+  <rect x="440" y="755" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="464" y="755" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="488" y="755" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="512" y="755" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="536" y="755" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <rect x="560" y="755" width="24" height="24" fill="#B5D4F4" stroke="#ffffff"/>
+  <text x="600" y="655" font-size="12" fill="#444441">行 = 当前位置</text>
+  <text x="600" y="680" font-size="12" fill="#444441">列 = 可见位置</text>
+  <text x="600" y="705" font-size="12" fill="#444441">白色 → −inf</text>
+  <text x="430" y="805" font-size="11" fill="#5F5E5A">实际掩码为 16×16；位置 t 只能看到 ≤ t</text>
+
+  <rect x="750" y="585" width="410" height="245" rx="12" fill="#F7F9FC" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text x="770" y="614" font-size="14" font-weight="500" fill="#2C2C2A">两项验证结果（CPU float32，seed=42）</text>
+  <text x="770" y="648" font-size="13" fill="#444441">① 手写注意力 vs 同权重 SDPA</text>
+  <text x="770" y="674" font-size="13" font-weight="500" fill="#185FA5">最大绝对误差 1.1920928955078125e-07</text>
+  <text x="770" y="700" font-size="11" fill="#5F5E5A">≈ 1.19 × 10⁻⁷，浮点精度级别</text>
+  <text x="770" y="736" font-size="13" fill="#444441">② 替换 x[:, 8:] 后检查 y[:, :8]</text>
+  <text x="770" y="762" font-size="13" font-weight="500" fill="#185FA5">前半段输出最大变化 0.0</text>
+  <text x="770" y="788" font-size="11" fill="#5F5E5A">说明没有用到未来位置的信息</text>
+  <text x="770" y="812" font-size="11" fill="#5F5E5A">证据：docs/evidence/attention_verification.json</text>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "config": {
+    "batch_size": 1,
+    "n_layer": 2,
+    "n_head": 4,
+    "head_dim": 16,
+    "context_length": 16,
+    "dtype": "float32"
+  },
+  "steps": [
+    {
+      "phase": "prefill",
+      "T": 5,
+      "cache_len": 5,
+      "prealloc_copied_bytes": 5120,
+      "dynamic_cache_bytes": 5120
+    },
+    {
+      "phase": "decode",
+      "T": 1,
+      "cache_len": 6,
+      "prealloc_copied_bytes": 1024,
+      "dynamic_cache_bytes": 6144
+    },
+    {
+      "phase": "decode",
+      "T": 1,
+      "cache_len": 7,
+      "prealloc_copied_bytes": 1024,
+      "dynamic_cache_bytes": 7168
+    },
+    {
+      "phase": "decode",
+      "T": 1,
+      "cache_len": 8,
+      "prealloc_copied_bytes": 1024,
+      "dynamic_cache_bytes": 8192
+    },
+    {
+      "phase": "decode",
+      "T": 1,
+      "cache_len": 9,
+      "prealloc_copied_bytes": 1024,
+      "dynamic_cache_bytes": 9216
+    },
+    {
+      "phase": "decode",
+      "T": 1,
+      "cache_len": 10,
+      "prealloc_copied_bytes": 1024,
+      "dynamic_cache_bytes": 10240
+    },
+    {
+      "phase": "decode",
+      "T": 1,
+      "cache_len": 11,
+      "prealloc_copied_bytes": 1024,
+      "dynamic_cache_bytes": 11264
+    }
+  ],
+  "prealloc_decode_bytes_per_step": 1024,
+  "dynamic_bytes_last": 11264,
+  "ratio_last": 11.0
+}
