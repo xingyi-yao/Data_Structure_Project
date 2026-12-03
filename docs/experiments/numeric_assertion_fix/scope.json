@@ -1,0 +1,14 @@
+{
+  "production_Git_blobs_match_previously_verified_C": true,
+  "source_blobs": {
+    "src/model/gpt.py": "b92f5c14d1aa6ea4f3c9117c9969705bb1c52de7",
+    "src/model/block.py": "cf38c48dd0349d646de784cae0e455a307994686",
+    "src/model/attention.py": "e6daed71e78645e913c9643f5b6a8be80ca98d05",
+    "src/inference/generate.py": "0186c590b3bb73bbdcf8eb37cba2fd100f09cba1",
+    "src/inference/generate_prealloc.py": "67f74a9d978dc9c81db777483877125a18a06996",
+    "src/inference/kv_cache_prealloc.py": "99576fdd47b7935f881a673c91948179dfe244f3"
+  },
+  "only_A_test_file_changed": "tests/test_kv_cache_prealloc.py",
+  "preserved_full_generation_token_equality_tests": true,
+  "no_weights_or_PPT_changes": true
+}

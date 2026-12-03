@@ -213,3 +213,5 @@ small-gpt/
 - [边界验证总表](docs/experiments/boundary_coverage/REPORT.md)
 - [C新版与V1隔离核查](docs/experiments/c_v1_compatibility/REPORT.md)
 - [正式V1三模式缓存实测](docs/experiments/v1_three_mode_cache/REPORT.md)
+- [FP32数值断言修复与整合回归](docs/experiments/numeric_assertion_fix/REPORT.md)
+- [BPE参考/增量构建严格性能对照](docs/experiments/bpe_strict_benchmark/REPORT.md)

@@ -1,0 +1,29 @@
+diff --git a/tests/test_kv_cache_prealloc.py b/tests/test_kv_cache_prealloc.py
+index 0f10768..78ba72b 100644
+--- a/tests/test_kv_cache_prealloc.py
++++ b/tests/test_kv_cache_prealloc.py
+@@ -38,8 +38,8 @@ def make_model(seed=7, context_length=16):
+ class TestPrefillAndDecode(unittest.TestCase):
+     """用例 1、2：数值正确性。"""
+ 
+-    def test_1_prefill_logits_identical(self):
+-        """首轮 prefill：无缓存 / 动态拼接 / 预分配 三者 logits 逐元素相等。"""
++    def test_1_prefill_logits_close_and_greedy_identical(self):
++        """FP32 logits容差一致；每个位置的Greedy token仍须完全相同。"""
+         m = make_model()
+         idx = torch.tensor([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
+         cache = build_cache(m, idx)
+@@ -47,8 +47,11 @@ class TestPrefillAndDecode(unittest.TestCase):
+             plain = m(idx)[0]
+             dynamic, present = m(idx, use_cache=True)
+             prealloc, _ = m(idx, cache=cache)
+-        self.assertEqual((dynamic - plain).abs().max().item(), 0.0)
+-        self.assertEqual((prealloc - plain).abs().max().item(), 0.0)
++        # 容差只用于FP32数值舍入，不容许生成判据放宽或掩盖NaN。
++        torch.testing.assert_close(dynamic, plain, atol=1e-6, rtol=1e-5)
++        torch.testing.assert_close(prealloc, plain, atol=1e-6, rtol=1e-5)
++        self.assertTrue(torch.equal(dynamic.argmax(-1), plain.argmax(-1)))
++        self.assertTrue(torch.equal(prealloc.argmax(-1), plain.argmax(-1)))
+         self.assertEqual(cache.length, 5)
+         self.assertEqual(validate_cache(present, expected_length=5), 5)
+ 

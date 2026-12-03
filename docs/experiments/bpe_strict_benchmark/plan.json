@@ -1,0 +1,81 @@
+{
+  "source_sha256": {
+    "data/prepared/stories/train_reviewed.jsonl": "42894348a2beefbb15ff652dfe13782f66da23ed9844cabbca0a8b04e9fd77cb",
+    "data/prepared/tokenizer_bpe2048.json": "c4c1a8bb0af27c6c659f09e33109f55f2e7f8244fe7740c2b6725b79eb71ecc7",
+    "src/tokenizer/bpe_tokenizer.py": "685062a91f9f84d778ba313df107e8870bca666f85ee29e2f3f8a330fc5ca52c",
+    "src/training/bpe_preparation.py": "e569d527e0e465d8739a86ff4dddb2205f89cd42ac8802ae006ca034a2733d61",
+    "data/models/member-B/pretrain_model.pt": "ab68a20ff5f4b4aac3c522b6e8d56bb0b79c8a26ec25dc54ba0f7db8fdcc3420",
+    "data/models/member-B/finetune_model.pt": "b004ac286a2ed704a2de6b0ba74c990147141de7d96f2471b24bd5a24a788125"
+  },
+  "benchmark_source_sha256": "f9484e7cdb1adad44d037b40eb39062ee69ae8bd1efdea384fbc5f91cb72adff",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "hash_seed": "42"
+  },
+  "protocol": {
+    "seed": 42,
+    "min_frequency": 2,
+    "learning": "Same exact Unicode text including newline joins and the fixed96-character ASCII alphabet for both algorithms.",
+    "timer": "CPU perf_counter_ns, training construction only; cyclic GC disabled inside timed call and restored afterwards.",
+    "warmup": "One full correctness fit per backend before timing, then alternating AB/BA order.",
+    "not_timed": "Source loading, input joining, vocabulary comparisons, probe encoding, JSON, plotting, and memory profiling.",
+    "trials": "Five per backend on9 subset cases; three per backend on the full original17,906-document2048-vocabulary case.",
+    "caveat": "No affinity/CPU frequency locking; warm process, single host. Full preparation, encoding, model training and inference are not benchmarked."
+  },
+  "cases": [],
+  "planned_cases": [
+    {
+      "documents": 128,
+      "vocab_limit": 256,
+      "repeats": 5
+    },
+    {
+      "documents": 128,
+      "vocab_limit": 1024,
+      "repeats": 5
+    },
+    {
+      "documents": 128,
+      "vocab_limit": 2048,
+      "repeats": 5
+    },
+    {
+      "documents": 512,
+      "vocab_limit": 256,
+      "repeats": 5
+    },
+    {
+      "documents": 512,
+      "vocab_limit": 1024,
+      "repeats": 5
+    },
+    {
+      "documents": 512,
+      "vocab_limit": 2048,
+      "repeats": 5
+    },
+    {
+      "documents": 2048,
+      "vocab_limit": 256,
+      "repeats": 5
+    },
+    {
+      "documents": 2048,
+      "vocab_limit": 1024,
+      "repeats": 5
+    },
+    {
+      "documents": 2048,
+      "vocab_limit": 2048,
+      "repeats": 5
+    },
+    {
+      "documents": 17906,
+      "vocab_limit": 2048,
+      "repeats": 3
+    }
+  ],
+  "model_or_vocabulary_output_generated": false
+}
