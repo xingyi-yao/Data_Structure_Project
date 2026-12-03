@@ -6,6 +6,7 @@
 - [给成员C：权重安装、故事接入、独立测评及Demo](docs/handoff/给成员C_V1接入与测评交接.md)
 - [V1训练与正式评测报告](docs/experiments/training_extension/REPORT.md)
 - [补充50组故事及句末核查](docs/experiments/story_v1_expanded/REPORT.md)
+- [补充数据结构benchmark：哈希去重与FIFO选型](docs/experiments/structure_benchmarks/REPORT.md)
 
 在已安装项目依赖的环境中，从仓库根运行：
 

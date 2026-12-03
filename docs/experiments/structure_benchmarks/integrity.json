@@ -1,0 +1,21 @@
+{
+  "files_sha256": {
+    "dedup_container_memory.png": "5df726a1137cd51f44f3b84365633f29b7753f5913f54593907a37c44470a932",
+    "dedup_timing.png": "f204c636bd7e0b0a4795844606fdddeca7a53ac7841d955c950ef5c200eb03f8",
+    "fifo_timing.png": "5f24e79f22a2306376afa1715abba8c1f92b06c5f0de9f8cb6dc7e1b549ce7b4",
+    "PPT\u8865\u5145\u5b9e\u9a8c\u8bb2\u7a3f.md": "56fa124f6699be09d6db392f36dc4e6d8e4b63d9f616dfaecdb5fa9a8263bac5",
+    "progress.json": "1928bd17463779c644dc9ef9f44dd6b6f8fc040cc48769d62eb74de9bfe1123a",
+    "REPORT.md": "1452adbdd8afe1e95754d1e293dbb782cecfe299ead4d95f84b819be15e70b24",
+    "results.json": "b420cc703323dceb4b0ba3fd70ed2af9367197bba414cda5363e2ea13680f1c3",
+    "tests.txt": "f6b47d0c54dcbd1f32abbc6d911471d1eee550fdb3a23a29b211b44bfb0faec8"
+  },
+  "all_scenarios": 23,
+  "all_repeats_kept": true,
+  "benchmark_source_matches_run": true,
+  "all_checks_passed": {
+    "all_correctness_passed": true,
+    "real_queue_labels_checked": 2775,
+    "data_and_model_hashes_unchanged": true,
+    "production_backend_modified": false
+  }
+}
