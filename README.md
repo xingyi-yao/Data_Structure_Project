@@ -7,6 +7,7 @@
 - [V1训练与正式评测报告](docs/experiments/training_extension/REPORT.md)
 - [补充50组故事及句末核查](docs/experiments/story_v1_expanded/REPORT.md)
 - [补充数据结构benchmark：哈希去重与FIFO选型](docs/experiments/structure_benchmarks/REPORT.md)
+- [B边界验证总表：21类证据与实际数据标签核查](docs/experiments/boundary_coverage/REPORT.md)
 
 在已安装项目依赖的环境中，从仓库根运行：
 

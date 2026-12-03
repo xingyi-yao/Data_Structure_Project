@@ -41,7 +41,7 @@
 2. C对补充50组进行独立故事评分；严格192-token原文与句末展示分别评价，不混成一个成绩。
 3. C把现成句末包装接入故事展示，保留原文；操作题和性能测试维持原入口。现在仓库UI还没有完成这一步。
 4. B完成第5至7页实际PPT、讲稿与答辩问题准备；三人完成全项目口径、录屏、备用结果和计时彩排。
-5. B汇总现有边界测试覆盖。12月3日列表/哈希去重及列表/deque FIFO补充benchmark已完成，报告见../experiments/structure_benchmarks/REPORT.md，可用于选型总结和附录；完整边界覆盖总表仍需另整理。
+5. 12月3日列表/哈希去重及列表/deque FIFO补充benchmark已完成，报告见../experiments/structure_benchmarks/REPORT.md；21类边界覆盖总表及9个缺项测试也已完成，见../experiments/boundary_coverage/REPORT.md。当前完整测试97项、114个subtests通过，无跳过。PPT本轮未修改，后续只完善B本人负责的内容，不改A/C页面。
 6. 故事情节质量仍有局限；按用户最后决定，本次不再扩展训练和生成优化任务，以局限及展望说明。
 
 ## 文件入口

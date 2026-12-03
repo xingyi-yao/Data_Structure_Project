@@ -1,0 +1,13 @@
+{
+  "files_sha256": {
+    "data_audit.json": "ce5b137d0ddf357b9498f14c960cf6671faa822fb80878a7298938142d4a9866",
+    "junit.xml": "1cfd7c0a25f6675bc7c19e22a85574050da63be80dbd8e9e8f9bc80977f67bca",
+    "mapping.json": "3b8306e71a11d94dddc9ec3841e8b186d6a01fe4107bf199e368e9c3a2ff9c32",
+    "REPORT.md": "1148dc5eefd4748ffc77dbec9945d20d7aa52dc78272da18d6e504b771e0376a",
+    "tests.txt": "2d6a6f0f44455f8af39380ea6d46e0fe3ba4c2a28612a6ad990c71f45dd8d589",
+    "test_inventory.json": "580887ffcf04864dfc2ce96a221285bad3f0f94edef33fb8154794ac62c4f191"
+  },
+  "new_tests_sha256": "01ec2ada377adcf115f38a8de9293eecf6c277d27ccd4c3a583c261917d9efa5",
+  "audit_source_sha256": "9f3b8c427a4277509ba31f58a32b9f9a23ea3d3e89f86e1d17af26b5aa10cdfd",
+  "frozen_BPE_hash_verified": true
+}
