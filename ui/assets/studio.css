@@ -1,0 +1,32 @@
+.gradio-container {max-width:1480px!important; margin:auto!important; font-family:Inter,"Segoe UI",Arial,sans-serif!important}
+body,.gradio-container {background:var(--body-background-fill)!important}
+.brand {display:flex;align-items:center;gap:.65rem;padding:14px 6px 20px;font-size:19px;font-weight:720;color:var(--body-text-color)}
+.brand-dot {display:inline-block;background:#ed7949;width:15px;height:15px;border-radius:5px}
+#shell {align-items:stretch;gap:14px}
+#rail {background:#353632;color:#fff;padding:16px 10px;border-radius:18px}
+#rail .form,#navigation {background:transparent!important;border:0!important;box-shadow:none!important}
+#navigation span[data-testid=block-info] {color:#cccfc7;background:transparent;font-weight:600}
+#navigation .wrap {display:flex;flex-direction:column;align-items:stretch;gap:4px}
+#navigation label:has(input) {background:transparent;color:#f4f3ef;border:0;box-shadow:none;padding:10px 9px;border-radius:9px;cursor:pointer}
+#navigation label:has(input:checked) {background:#52534e;box-shadow:inset 3px 0 #f28b58}
+#navigation label:has(input:focus-visible) {outline:2px solid #ffab84}
+#navigation input {accent-color:#e67c4b}
+#navigation label span {color:#f4f3ef}
+#workspace > .tab-wrapper {display:none}
+footer {display:none!important}
+.prompt-panel,.reader {padding:18px;border:1px solid var(--border-color-primary);border-radius:15px}
+#workspace > [role=tabpanel],#workspace > .tabitem {min-width:0;border:0!important;padding:clamp(14px,2vw,32px)!important;background:var(--block-background-fill);border-radius:18px!important}
+#workspace h1 {font-size:clamp(28px,3vw,44px);letter-spacing:-.045em;line-height:1.1;margin:0 0 14px}
+#workspace h2 {font-size:23px;letter-spacing:-.025em;margin:0}
+.panel {padding:18px;border:1px solid var(--border-color-primary);border-radius:16px;background:var(--block-background-fill)}
+.studio-row {align-items:flex-start!important}
+.prompt-panel {background:var(--background-fill-secondary);gap:14px!important}
+.reader {min-height:280px}
+.story-copy {white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px;line-height:1.65;color:var(--body-text-color);height:auto;max-height:none}
+.meta-note {font-size:13px;color:var(--body-text-color-subdued)}
+@media(max-width:760px){
+ #shell {flex-direction:column}
+ #rail {min-width:0!important}
+ #navigation .wrap {flex-direction:row;flex-wrap:wrap}
+ .prompt-panel,.reader {min-width:0!important;width:100%;flex-basis:100%!important}
+}
