@@ -1,0 +1,17 @@
+{
+  "C_commit": "2ede4549b3c66b636300b1f2f546b22040ac68e1",
+  "B_commit": "7ef08485155b7d5c9b8d6441e0df09edd4a383b9",
+  "C_tracked_files_unchanged": true,
+  "PPT_not_modified": true,
+  "temporary_HTTP_server_closed": true,
+  "original_training_environment_not_installed_into": true,
+  "actual_UI_runtime": "Isolated venv-c-review with Gradio5.49.1; Torch read from original venv-cuda",
+  "review_scripts_sha256": {
+    "review_c_v1.py": "667287cc9806f293fac15f71c3b103b7761913f694f89faec9d784f606559a79",
+    "review_c_ui.py": "8ef360bf4c02a790933ad25c61a6b7a39d83c054b2f6fbf52230ddc58639951b"
+  },
+  "review_did_not_merge_main": true,
+  "main_at_review_start": "bd99a24",
+  "main_at_publication": "0fb483e5d11c39876bcbef55b718ab8b6432f554",
+  "new_main_tree_matches_reviewed_C": true
+}

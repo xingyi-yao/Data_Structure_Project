@@ -8,6 +8,7 @@
 - [补充50组故事及句末核查](docs/experiments/story_v1_expanded/REPORT.md)
 - [补充数据结构benchmark：哈希去重与FIFO选型](docs/experiments/structure_benchmarks/REPORT.md)
 - [B边界验证总表：21类证据与实际数据标签核查](docs/experiments/boundary_coverage/REPORT.md)
+- [C新版2ede454与V1的隔离兼容核查（对应最新main的C代码树）](docs/experiments/c_v1_compatibility/REPORT.md)
 
 在已安装项目依赖的环境中，从仓库根运行：
 
@@ -16,7 +17,7 @@ python -m src.training.install_demo_weights
 python -m ui.app
 ```
 
-两份现成权重位于data/models/member-B，内嵌BPE词表，不需重新训练。安装器校验哈希并备份不同旧权重。当前UI源码保持C原实现，故事句末包装仍需C按交接文件接入；仅安装模型不会自动解决半句截断。缓存性能实验使用原入口，不能拿截短展示计算速度。
+两份现成权重位于data/models/member-B，内嵌BPE词表，不需重新训练。安装器校验哈希并备份不同旧权重。本地B仍基于原UI源码；C分支2ede454已完成故事句末接入并通过本机HTTP核查，且已由他人合入main至0fb483e。仅安装模型不会自动改变旧界面。缓存性能实验使用原入口，不能拿截短展示计算速度。
 
 以下保留最初项目简介与目录规划；当前正式模型及运行协议以上述报告和交接为准。
 

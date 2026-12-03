@@ -1,0 +1,55 @@
+{
+  "commit": "2ede454",
+  "gradio": "5.49.1",
+  "torch": "2.7.1+cu128",
+  "component_count": 68,
+  "frontend_visual_review": false,
+  "scope": "Actual local HTTP queue/API calls; not screenshot, manual interaction, or fair benchmark.",
+  "story": {
+    "http_success": true,
+    "tokens_match_frozen_256": true,
+    "display_matches_frozen": true,
+    "displayed_is_raw_prefix": true,
+    "sentence_boundary_detected": true,
+    "returned_panels": 2
+  },
+  "cache_comparison": {
+    "http_success": true,
+    "all_three_equal": true,
+    "modes": [
+      "none",
+      "dynamic",
+      "prealloc"
+    ],
+    "correct_by_existing_first_list_protocol": [
+      true,
+      true,
+      true
+    ],
+    "output_tokens": [
+      32,
+      32,
+      32
+    ],
+    "single_run_seconds": [
+      0.20391120000203955,
+      0.17363960000147927,
+      0.1799116000001959
+    ],
+    "note": "One fixed-order run per mode, no full warmup/repeats; these values are demo timing only, not benchmark results."
+  },
+  "invalid_story_inputs": [
+    {
+      "case": "empty",
+      "rejected": true,
+      "error_type": "AppError",
+      "message": "Enter a story opening."
+    },
+    {
+      "case": "over_context",
+      "rejected": true,
+      "error_type": "AppError",
+      "message": "Shorten the opening to 256 tokens or fewer."
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 更新：2026年12月2日。本文是本次采用V1的当前交付说明；历史实验中的“训练中”“准备继续微调”等记录不再代表待执行任务。
 
+12月3日进度：C的50组raw_192独立评分已归档；C分支2ede454已实现句末工作台和三模式比较，本机HTTP核查成功，已由他人合入main至0fb483e。仍有1项精度断言失败、正式V1三模式性能实验和视觉录屏待办，见../experiments/c_v1_compatibility/REPORT.md。PPT暂不修改，后续仅完善B自己的内容。
+
 ## 本次确定的版本
 
 本次展示使用V1最终微调模型，同时演示英文故事短段续写和栈/队列最终状态补全；V1预训练模型用于微调前对照。停止新增优化、调整生成参数及V2训练。V2的代码、数据和失败记录保留在仓库作为探索证据，不替换演示权重。
@@ -28,7 +30,7 @@
 |页码|使用现有材料|需要补的工作|
 |---|---|---|
 |第5页：窗口存储选型|docs/experiments/window_storage_bpe/REPORT.md、两张PNG及PPT第5页讲稿.md|排入实际PPT，讲清按需省存储但组装更慢|
-|第6页：训练与续写|docs/experiments/training_extension/pretraining_bpe_curve.png、three_stage_development.md；补充故事在story_v1_expanded|制作最终页面；C评分后再填主题延续/重复数量，展示选例标明是选例|
+|第6页：训练与续写|docs/experiments/training_extension/pretraining_bpe_curve.png、three_stage_development.md；补充故事及C评分在story_v1_expanded|后续制作B页面，填主题延续43/50、明显重复34/50，注明raw_192与独立维度；选例标明是选例|
 |第7页：栈/队列专项微调|training_extension/task_accuracy.png、task_comparison_test.json、finetuning_curve.png|排前后对照与一条错例，固定同一50题口径|
 
 第5页可讲：同64篇、512-token窗口，提前复制输入/标签约15.852 MiB，按篇token约0.189 MiB，存储相差84.1倍；batch中位组装约194与2326微秒，按需更慢。全97,434篇21.45 GiB对0.283 GiB是容量推算，不能说分配实测或GPU显存收益。
@@ -38,8 +40,8 @@
 ## 尚未完成及负责人
 
 1. C在自己的环境加载V1并复现故事/操作题；本机使用C服务成功不能替代她的独立复核。
-2. C对补充50组进行独立故事评分；严格192-token原文与句末展示分别评价，不混成一个成绩。
-3. C把现成句末包装接入故事展示，保留原文；操作题和性能测试维持原入口。现在仓库UI还没有完成这一步。
+2. C对补充50组raw_192独立评分已完成并归档，不能把它转称句末展示版的语义分数。
+3. C在2ede454分支接入句末故事工作台且本机HTTP核查成功；最新main已含该界面。仍需处理精度测试判据、正式性能曲线及视觉/录屏，不再重复开发同一包装。
 4. B完成第5至7页实际PPT、讲稿与答辩问题准备；三人完成全项目口径、录屏、备用结果和计时彩排。
 5. 12月3日列表/哈希去重及列表/deque FIFO补充benchmark已完成，报告见../experiments/structure_benchmarks/REPORT.md；21类边界覆盖总表及9个缺项测试也已完成，见../experiments/boundary_coverage/REPORT.md。当前完整测试97项、114个subtests通过，无跳过。PPT本轮未修改，后续只完善B本人负责的内容，不改A/C页面。
 6. 故事情节质量仍有局限；按用户最后决定，本次不再扩展训练和生成优化任务，以局限及展望说明。

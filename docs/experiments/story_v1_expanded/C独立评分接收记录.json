@@ -1,0 +1,35 @@
+{
+  "author": "成员C（用户转交）",
+  "evaluated_text": "V1 fine-tuned raw_192",
+  "records": 50,
+  "source_original_sha256": "2f6a09f4d505fdc6a64a25cc2af6762c61a1306faeb63cb6d3b9729aa92adc53",
+  "archive_LF_sha256": "2f6a09f4d505fdc6a64a25cc2af6762c61a1306faeb63cb6d3b9729aa92adc53",
+  "note": "Archive preserves wording and scores; only standardizes Markdown line endings to LF. Prior check matched all50 IDs and English raw_192, and recalculated all score totals.",
+  "counts": {
+    "theme_continuation": [
+      43,
+      5,
+      2
+    ],
+    "entity_event_consistency": [
+      5,
+      41,
+      4
+    ],
+    "obvious_repetition": [
+      34,
+      16,
+      0
+    ],
+    "event_resolution": [
+      17,
+      25,
+      8
+    ]
+  },
+  "count_order": [
+    "yes",
+    "no",
+    "uncertain"
+  ]
+}
