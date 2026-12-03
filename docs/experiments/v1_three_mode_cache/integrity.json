@@ -1,0 +1,20 @@
+{
+  "files_sha256": {
+    "B_branch_tests.txt": "85af46e433d4c2d5e06a5820f4f18091855722f9bf4e412346d6ad69f942547f",
+    "plan.json": "9507975a2134c0e2233acafb8694ba5e4b6063c546307b8cd7b450dc1a75d6ab",
+    "progress.json": "eb2db20ed824bd8ad905c7463dc0e8acb21b3ce1093b81a64dc2f3f675d3ddf7",
+    "protocol_tests.txt": "471c77f65875e4c272e08d0f1104f654c2ee63bed8cefdd055594fbb60385d29",
+    "REPORT.md": "e6e4450c444f625d1a3bfd66d24bfaeefd8d7dccec73ca939e2f0db2deca6ff4",
+    "results.json": "7f6431972d6c3c4bf53550ff7338306018f6eb0d253a3a1fc96856c06f26a5e8",
+    "v1_cache_peak_memory.png": "080d078198ecc764ed3ad29c3a8d5d8e42b0bf0bc80a44142f14050be68efe53",
+    "v1_cache_storage_and_copy.png": "8e04dcc865e4378261d378a77038bde70e219a3114c892d6902e026996a45767",
+    "v1_cache_timing.png": "91ec106e6fa66a3eb20e19c4e5e28b14585378ae7e268f445bba3746bf66bb67"
+  },
+  "benchmark_source_sha256": "d02f99045cdb3df12217fa209df772089bf4a508533e6b547bc7a0c4e54b84b6",
+  "plot_source_sha256": "34af40244e067b996f25503785b6c43261dae7f09a2b121410124c6e16f3e817",
+  "planned_cases": 9,
+  "timed_requests": 162,
+  "all_permutation_positions_verified": true,
+  "all_outputs_equal": true,
+  "runtime_code_and_weight_unchanged": true
+}

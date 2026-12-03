@@ -9,6 +9,7 @@
 - [补充数据结构benchmark：哈希去重与FIFO选型](docs/experiments/structure_benchmarks/REPORT.md)
 - [B边界验证总表：21类证据与实际数据标签核查](docs/experiments/boundary_coverage/REPORT.md)
 - [C新版2ede454与V1的隔离兼容核查（对应最新main的C代码树）](docs/experiments/c_v1_compatibility/REPORT.md)
+- [正式V1三模式缓存benchmark：窗口内外耗时、显存及复制量](docs/experiments/v1_three_mode_cache/REPORT.md)
 
 在已安装项目依赖的环境中，从仓库根运行：
 
