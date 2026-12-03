@@ -1,0 +1,282 @@
+{
+  "records": 20,
+  "all_English_matches_original": true,
+  "summary_matches": true,
+  "paired_changes_match": true,
+  "attribution": "C提交，原文注明AI辅助评分；不称纯人工盲评",
+  "counts": [
+    {
+      "主题延续": {
+        "是": 5,
+        "否": 3,
+        "不确定": 2
+      },
+      "人物事件一致": {
+        "是": 1,
+        "否": 9,
+        "不确定": 0
+      },
+      "明显重复": {
+        "是": 4,
+        "否": 6,
+        "不确定": 0
+      },
+      "核心事件收束": {
+        "是": 3,
+        "否": 6,
+        "不确定": 1
+      }
+    },
+    {
+      "主题延续": {
+        "是": 8,
+        "否": 2,
+        "不确定": 0
+      },
+      "人物事件一致": {
+        "是": 1,
+        "否": 9,
+        "不确定": 0
+      },
+      "明显重复": {
+        "是": 5,
+        "否": 5,
+        "不确定": 0
+      },
+      "核心事件收束": {
+        "是": 5,
+        "否": 5,
+        "不确定": 0
+      }
+    }
+  ],
+  "paired_changes": {
+    "主题延续": {
+      "改善": 2,
+      "持平": 6,
+      "退步": 0,
+      "一侧不确定": 2
+    },
+    "人物事件一致": {
+      "改善": 1,
+      "持平": 8,
+      "退步": 1,
+      "一侧不确定": 0
+    },
+    "明显重复": {
+      "改善": 1,
+      "持平": 7,
+      "退步": 2,
+      "一侧不确定": 0
+    },
+    "核心事件收束": {
+      "改善": 2,
+      "持平": 6,
+      "退步": 1,
+      "一侧不确定": 1
+    }
+  },
+  "source_sha256": "9b6b535d924de7a5f861387965a6f0f7790a8b4bd53400f24b1f382019383562",
+  "details": [
+    {
+      "number": 1,
+      "id": "story-412e2007e8ed5ea51fd4",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "否",
+        "否",
+        "是",
+        "否"
+      ],
+      "finetune": [
+        "否",
+        "否",
+        "否",
+        "否"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "story-0622aab8a5dc6d2983a7",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "不确定",
+        "否",
+        "否",
+        "否"
+      ],
+      "finetune": [
+        "否",
+        "否",
+        "否",
+        "否"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "story-bfd570de05f8afc212ca",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "是",
+        "否",
+        "是",
+        "否"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "是",
+        "否"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "story-dc5650cb8c9a34314110",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "是",
+        "否",
+        "否",
+        "是"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "是",
+        "是"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "story-d2e3d727e02e3a1cabdf",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "是",
+        "否",
+        "否",
+        "否"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "否",
+        "是"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "story-cff966d107ac3773170e",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "否",
+        "否",
+        "是",
+        "不确定"
+      ],
+      "finetune": [
+        "是",
+        "是",
+        "是",
+        "是"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "story-1209f209b6ccac030508",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "否",
+        "否",
+        "否",
+        "否"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "否",
+        "否"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "story-9fd3bc81e8f62fc55610",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "不确定",
+        "否",
+        "是",
+        "是"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "是",
+        "否"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "story-efe12a724f62686cd6cb",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "是",
+        "是",
+        "否",
+        "否"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "是",
+        "是"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "story-4f69b00770fb775a6563",
+      "english_matches": [
+        true,
+        true
+      ],
+      "pretrain": [
+        "是",
+        "否",
+        "否",
+        "是"
+      ],
+      "finetune": [
+        "是",
+        "否",
+        "否",
+        "是"
+      ]
+    }
+  ]
+}

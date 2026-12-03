@@ -504,3 +504,7 @@ main原有 `data/raw/` 小文本、问答和旧processed示例路径保持不变
 plot_bpe_fit_benchmark.py只从最终JSON生成图与中文报告，打开图检查标题、单位和图例，无裁切。数据、V1词表、两份权重、参考/增量实现哈希均保持不变。新增性能工具未修改生产BPE实现。测试修复与原V1三模式实测使用的生产源Git blob一致，之前实测仍有效。更新待办和交接，旧失败日志保留为历史，不混写新旧测试版本。
 
 额度查询接口本轮多次返回Transport closed，无法读取当前剩余比例，因此没有报告猜测百分比、没有使用额度重置，也没有扩展到其他新实验；本轮仅完成用户指定的两项。全部原始数据和阶段进度均落盘，便于中断恢复。成果及执行记录位于docs/experiments/numeric_assertion_fix与bpe_strict_benchmark；本地输出和远端回执位于outputs/数值修复与BPE严格实测。本轮未发布main/C/A分支，修复需整合后才对其生效。
+
+## 三十九、接收C配对评分并按要求整合main
+
+用户明确要求推送main并确认收尾范围。在work/repo核对远端main1c59371、member-B e829d48与A/C分支；main已为B祖先，无须覆盖他人代码。将outputs/C_10组配对评分核查中的原件和复算记录归档到docs/experiments/story_paired_ratings；20篇英文、设置及10组ID与原记录一致，汇总和配对变化复算一致。原文注明AI辅助，保留该属性。更新待办和B交接里旧的“缺评分/数值失败”状态，新增最终交付总表。重新运行全部测试，保留原始日志；发布前核对生产代码、正式数据/权重和词表不变。发布仅非强制更新member-B与main；A/C个人分支不改，精确结果记录于work/final_main_publication_receipt.json。技术工作已完成，PPT/讲稿、C展示设备确认、录屏和三人彩排仍是展示收尾；本轮没有新增训练或修改PPT。
