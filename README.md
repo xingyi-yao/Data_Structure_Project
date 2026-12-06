@@ -6,12 +6,20 @@
 
 Small GPT 是三人数据结构课程项目。我们在 TinyStories 上预训练一个小型 GPT，再用栈和队列操作序列进行专项微调。除了考察模型能否预测最终状态，我们还比较两组实现：训练时提前复制所有重叠窗口或按需切片，推理时逐步拼接历史 K/V 或预分配缓冲区并按位置写入。两组实验分别记录空间和耗时，并先检查不同实现是否产生相同的样本或输出。
 
+## 研究结果速览
+
+| 问题 | 核心观测 | 证据 |
+| --- | --- | --- |
+| 专项微调能否改善栈与队列求解？ | 同一批 50 道留出题，正确数从 0 提升至 49。 | [逐题输出与判分](docs/experiments/training_extension/task_comparison_test.json) |
+| 按需取窗口节省多少存储？ | 固定 64 篇故事，常驻 token 张量从 168.375 MiB 降至 0.412 MiB，取批耗时增加。 | [空间与取样时间](docs/experiments/window_storage/REPORT.md) |
+| 跨过上下文边界后，KV 缓存还省多少时间？ | 在本机单线程 CPU 实验中，从生成 32 个 token 延长到 66 个，动态缓存加速比从 15.28× 降至 1.84×。 | [配对复测与逐步跟踪](docs/experiments/kv_cache_followup/README.md) |
+
 ## 快速开始
 
-以下命令从包含英文演示界面的 `member_C` 分支启动 V1。环境以 Windows PowerShell、Python 3.12 和 CPU 版 PyTorch 为例。
+以下命令从包含英文演示界面的 `main` 分支启动 V1。环境以 Windows PowerShell、Python 3.12 和 CPU 版 PyTorch 为例。
 
 ```powershell
-git clone --branch member_C https://github.com/xingyi-yao/Data_Structure_Project.git small_gpt
+git clone --branch main https://github.com/xingyi-yao/Data_Structure_Project.git small_gpt
 cd small_gpt
 python -m venv .venv
 .\.venv\Scripts\python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
@@ -54,12 +62,19 @@ python -m venv .venv
 
 已有历史长度为 *t* 时，动态缓存追加一个 token 需要将 *t + 1* 个位置的 K/V 写入新张量；预分配缓存只写入新位置。两种实现都需要计算新查询与历史键的注意力。窗口滑动后，绝对位置重新编号，缓存随窗口重建。
 
-| 新生成 token 数 | 无缓存 | 动态拼接 | 预分配 |
-| ---: | ---: | ---: | ---: |
-| 16（窗口内） | 1,369 ms | **134 ms** | 143 ms |
-| 66（跨窗口） | 4,158 ms | **2,130 ms** | 2,163 ms |
+固定 480-token 提示词和 512-token 窗口，比较三种实现的整段生成时间。下表是补充实验的中位数，每个条件测量 12 次。加速比为同一长度下无缓存耗时除以动态缓存耗时。
 
-以上是 V1 微调模型的本机结果：CPU 单线程、FP32、batch size 1，固定 480-token 输入，上下文长度 512。每组预热 2 次、计时 7 次，报告整次生成的中位数。首次重建出现在第 34 次生成迭代。三种模式在全部 7 个测试长度上生成了相同的 token。预分配减少了窗口内的复制量，但这两个点上动态拼接略快。[三模式生成入口](src/inference/generate_prealloc.py) · [缓存结构与设计](docs/kv_cache_prealloc.md)
+| 新生成 token 数 | 无缓存 | 动态拼接 | 预分配 | 动态加速比 |
+| ---: | ---: | ---: | ---: | ---: |
+| 32 | 1,458 ms | 95 ms | 95 ms | 15.28× |
+| 42 | 1,936 ms | 530 ms | 516 ms | 3.65× |
+| 66 | 3,059 ms | 1,665 ms | 1,645 ms | 1.84× |
+
+![两种提示长度下，三种缓存策略在窗口边界附近的逐步前向耗时](docs/experiments/kv_cache_followup/results/03_boundary.png)
+
+**窗口何时成为瓶颈？** 提示词从 480 增至 496 个 token，首次缓存重建从第 34 步提前到第 18 步。在两个边界上，动态缓存的前向输入都从 1 个 token 变成 512 个，单步耗时都增加约 45 ms。缩短窗口内的复制时间，对随后反复计算整窗的帮助有限。
+
+**原图的异常能否复现？** 原测量中，无缓存生成 66 个 token 比生成 42 个更快。补测将两个长度相邻配对，并平衡先后顺序，12 对中均为 66 个更慢。432 次整段生成和 42 次逐步跟踪的 token 都与各自的无缓存参考一致。[原图、实验设计、原始数据与复现命令](docs/experiments/kv_cache_followup/README.md)
 
 ## 模型与复现
 
@@ -90,122 +105,18 @@ V1 使用 **4 个 Transformer 块、4 个注意力头、256 维隐状态、2,048
 
 [成员 B 展示交接](docs/handoff/给成员B_展示收尾交接.md) · [成员 C 模型与测评交接](docs/handoff/给成员C_V1接入与测评交接.md)
 
-# 以下是仓库结构（暂定）
-```
-small-gpt/
-│
-├── README.md                       # 项目总说明，三人共同维护
-├── requirements.txt               # Python 依赖
-├── config.py                       # 全局模型/训练配置
-├── .gitignore
-│
-├── data/                           # 【B 主负责】数据
-│   ├── raw/
-│   │   ├── pretrain.txt
-│   │   └── finetune.txt
-│   │
-│   └── processed/
-│       ├── train.txt
-│       └── val.txt
-│
-├── src/
-│   │
-│   ├── tokenizer/                  # 【C】
-│   │   ├── __init__.py
-│   │   ├── char_tokenizer.py       # 第一版 Character Tokenizer
-│   │   └── bpe_tokenizer.py        # 可选：自己实现 BPE
-│   │
-│   ├── model/                      # 【A】
-│   │   ├── __init__.py
-│   │   ├── attention.py            # Self-Attention / Multi-Head Attention
-│   │   ├── feedforward.py          # FFN
-│   │   ├── block.py                # Transformer Block
-│   │   └── gpt.py                  # 完整 GPT-style Model
-│   │
-│   ├── training/                   # 【B】
-│   │   ├── __init__.py
-│   │   ├── dataset.py              # Dataset / get_batch
-│   │   ├── train.py                # Pre-training
-│   │   ├── finetune.py             # Fine-Tuning
-│   │   ├── evaluate.py             # train / val loss
-│   │   └── checkpoint.py           # checkpoint 保存和恢复
-│   │
-│   ├── inference/                  # 【C】
-│   │   ├── __init__.py
-│   │   ├── generate.py             # 自回归文本生成
-│   │   ├── sampling.py             # greedy / temperature / top-k
-│   │   └── kv_cache.py             # KV Cache 相关逻辑
-│   │
-│   ├── optimization/               # 【C 主负责，A 配合】
-│   │   ├── __init__.py
-│   │   ├── benchmark.py
-│   │   ├── kv_cache_benchmark.py
-│   │   └── attention_benchmark.py
-│   │
-│   └── utils/                      # 【共同】
-│       ├── __init__.py
-│       ├── device.py
-│       ├── seed.py
-│       └── logger.py
-│
-├── ui/                             # ⭐【C 新增负责】
-│   ├── app.py                      # UI 主程序
-│   ├── model_service.py            # UI 与模型之间的接口
-│   ├── config.py                   # UI 默认参数
-│   │
-│   ├── pages/                      # 如果以后做多页面
-│   │   ├── generation.py           # 文本生成页面
-│   │   ├── finetune_demo.py        # Fine-Tuning 前后对比
-│   │   └── benchmark.py            # 性能测试展示
-│   │
-│   └── assets/
-│       └── README.md
-│
-├── tests/                          # 【C 主负责测试】
-│   ├── test_attention.py
-│   ├── test_tokenizer.py
-│   ├── test_model.py
-│   ├── test_dataset.py
-│   ├── test_generation.py
-│   └── test_kv_cache.py
-│
-├── checkpoints/                    # 【B 生成】
-│   ├── pretrain_best.pt
-│   ├── pretrain_last.pt
-│   └── finetune_best.pt
-│
-├── outputs/
-│   ├── training/                   # 【B】
-│   │   ├── loss_curve.png
-│   │   └── training_log.txt
-│   │
-│   ├── generation/                 # 【C】
-│   │   └── generation_samples.txt
-│   │
-│   ├── finetune/                   # 【B】
-│   │   └── before_after.txt
-│   │
-│   └── benchmark/                  # 【C】
-│       ├── benchmark_results.txt
-│       └── benchmark_curve.png
-│
-├── scripts/                        # 方便最终答辩直接运行
-│   ├── train.sh
-│   ├── finetune.sh
-│   ├── generate.sh
-│   └── run_ui.sh
-│
-└── docs/
-    ├── architecture.md             # 【A】
-    ├── training.md                 # 【B】
-    ├── inference.md                # 【C】
-    └── ui.md                       # 【C】
-```
+## 仓库结构
 
+| 目录 | 内容 |
+| --- | --- |
+| [data](data/) · [configs](configs/) | 数据、模型权重和实验配置 |
+| [src/model](src/model/) · [src/tokenizer](src/tokenizer/) | Transformer 与分词器 |
+| [src/training](src/training/) | 预训练、专项微调、评测与基准实验 |
+| [src/inference](src/inference/) · [src/optimization](src/optimization/) | 生成、采样与缓存策略 |
+| [ui](ui/) · [scripts](scripts/) · [tests](tests/) | 交互演示、运行脚本与测试 |
+| [docs/experiments](docs/experiments/) | 研究报告、原始数据与图表 |
 
-## B补充实验与验收证据（2026年12月）
-
-以下为B分支新增证据；保留上方最新main说明，数据与模型口径以各实验报告中的固定版本为准。
+## B 补充实验与验收证据
 
 - [B当前待办](docs/member_B_todo.md)
 - [B交接与展示收尾](docs/handoff/给成员B_展示收尾交接.md)
